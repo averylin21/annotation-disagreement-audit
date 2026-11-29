@@ -533,8 +533,8 @@ COMMON_CSS = """
     content: var(--running-left);
     font-family: var(--sans);
     font-size: 8pt;
-    color: #52656e;
-    border-bottom: 0.5pt solid #cbd9d7;
+    color: #555555;
+    border-bottom: 0.5pt solid #cccccc;
     padding-bottom: 4pt;
     margin-bottom: 8pt;
     vertical-align: bottom;
@@ -543,8 +543,8 @@ COMMON_CSS = """
     content: var(--running-right);
     font-family: var(--sans);
     font-size: 8pt;
-    color: #52656e;
-    border-bottom: 0.5pt solid #cbd9d7;
+    color: #555555;
+    border-bottom: 0.5pt solid #cccccc;
     padding-bottom: 4pt;
     margin-bottom: 8pt;
     vertical-align: bottom;
@@ -553,8 +553,8 @@ COMMON_CSS = """
     content: var(--running-footer);
     font-family: var(--sans);
     font-size: 8pt;
-    color: #52656e;
-    border-top: 0.5pt solid #cbd9d7;
+    color: #555555;
+    border-top: 0.5pt solid #cccccc;
     padding-top: 4pt;
     margin-top: 8pt;
     vertical-align: top;
@@ -563,8 +563,8 @@ COMMON_CSS = """
     content: counter(page) " / " counter(pages);
     font-family: var(--sans);
     font-size: 8pt;
-    color: #52656e;
-    border-top: 0.5pt solid #cbd9d7;
+    color: #555555;
+    border-top: 0.5pt solid #cccccc;
     padding-top: 4pt;
     margin-top: 8pt;
     vertical-align: top;
@@ -578,7 +578,7 @@ COMMON_CSS = """
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  color: #182830;
+  color: #1a1a1a;
   font-family: var(--serif);
   font-size: var(--body-size);
   line-height: var(--body-lh);
@@ -587,17 +587,17 @@ body {
 .kicker {
   font-family: var(--sans);
   font-size: 8.2pt;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #135a56;
+  color: #444444;
   margin-bottom: 5pt;
 }
 h1.doc-title {
   font-family: var(--head);
   font-size: var(--title-size);
   line-height: 1.22;
-  color: #102129;
+  color: #111111;
   margin: 0 0 2.5pt 0;
   font-weight: 700;
 }
@@ -605,7 +605,7 @@ h1.doc-title {
   font-family: var(--sans);
   font-size: 10.6pt;
   line-height: 1.32;
-  color: #135a56;
+  color: #333333;
   font-weight: 500;
   margin: 0 0 7pt 0;
 }
@@ -613,19 +613,20 @@ h1.doc-title {
   font-family: var(--sans);
   font-size: 8.6pt;
   line-height: 1.48;
-  color: #3f535c;
-  border-top: 1.4pt solid #135a56;
-  border-bottom: 0.6pt solid #c7d6d4;
+  color: #333333;
+  border-top: 1.2pt solid #111111;
+  border-bottom: 0.6pt solid #cccccc;
   padding: 6.5pt 0;
   margin-bottom: 10pt;
 }
 .meta-row { margin: 1pt 0; }
-.meta-label { font-weight: 700; color: #182830; }
-a { color: #135a56; text-decoration: none; border-bottom: 0.5pt solid #8ab5b1; }
+.meta-label { font-weight: 700; color: #111111; }
+a { color: #111111; text-decoration: none; border-bottom: 0.5pt solid #888888; }
 .abstract-box {
-  background: #f3f8f7;
-  border-left: 2.5pt solid #135a56;
-  padding: 8.5pt 11pt;
+  background: #fafafa;
+  border-top: 0.75pt solid #222222;
+  border-bottom: 0.75pt solid #222222;
+  padding: 8pt 10pt;
   margin: 0 0 11pt 0;
 }
 .abstract-title {
@@ -634,7 +635,7 @@ a { color: #135a56; text-decoration: none; border-bottom: 0.5pt solid #8ab5b1; }
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #135a56;
+  color: #111111;
   margin: 0 0 4pt 0;
 }
 .abstract-box p { margin: 0; font-size: var(--abs-size); line-height: var(--abs-lh); }
@@ -642,10 +643,10 @@ h2 {
   font-family: var(--head);
   font-size: var(--h2-size);
   line-height: 1.28;
-  color: #102129;
+  color: #111111;
   margin: 12pt 0 5.5pt 0;
   padding-bottom: 2.5pt;
-  border-bottom: 0.8pt solid #d4e1df;
+  border-bottom: 0.75pt solid #cccccc;
   page-break-after: avoid;
   break-after: avoid;
 }
@@ -653,7 +654,7 @@ h3 {
   font-family: var(--sans);
   font-size: var(--h3-size);
   line-height: 1.3;
-  color: #135a56;
+  color: #111111;
   margin: 9pt 0 4pt 0;
   font-weight: 700;
   page-break-after: avoid;
@@ -666,12 +667,13 @@ li { margin-bottom: 2.8pt; text-align: justify; }
   font-family: var(--sans);
   font-size: 8.3pt;
   line-height: 1.44;
-  color: #4f636c;
+  color: #444444;
   margin: 0 0 6.5pt 0;
 }
 .example-box {
-  background: #eff6f5;
-  border-left: 2.4pt solid #135a56;
+  background: #fafafa;
+  border: 0.5pt solid #d4d4d4;
+  border-left: 2pt solid #222222;
   padding: 6.5pt 9.5pt;
   margin: 5pt 0 7pt 0;
   break-inside: avoid;
@@ -688,29 +690,29 @@ li { margin-bottom: 2.8pt; text-align: justify; }
   font-family: var(--sans);
   font-size: 8.4pt;
   font-weight: 700;
-  color: #135a56;
+  color: #111111;
   white-space: nowrap;
 }
 .example-table td.ex-val {
   font-family: var(--serif);
   font-size: var(--ex-val-size);
   line-height: 1.44;
-  color: #182830;
+  color: #1a1a1a;
 }
 .gloss {
   display: block;
   font-family: var(--sans);
   font-size: 8pt;
-  color: #4b5e67;
+  color: #555555;
   margin-top: 1pt;
 }
 .eq-block {
   font-family: 'Menlo', 'Consolas', monospace;
   font-size: 8.3pt;
   line-height: 1.55;
-  color: #135a56;
-  background: #f6f9f9;
-  border-left: 2pt solid #9dbbb8;
+  color: #111111;
+  background: #fafafa;
+  border-left: 1.8pt solid #555555;
   padding: 5pt 10pt;
   margin: 5pt 0 7pt 0;
   break-inside: avoid;
@@ -719,7 +721,7 @@ li { margin-bottom: 2.8pt; text-align: justify; }
   font-family: var(--sans);
   font-size: 8.2pt;
   line-height: 1.38;
-  color: #364952;
+  color: #333333;
   margin: 6pt 0 3pt 0;
   page-break-after: avoid;
   break-after: avoid;
@@ -731,31 +733,34 @@ table.data-table {
   font-family: var(--sans);
   font-size: 8.3pt;
   line-height: 1.36;
+  border-top: 1.15pt solid #111111;
+  border-bottom: 1.05pt solid #111111;
   break-inside: avoid;
 }
 table.data-table thead th {
-  background: #135a56;
-  color: #ffffff;
-  font-weight: 600;
+  background: #f4f4f4;
+  color: #111111;
+  font-weight: 700;
   text-align: left;
   padding: 4.5pt 6pt;
-  border-bottom: 1pt solid #0d423f;
+  border-bottom: 0.75pt solid #222222;
 }
 table.data-table tbody td {
   padding: 4pt 6pt;
-  border-bottom: 0.5pt solid #dce6e5;
+  border-bottom: 0.45pt solid #e0e0e0;
   vertical-align: middle;
 }
-table.data-table tbody tr:nth-child(even) { background: #f5f9f8; }
-table.data-table tbody tr.highlight { background: #e8f3f1; font-weight: 600; }
-table.data-table tbody tr.warn-row { background: #fdf5ed; }
+table.data-table tbody tr:last-child td { border-bottom: none; }
+table.data-table tbody tr:nth-child(even) { background: #fafafa; }
+table.data-table tbody tr.highlight { background: #efefef; font-weight: 600; }
+table.data-table tbody tr.warn-row { background: #f6f6f6; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .center { text-align: center; }
-.ci { display: block; font-size: 7.5pt; color: #5a6d75; font-weight: 400; }
+.ci { display: block; font-size: 7.5pt; color: #555555; font-weight: 400; }
 .figure-wrap {
   margin: 6pt 0 8pt 0;
   padding: 5pt 6pt 3pt 6pt;
-  border: 0.5pt solid #dce6e5;
+  border: 0.5pt solid #d4d4d4;
   background: #ffffff;
   break-inside: avoid;
 }
@@ -763,7 +768,7 @@ table.data-table tbody tr.warn-row { background: #fdf5ed; }
   font-family: var(--sans);
   font-size: 8.1pt;
   line-height: 1.4;
-  color: #4b5e67;
+  color: #444444;
   margin: 4pt 2pt 2pt 2pt;
   text-align: justify;
 }
@@ -776,16 +781,16 @@ table.data-table tbody tr.warn-row { background: #fdf5ed; }
   break-inside: avoid;
 }
 .card {
-  background: #f7faf9;
-  border: 0.5pt solid #d4e1df;
-  border-top: 2pt solid #135a56;
+  background: #fafafa;
+  border: 0.5pt solid #d4d4d4;
+  border-top: 1.2pt solid #222222;
   padding: 6.5pt 8.5pt;
 }
 .card-title {
   font-family: var(--sans);
   font-size: 8.6pt;
   font-weight: 700;
-  color: #135a56;
+  color: #111111;
   margin-bottom: 3.5pt;
 }
 .card p { font-size: 8.5pt; line-height: 1.42; margin: 0; }
@@ -795,8 +800,8 @@ table.data-table tbody tr.warn-row { background: #fdf5ed; }
   font-weight: 700;
   padding: 1pt 4.5pt;
   border-radius: 2pt;
-  background: #135a56;
-  color: #fff;
+  background: #222222;
+  color: #ffffff;
 }
 .badge-miss {
   display: inline-block;
@@ -804,14 +809,15 @@ table.data-table tbody tr.warn-row { background: #fdf5ed; }
   font-weight: 700;
   padding: 1pt 4.5pt;
   border-radius: 2pt;
-  background: #d97706;
-  color: #fff;
+  background: #e5e5e5;
+  color: #111111;
+  border: 0.5pt solid #999999;
 }
 .refs p {
   font-family: var(--sans);
   font-size: 7.9pt;
   line-height: 1.38;
-  color: #42555e;
+  color: #333333;
   margin: 0 0 2.6pt 0;
   padding-left: 16pt;
   text-indent: -16pt;
@@ -820,10 +826,10 @@ table.data-table tbody tr.warn-row { background: #fdf5ed; }
 code {
   font-family: 'Menlo', 'Consolas', monospace;
   font-size: 8.2pt;
-  background: #eef4f3;
+  background: #f2f2f2;
   padding: 0.5pt 3pt;
   border-radius: 2pt;
-  color: #135a56;
+  color: #111111;
 }
 .zh-inline {
   font-family: 'Songti SC', 'PingFang SC', 'Arial Unicode MS', serif;
@@ -976,7 +982,6 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 <body>
 
 <!-- PAGE 1 -->
-<div class="kicker">Research Report · Methodological Excerpt &amp; Reproducible Evaluation</div>
 <h1 class="doc-title">Disagreement Detection and Human Review in Chinese Essay Annotation</h1>
 <div class="doc-subtitle">A Methodological Study and Reproducible Public-Data Evaluation</div>
 
@@ -988,7 +993,7 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <div class="abstract-box">
   <div class="abstract-title">Abstract</div>
-  <p>When preparing training corpora for automatic Chinese essay grading, two annotators frequently correct the same student sentence in different yet equally valid ways. Naive string matching treats such stylistic variation as disagreement and overloads human reviewers. To address this, §5.6.2 of my 2021 MEng thesis proposed a two-stage triage method: computing word-level edit distance with <strong>zero substitution cost for synonyms</strong>, followed by peer-disagreement flagging and task-level review ranking. Because the original enterprise essays and internal lexicon from the 2021 internship are proprietary and no longer accessible, this report documents the thesis method together with explicit implementation choices and tests whether zero-cost synonym matching achieves its intended effect on the public MuCGEC multi-reference corpus ({data['usable_rows']:,} source sentences, split strictly by source group) paired with Chinese Open WordNet (COW). On {data['heldout_pairs']} held-out reference pairs at fixed &tau; = {tau:.2f}, COW reduces alarms from <strong>{word_alarm['flagged']} to {cow_alarm['flagged']}</strong> ({pct(word_alarm['rate'])} to {pct(cow_alarm['rate'])}; paired &Delta; = {100 * cow_diff['difference']:.2f} pp, 95% cluster CI {ci_pct(cow_diff['ci95'])}) and raises threshold-free 20%-deletion trade-off AUC over plain word matching ({aucs['word_cow']['auc']:.4f} vs. {aucs['word']['auc']:.4f}). However, once calibrated to a 5% alarm budget on the calibration split, both word variants trigger identically (<strong>{cal_cow['flagged']}/602</strong>, {pct(cal_cow['rate'])}). Stress tests and aggregation checks (§3.3&ndash;3.4) further show that word-level edit distance flags only {cow_pert['insert_negation']['flagged']} of {cow_pert['insert_negation']['n']} mechanically constructed <span class="zh-inline">不</span>-insertion probes ({pct(cow_pert['insert_negation']['rate'])}) at &tau; = {tau:.2f}, apparent character-vs-word gaps depend on denominator scaling, and group size or uneven workloads shift review queues—demonstrating why automated disagreement scores should operate as calibrated triage signals alongside human judgement rather than error verdicts.</p>
+  <p>When preparing training corpora for automatic Chinese essay grading, two annotators frequently correct the same student sentence in different yet equally valid ways. Naive string matching treats such stylistic variation as disagreement and increases the number of pairs routed for manual review. To address this, §5.6.2 of my 2021 MEng thesis proposed a two-stage triage method: computing word-level edit distance with zero substitution cost for synonyms, followed by peer-disagreement flagging and task-level review ranking. Because the original enterprise essays and internal lexicon from the 2021 internship are proprietary and no longer accessible, this report documents the thesis method together with explicit implementation choices and tests whether zero-cost synonym matching achieves its intended effect on the public MuCGEC multi-reference corpus ({data['usable_rows']:,} source sentences, split strictly by source group) paired with Chinese Open WordNet (COW). On {data['heldout_pairs']} held-out reference pairs at fixed &tau; = {tau:.2f}, COW reduces alarms from {word_alarm['flagged']} to {cow_alarm['flagged']} ({pct(word_alarm['rate'])} to {pct(cow_alarm['rate'])}; paired &Delta; = {100 * cow_diff['difference']:.2f} pp, 95% cluster CI {ci_pct(cow_diff['ci95'])}) and raises threshold-free 20%-deletion trade-off AUC over plain word matching ({aucs['word_cow']['auc']:.4f} vs. {aucs['word']['auc']:.4f}). However, once calibrated to a 5% alarm budget on the calibration split, both word variants flag the exact same {cal_cow['flagged']}/602 pairs ({pct(cal_cow['rate'])}). Stress tests (§3.3) show that word-level edit distance flags only {cow_pert['insert_negation']['flagged']} of {cow_pert['insert_negation']['n']} mechanically constructed <span class="zh-inline">不</span>-insertion probes ({pct(cow_pert['insert_negation']['rate'])}) at &tau; = {tau:.2f}, and that apparent gaps between character and word scores depend on denominator scaling. Aggregation checks (§3.4) further show that annotator group size and uneven workloads alter who enters the review queue, so automated disagreement scores are best used as calibrated triage signals alongside human judgement rather than direct error verdicts.</p>
 </div>
 
 <h2>1. Problem Formulation and Workflow Context</h2>
@@ -1022,7 +1027,7 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 <p>Rewrites A and B both fix the syntactic redundancy and preserve the original meaning, differing only in lexical choice (<span class="zh-inline">因为/由于</span> and <span class="zh-inline">推迟/延期</span>). By contrast, inserting a single negation marker (<span class="zh-inline">没有</span>, &ldquo;not&rdquo;) changes very few characters yet reverses the factual statement. An annotation quality-control rule therefore faces a classic statistical trade-off: reducing unnecessary alarms on acceptable paraphrases without silencing signals of meaning-altering mistakes.</p>
 
 <h3>1.1 Scope and Provenance</h3>
-<p>This document extracts and formalizes the core algorithmic component of my 2021 MEng thesis (<em>Design and Implementation of Chinese Composition Labeling Platform</em>, §5.6.2, pp. 71&ndash;73; review workflow in §5.4) [1]. In the internal annotation platform developed for the thesis, a random subset of essays from each task was double- or multi-annotated, grouped strictly by source sentence, and separated by annotation channel—<strong>grammar correction</strong> versus <strong>fluency rewriting</strong>—before computing text similarity on the post-edit sentences. Separating channels prevented stylistic reordering in fluency tasks from being compared directly against minimal grammatical edits.</p>
+<p>This document extracts and formalizes the core algorithmic component of my 2021 MEng thesis (<em>Design and Implementation of Chinese Composition Labeling Platform</em>, §5.6.2, pp. 71&ndash;73; review workflow in §5.4) [1]. In the internal annotation platform developed for the thesis, a random subset of essays from each task was double- or multi-annotated, grouped strictly by source sentence, and separated by annotation channel (grammar correction versus fluency rewriting) before computing text similarity on the post-edit sentences. Separating channels prevented stylistic reordering in fluency tasks from being compared directly against minimal grammatical edits.</p>
 
 <p>Because the original platform source code, K12 student essays, and internal department lexicon belonged to the host organisation from the 2021 internship and are proprietary and no longer accessible, Sections 1&ndash;2 document the quality-control method recorded in the 2021 thesis together with the explicit implementation choices added for reproducible execution, while Section 3 presents an independent statistical evaluation built entirely on version-pinned public resources (MuCGEC and Chinese Open WordNet). All experimental numbers in Section 3 evaluate the formalized rules on public data and are not claimed as historical performance of the internal production system.</p>
 
@@ -1052,10 +1057,10 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </table>
 </div>
 
-<p>Under strict token matching, two positions differ (<em>D</em> = 2, <em>L</em> = 7, <em>S</em> = 0.714). Under the public COW lexicon evaluated in §3, (<span class="zh-inline">推迟, 延期</span>) share a synset while (<span class="zh-inline">因为, 由于</span>) do not, reducing <em>D</em> from 2 to 1 and raising <em>S</em> from <strong>0.714 to 0.857</strong>—crossing the 0.80 threshold (if a domain lexicon matched both pairs, <em>D</em> = 0 and <em>S</em> = 1.000). Two structural properties follow immediately by construction. First, lowering substitution costs under a fixed tokenizer can <em>never</em> decrease <em>S</em>; a higher score is therefore not evidence of improved quality unless it separates acceptable paraphrases from substantive errors. Second, because synonym overlap is not transitive across polysemous synsets, 1 &minus; <em>S</em> does not satisfy the triangle inequality and acts as a heuristic dissimilarity rather than a formal metric.</p>
+<p>Under strict token matching, two positions differ (<em>D</em> = 2, <em>L</em> = 7, <em>S</em> = 0.714). Under the public COW lexicon evaluated in §3, (<span class="zh-inline">推迟, 延期</span>) share a synset while (<span class="zh-inline">因为, 由于</span>) do not, reducing <em>D</em> from 2 to 1 and raising <em>S</em> from 0.714 to 0.857, which crosses the 0.80 threshold (if a domain lexicon matched both pairs, <em>D</em> = 0 and <em>S</em> = 1.000). Two structural properties follow immediately by construction. First, lowering substitution costs under a fixed tokenizer can <em>never</em> decrease <em>S</em>; a higher score is therefore not evidence of improved quality unless it separates acceptable paraphrases from substantive errors. Second, because synonym overlap is not transitive across polysemous synsets, 1 &minus; <em>S</em> does not satisfy the triangle inequality and acts as a heuristic dissimilarity rather than a formal metric.</p>
 
 <h3>2.2 Annotation-Level Flagging and Task-Level Triage</h3>
-<p>Within a comparison group of <em>k</em> distinct annotators on the same sentence and annotation type (channel), every submission is compared pairwise against the other <em>k</em> &minus; 1 peers. A pair is counted as disagreeing if <em>S</em> &lt; &tau;. An annotation record is flagged if its peer disagreements reach at least 30% of peers, i.e., &lceil;0.30 &times; (<em>k</em> &minus; 1)&rceil;. After all sampled essays in a task finish, the number of flagged annotations <em>C</em><sub><em>w</em></sub> is summed per annotator <em>w</em>, <strong>counted separately by sentence and annotation type</strong> (thus an annotator flagged on both grammar and fluency channels for the same two sentences accumulates <em>C</em><sub><em>w</em></sub> = 4). Annotators satisfying both <em>C</em><sub><em>w</em></sub> &gt; 3 and ranking within the top 10% of task annotators (&lceil;0.10 &times; <em>W</em>&rceil;) trigger alerts to the team lead and human reviewer together with the flagged records [1].</p>
+<p>Within a comparison group of <em>k</em> distinct annotators on the same sentence and annotation type (channel), every submission is compared pairwise against the other <em>k</em> &minus; 1 peers. A pair is counted as disagreeing if <em>S</em> &lt; &tau;. An annotation record is flagged if its peer disagreements reach at least 30% of peers, i.e., &lceil;0.30 &times; (<em>k</em> &minus; 1)&rceil;. After all sampled essays in a task finish, the number of flagged annotations <em>C</em><sub><em>w</em></sub> is summed per annotator <em>w</em>, counted separately by sentence and annotation type (thus an annotator flagged on both grammar and fluency channels for the same two sentences accumulates <em>C</em><sub><em>w</em></sub> = 4). Annotators satisfying both <em>C</em><sub><em>w</em></sub> &gt; 3 and ranking within the top 10% of task annotators (&lceil;0.10 &times; <em>W</em>&rceil;) trigger alerts to the team lead and human reviewer together with the flagged records [1].</p>
 
 <table class="data-table">
   <thead>
@@ -1071,7 +1076,7 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 
 <h3>2.3 Three Methodological Questions</h3>
-<p>Even before running experiments, the rule structure raises three questions central to data-intensive evaluation—specifically, whether an apparent change reflects genuine methodological improvement, a shift in scale, or an artifact of aggregation:</p>
+<p>Three questions guide the evaluation:</p>
 <ol>
   <li><strong>Attribution of gains:</strong> Controlling for tokenization, how much does synonym matching reduce alarms on valid paraphrases, and how much of the gap between character and word scores is merely a change in denominator scale?</li>
   <li><strong>Sensitivity&ndash;burden trade-offs:</strong> Once thresholds are matched on equal review burden or compared threshold-free, which semantic errors (content deletion, negation flips) remain undetected, and what is the cost of adding targeted guards?</li>
@@ -1112,18 +1117,7 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <p>Because all three word-level variants share the exact same tokenizer and dictionary additions, any difference among them is strictly attributable to synonym substitution costs. By contrast, switching from characters to words changes both the edit unit and the length denominator <em>L</em>, motivating the threshold-free trade-off analysis in §3.3. Note that COW was introduced after initial runs showed minimal coverage from the 30-group list; although no threshold is tuned on held-out outcomes, the overall study is an <em>exploratory audit</em> rather than a pre-registered blind test.</p>
 
-<p><strong>Uncertainty quantification and interpretation bounds.</strong> Because multiple reference pairs derived from the same source sentence are statistically correlated, all 95% confidence intervals (for alarm rates, paired differences, and trade-off AUCs) are computed via <strong>source-sentence cluster bootstrap</strong> ({cfg['bootstrap_replicates']:,} replicates, seed <code>{cfg['seed']}</code>), resampling identical clusters across compared models for paired contrasts. A pair is flagged iff <em>S</em> &lt; &tau;. Because MuCGEC references are human-verified alternatives rather than noisy annotator logs, the <em>reference-pair alarm rate</em> measures the risk of over-flagging valid paraphrases—it is not an empirical annotator error rate.</p>
-
-<div class="two-col">
-  <div class="card">
-    <div class="card-title">Why Cluster Bootstrap Matters</div>
-    <p>In the held-out split, {data['heldout_pairs']} reference pairs arise from only {data['heldout_pair_source_groups']} multi-reference source sentences (up to {max_refs['heldout']} references per source in held-out; up to {max_refs['calibration']} in calibration). Treating pairs as i.i.d. would artificially narrow confidence intervals; resampling whole source clusters preserves within-sentence dependence.</p>
-  </div>
-  <div class="card">
-    <div class="card-title">Calibration vs. Held-Out Drift</div>
-    <p>Choosing &tau; so calibration alarms stay &le; 5% does not guarantee &le; 5% on held-out sentences because of finite-sample variance across source groups—an important reminder when translating offline calibration budgets into live annotation queues.</p>
-  </div>
-</div>
+<p><strong>Uncertainty quantification and interpretation bounds.</strong> In the held-out split, {data['heldout_pairs']} reference pairs arise from {data['heldout_pair_source_groups']} multi-reference source sentences (up to {max_refs['heldout']} references per source in held-out and up to {max_refs['calibration']} in calibration). Because pairs from the same source sentence are correlated, treating them as i.i.d. would artificially narrow confidence intervals. All 95% confidence intervals (for alarm rates, paired differences, and trade-off AUCs) are therefore computed via source-sentence cluster bootstrap ({cfg['bootstrap_replicates']:,} replicates, seed <code>{cfg['seed']}</code>), resampling identical source clusters across compared models for paired contrasts. A pair is flagged iff <em>S</em> &lt; &tau;. Because MuCGEC references are human-verified alternatives rather than noisy annotator logs, the <em>reference-pair alarm rate</em> measures the risk of flagging valid paraphrases; it is not an empirical annotator error rate.</p>
 
 <!-- PAGE 4 -->
 <h3>3.2 Acceptable-Paraphrase Alarm Rates and Threshold Calibration</h3>
@@ -1145,9 +1139,9 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </tbody>
 </table>
 
-<p>Holding tokenization fixed at &tau; = {tau:.2f}, adding COW reduces held-out reference alarms from {word_alarm['flagged']}/{word_alarm['n']} ({pct(word_alarm['rate'])}) to {cow_alarm['flagged']}/{cow_alarm['n']} ({pct(cow_alarm['rate'])}). Across all {data['heldout_pairs']} pairs, COW alters the similarity of {cow['heldout_affected_pairs']} pairs, of which {cow['heldout_pairs_rescued_at_fixed_threshold']} cross &tau; = {tau:.2f}. The paired cluster-bootstrap reduction is <strong>{100 * cow_diff['difference']:.2f} percentage points</strong> (95% CI {ci_pct(cow_diff['ci95'])} pp). By contrast, the 30-group teaching list affects only {small['heldout_affected_pairs']} pairs and rescues {small['heldout_pairs_rescued_at_fixed_threshold']} pairs across &tau; = {tau:.2f}, confirming that lexicon coverage is a prerequisite for any practical effect.</p>
+<p>Holding tokenization fixed at &tau; = {tau:.2f}, adding COW reduces held-out reference alarms from {word_alarm['flagged']}/{word_alarm['n']} ({pct(word_alarm['rate'])}) to {cow_alarm['flagged']}/{cow_alarm['n']} ({pct(cow_alarm['rate'])}). Across all {data['heldout_pairs']} pairs, COW alters the similarity of {cow['heldout_affected_pairs']} pairs, of which {cow['heldout_pairs_rescued_at_fixed_threshold']} cross &tau; = {tau:.2f}. The paired cluster-bootstrap reduction is {100 * cow_diff['difference']:.2f} percentage points (95% CI {ci_pct(cow_diff['ci95'])} pp). By contrast, the 30-group teaching list affects only {small['heldout_affected_pairs']} pairs and rescues {small['heldout_pairs_rescued_at_fixed_threshold']} pairs across &tau; = {tau:.2f}, confirming that lexicon coverage is a prerequisite for any practical effect.</p>
 
-<p>Two further patterns stand out in Figure 1. First, at the same nominal threshold &tau; = {tau:.2f}, the character baseline triggers substantially fewer alarms ({pct(char_alarm['rate'])}) than word-level models ({pct(word_alarm['rate'])} and {pct(cow_alarm['rate'])}), demonstrating that changing the edit unit alters the score scale itself. Second, once each method is calibrated on the calibration split to keep alarms &le; {budget:.0%}, both Word and Word + COW select &tau; = {metrics['word_cow']['calibrated']['threshold']:.2f} and trigger identical held-out counts ({cal_word['flagged']}/602, {pct(cal_cow['rate'])})—showing that lexicon benefits depend strongly on the operating threshold and that finite-sample calibration overshoots the 5% target on held-out sentences.</p>
+<p>Two further patterns stand out in Figure 1. First, at the same nominal threshold &tau; = {tau:.2f}, the character baseline triggers substantially fewer alarms ({pct(char_alarm['rate'])}) than word-level models ({pct(word_alarm['rate'])} and {pct(cow_alarm['rate'])}), demonstrating that changing the edit unit alters the score scale itself. Second, once each method is calibrated on the calibration split to keep alarms &le; {budget:.0%}, both Word and Word + COW select &tau; = {metrics['word_cow']['calibrated']['threshold']:.2f} and flag the exact same {cal_word['flagged']}/602 held-out pairs ({pct(cal_cow['rate'])}). Choosing &tau; so calibration alarms stay &le; {budget:.0%} does not guarantee &le; {budget:.0%} on held-out sentences because of finite-sample variance across source groups, and the identical held-out counts show that lexicon gains depend strongly on the operating threshold.</p>
 
 <div class="figure-wrap">
   {fig1_svg}
@@ -1185,10 +1179,10 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   <div class="figure-caption"><strong>Figure 2.</strong> (A) Threshold-free sensitivity&ndash;burden trade-off curve plotting held-out 20% span-deletion detection against held-out accepted reference-pair alarm rate across all thresholds; AUCs carry 340-cluster bootstrap 95% CIs (Table 1). (B) Detection rates for 20% deletion and mechanical <span class="zh-inline">不</span>-insertion at fixed &tau; = {tau:.2f} and 5%-budget calibrated thresholds for all four rules; under the 5% budget, the hybrid substring rule (amber) is recalibrated independently on the calibration split (&tau; = {neg['recalibrated_5pct_threshold']:.2f}, 5.00% calibration alarm) and detects {neg_recal['hybrid_delete_span_total']}/340 ({pct(neg_recal['hybrid_delete_span_rate'])}) deletions overall ({neg_recal['hybrid_delete_span_cue_exclusive']} cue-only, {neg_recal['hybrid_delete_span_both']} both, {neg_recal['hybrid_delete_span_sim_exclusive']} similarity-only).</div>
 </div>
 
-<p><strong>What the scale-invariant trade-off curve reveals.</strong> Comparing Character and Word at the same nominal &tau; = {tau:.2f} confounds representation quality with score scaling. Sweeping all thresholds resolves that confound (Figure 2A) and uncovers two distinct effects:</p>
+<p><strong>What the scale-invariant trade-off curve reveals.</strong> Comparing Character and Word at the same nominal &tau; = {tau:.2f} confounds representation quality with score scaling. Sweeping all thresholds removes that confound (Figure 2A) and separates two effects:</p>
 <ul>
-  <li><strong>Consistent lexical lift under fixed tokenization:</strong> Word + COW achieves a higher trade-off AUC ({aucs['word_cow']['auc']:.4f}) than plain Word ({aucs['word']['auc']:.4f}), with a paired 340-cluster bootstrap gain of <strong>{auc_diffs['word_cow_minus_word']['difference']:+.4f}</strong> (95% CI {ci_num(auc_diffs['word_cow_minus_word']['ci95'], 4, True)}). At a matched 25% calibration budget (Table 2), COW detects {pct(budgets[0.25]['word_cow']['delete_span_detection'])} of deletions versus {pct(budgets[0.25]['word']['delete_span_detection'])} for plain Word.</li>
-  <li><strong>Probe&ndash;denominator alignment explains the character AUC advantage:</strong> Character-level achieves a higher overall AUC ({aucs['character']['auc']:.4f}; Word + COW minus Character = {auc_diffs['word_cow_minus_character']['difference']:+.4f}, 95% CI {ci_num(auc_diffs['word_cow_minus_character']['ci95'], 4, True)}). Crucially, however, Table 2 shows that at low review budgets (&le;10%&ndash;15%), <em>word-level models actually detect more deletions</em> ({pct(budgets[0.10]['word']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word']['delete_span_detection'])} for plain Word and {pct(budgets[0.10]['word_cow']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word_cow']['delete_span_detection'])} for Word + COW vs. {pct(budgets[0.10]['character']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['character']['delete_span_detection'])} for Character) because deleting a character span corrupts multi-character boundary words. Character detection surges vertically from {pct(budgets[0.20]['character']['delete_span_detection'])} to 100.00% between &tau; = 0.78 and 0.81 specifically because the deletion probe was defined as &lceil;0.20 &times; <em>L</em><sub>char</sub>&rceil; characters, concentrating character similarities just below 0.80. This illustrates a core methodological hazard: apparent model superiority can arise from alignment between the evaluation probe and the metric denominator rather than superior linguistic fidelity.</li>
+  <li><strong>Consistent lexical lift under fixed tokenization:</strong> Word + COW achieves a higher trade-off AUC ({aucs['word_cow']['auc']:.4f}) than plain Word ({aucs['word']['auc']:.4f}), with a paired 340-cluster bootstrap gain of {auc_diffs['word_cow_minus_word']['difference']:+.4f} (95% CI {ci_num(auc_diffs['word_cow_minus_word']['ci95'], 4, True)}). At a matched 25% calibration budget (Table 2), COW detects {pct(budgets[0.25]['word_cow']['delete_span_detection'])} of deletions versus {pct(budgets[0.25]['word']['delete_span_detection'])} for plain Word.</li>
+  <li><strong>Probe&ndash;denominator alignment explains the character AUC advantage:</strong> Character-level achieves a higher overall AUC ({aucs['character']['auc']:.4f}; Word + COW minus Character = {auc_diffs['word_cow_minus_character']['difference']:+.4f}, 95% CI {ci_num(auc_diffs['word_cow_minus_character']['ci95'], 4, True)}). However, Table 2 shows that at low review budgets (&le;10%&ndash;15%), <em>word-level models actually detect more deletions</em> ({pct(budgets[0.10]['word']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word']['delete_span_detection'])} for plain Word and {pct(budgets[0.10]['word_cow']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word_cow']['delete_span_detection'])} for Word + COW vs. {pct(budgets[0.10]['character']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['character']['delete_span_detection'])} for Character) because deleting a character span corrupts multi-character boundary words. Character detection jumps vertically from {pct(budgets[0.20]['character']['delete_span_detection'])} to 100.00% between &tau; = 0.78 and 0.81 specifically because the deletion probe was defined as &lceil;0.20 &times; <em>L</em><sub>char</sub>&rceil; characters, concentrating character similarities just below 0.80. Apparent superiority on a threshold-free curve can therefore arise from alignment between the perturbation definition and the metric denominator, not only from better linguistic matching.</li>
 </ul>
 
 <table class="data-table">
@@ -1211,24 +1205,24 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <!-- PAGE 6 -->
 <h3>Diagnostic Pairs, Probe Audit, and Substring Cue-Rule Recalibration</h3>
-<p>Lowering thresholds to a 5% review budget collapses 20% span-deletion detection to {cal_pert['delete_span_20pct']['flagged']}/340 ({pct(cal_pert['delete_span_20pct']['rate'])}) for Word + COW and 0/340 for Character. Even at &tau; = {tau:.2f}, word-level edit distance flags only {cow_pert['insert_negation']['flagged']}/{cow_pert['insert_negation']['n']} ({pct(cow_pert['insert_negation']['rate'])}) of the mechanical <span class="zh-inline">不</span>-insertion probes (0/253 for Character). Inspecting those {probe_audit['n_probes']} probes reveals an important measurement caveat: because insertion locates cues by substring search (<code>text.find</code>), {probe_audit['inserted_inside_four_words_count']} probes insert <span class="zh-inline">不</span> inside non-verb words (<span class="zh-inline">但是/可是/社会/机会</span>), and the <em>only two</em> pairs flagged at &tau; = {tau:.2f} (Items {probe_audit['flagged_at_0.80_word_cow'][0]['id']} and {probe_audit['flagged_at_0.80_word_cow'][1]['id']}) both split <span class="zh-inline">但是</span> (&ldquo;however&rdquo;) into <span class="zh-inline">但不是</span>. Accordingly, 2/253 (0.79%) measures insensitivity to a 1-character insertion stress test rather than empirical recall on verified semantic reversals—which requires human-verified polarity benchmarks. Two constructed diagnostic pairs (from 20 total) directly illustrate how adding a single <span class="zh-inline">不</span> can still receive a high score while a meaning-preserving paraphrase can receive a low score:</p>
+<p>Lowering thresholds to a 5% review budget collapses 20% span-deletion detection to {cal_pert['delete_span_20pct']['flagged']}/340 ({pct(cal_pert['delete_span_20pct']['rate'])}) for Word + COW and 0/340 for Character. Even at &tau; = {tau:.2f}, word-level edit distance flags only {cow_pert['insert_negation']['flagged']}/{cow_pert['insert_negation']['n']} ({pct(cow_pert['insert_negation']['rate'])}) of the mechanical <span class="zh-inline">不</span>-insertion probes (0/253 for Character). Inspecting those {probe_audit['n_probes']} probes reveals a measurement caveat: because insertion locates cues by substring search (<code>text.find</code>), {probe_audit['inserted_inside_four_words_count']} probes insert <span class="zh-inline">不</span> inside non-verb words (<span class="zh-inline">但是/可是/社会/机会</span>), and the <em>only two</em> pairs flagged at &tau; = {tau:.2f} (Items {probe_audit['flagged_at_0.80_word_cow'][0]['id']} and {probe_audit['flagged_at_0.80_word_cow'][1]['id']}) both split <span class="zh-inline">但是</span> (&ldquo;however&rdquo;) into <span class="zh-inline">但不是</span>. Accordingly, 2/253 (0.79%) measures insensitivity to a 1-character insertion stress test rather than recall on verified semantic reversals, which would require a human-verified polarity benchmark. Two constructed diagnostic pairs (from 20 total) directly illustrate how adding a single <span class="zh-inline">不</span> can still receive a high score while a meaning-preserving paraphrase can receive a low score:</p>
 
 <div class="example-box">
   <table class="example-table">
     <tr>
       <td class="ex-key">D09 (Negation)<br/>S = {float(diag['D09']['word_cow']):.3f}</td>
       <td class="ex-val"><span class="zh-inline">{esc(diag['D09']['a'])}</span> &nbsp;vs.&nbsp; <span class="zh-inline">{esc(diag['D09']['b'])}</span>
-        <span class="gloss">&ldquo;The teacher thinks this plan <em>can</em> be adopted.&rdquo; vs. &ldquo;&hellip;<em>cannot</em> be adopted.&rdquo; &mdash; Polarity flips with edit cost 1.</span></td>
+        <span class="gloss">&ldquo;The teacher thinks this plan <em>can</em> be adopted.&rdquo; vs. &ldquo;&hellip;<em>cannot</em> be adopted.&rdquo; (polarity flips with edit cost 1)</span></td>
     </tr>
     <tr>
       <td class="ex-key">D18 (Paraphrase)<br/>S = {float(diag['D18']['word_cow']):.3f}</td>
       <td class="ex-val"><span class="zh-inline">{esc(diag['D18']['a'])}</span> &nbsp;vs.&nbsp; <span class="zh-inline">{esc(diag['D18']['b'])}</span>
-        <span class="gloss">&ldquo;He did not attend the meeting because he was ill.&rdquo; vs. &ldquo;The reason for his absence was illness.&rdquo; &mdash; Meaning holds, syntax shifts.</span></td>
+        <span class="gloss">&ldquo;He did not attend the meeting because he was ill.&rdquo; vs. &ldquo;The reason for his absence was illness.&rdquo; (meaning holds, syntax shifts)</span></td>
     </tr>
   </table>
 </div>
 
-<p><strong>Constructive audit: pairing edit distance with a substring cue rule—and recalibrating to the same 5% budget.</strong> A direct zero-training extension pairs Word + COW with a check flagging any sentence pair whose non-overlapping count of five negation-associated substrings (<code>{esc(neg['cue_pattern'])}</code>) differs. Because the probe inserts <span class="zh-inline">不</span>, this rule triggers on all 253 probes by construction; the informative empirical test is how the combined rule behaves on genuine multi-reference pairs and on 20% span deletions once recalibrated fairly to the same 5% calibration budget:</p>
+<p><strong>Pairing edit distance with a substring cue rule under the same 5% budget.</strong> A direct zero-training extension pairs Word + COW with a check flagging any sentence pair whose non-overlapping count of five negation-associated substrings (<code>{esc(neg['cue_pattern'])}</code>) differs. Because the probe inserts <span class="zh-inline">不</span>, this rule triggers on all 253 probes by construction; the informative empirical test is how the combined rule behaves on genuine multi-reference pairs and on 20% span deletions once recalibrated fairly to the same 5% calibration budget:</p>
 
 <table class="data-table">
   <thead>
@@ -1286,11 +1280,11 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 <p class="note">*100% holds by construction for the mechanical <span class="zh-inline">不</span>-insertion probe and does not represent recall on verified polarity errors. Bolting the cue rule onto &tau; = 0.60 raises calibration alarms to {neg['uncalibrated_bolt_on_at_0.60_calibration']['flagged']}/1,320 ({pct(neg['uncalibrated_bolt_on_at_0.60_calibration']['rate'])}), violating the 5% budget; recalibrating to &le;5% forces &tau; down to {neg['recalibrated_5pct_threshold']:.2f} ({neg['recalibrated_5pct_calibration']['flagged']}/1,320 calibration; {neg_recal['hybrid_reference_flagged']}/602 held-out). &dagger;Of the {neg_recal['hybrid_delete_span_total']}/340 ({pct(neg_recal['hybrid_delete_span_rate'])}) deletions flagged by the recalibrated hybrid rule at &tau; = {neg['recalibrated_5pct_threshold']:.2f}, {neg_recal['hybrid_delete_span_cue_exclusive']} trigger by the cue rule only, {neg_recal['hybrid_delete_span_both']} triggers by both rules, and {neg_recal['hybrid_delete_span_sim_exclusive']} trigger by similarity <em>S</em> &lt; {neg['recalibrated_5pct_threshold']:.2f} alone (at &tau; = 0.80: {neg_080['hybrid_delete_span_sim_exclusive']} similarity-only, {neg_080['hybrid_delete_span_both']} both, and {neg_080['hybrid_delete_span_cue_exclusive']} cue-only = {neg_080['hybrid_delete_span_total']}/340).</p>
 
-<p>Error inspection of the {neg_080['added_reference_flagged']} held-out reference pairs with <em>S</em> &ge; {tau:.2f} newly flagged by the cue rule explains why the standalone substring regex already consumes {neg['standalone_calibration_mismatch']['flagged']}/1,320 ({pct(neg['standalone_calibration_mismatch']['rate'])}) of the calibration budget. Two distinct false-alarm mechanisms appear: (i) <strong>non-negation morpheme collisions</strong> (7 of 15 pairs)—most strikingly MuCGEC Item 699 (<em>S</em><sub>word+COW</sub> = 0.909), where revising <span class="zh-inline">我<strong>特别</strong>喜欢的音乐</span> (&ldquo;music I <em>especially</em> like&rdquo;) to <span class="zh-inline">我<strong>很</strong>喜欢的音乐</span> (&ldquo;music I <em>very much</em> like&rdquo;) triggers solely because <span class="zh-inline">特别</span> (&ldquo;especially&rdquo;) contains the substring <span class="zh-inline">别</span> (similarly <span class="zh-inline">未来</span> &ldquo;future&rdquo; matches <span class="zh-inline">未</span> in Item 344 and <span class="zh-inline">别人</span> &ldquo;others&rdquo; matches <span class="zh-inline">别</span> in Item 229); and (ii) <strong>lexicalized negation paraphrases</strong> (6 of 15 pairs), such as Item 247 (<em>S</em> = 0.947), pairing <span class="zh-inline">对个人健康<strong>不好</strong></span> (&ldquo;<em>not good</em> for health&rdquo;) with <span class="zh-inline">对个人健康<strong>有害</strong></span> (&ldquo;<em>harmful</em> to health&rdquo;). This diagnostic audit is more instructive than the synthetic 100% hit rate: naive substring polarity rules cannot simply be bolted onto an existing threshold without word-boundary/syntactic parsing and joint budget recalibration.</p>
+<p>Error inspection of the {neg_080['added_reference_flagged']} held-out reference pairs with <em>S</em> &ge; {tau:.2f} newly flagged by the cue rule explains why the standalone substring regex already consumes {neg['standalone_calibration_mismatch']['flagged']}/1,320 ({pct(neg['standalone_calibration_mismatch']['rate'])}) of the calibration budget. Two false-alarm patterns account for most of these cases: (i) non-negation morpheme collisions (7 of 15 pairs), such as MuCGEC Item 699 (<em>S</em><sub>word+COW</sub> = 0.909), where revising <span class="zh-inline">我<strong>特别</strong>喜欢的音乐</span> (&ldquo;music I <em>especially</em> like&rdquo;) to <span class="zh-inline">我<strong>很</strong>喜欢的音乐</span> (&ldquo;music I <em>very much</em> like&rdquo;) triggers solely because <span class="zh-inline">特别</span> (&ldquo;especially&rdquo;) contains the substring <span class="zh-inline">别</span> (similarly <span class="zh-inline">未来</span> &ldquo;future&rdquo; matches <span class="zh-inline">未</span> in Item 344 and <span class="zh-inline">别人</span> &ldquo;others&rdquo; matches <span class="zh-inline">别</span> in Item 229); and (ii) lexicalized negation paraphrases (6 of 15 pairs), such as Item 247 (<em>S</em> = 0.947), pairing <span class="zh-inline">对个人健康<strong>不好</strong></span> (&ldquo;<em>not good</em> for health&rdquo;) with <span class="zh-inline">对个人健康<strong>有害</strong></span> (&ldquo;<em>harmful</em> to health&rdquo;). Naive substring rules therefore cannot simply be added to an existing threshold without word-boundary or syntactic checks and joint budget recalibration.</p>
 
 <!-- PAGE 7 -->
 <h3>3.4 Multi-Annotator Aggregation: Group Size, Capacity Caps, and Exposure Confounding</h3>
-<p>Because MuCGEC does not preserve stable annotator identities, worker-level rules are audited via controlled simulations executed directly through the core aggregation module (<code>assess_annotations</code>). Three distinct structural behaviours emerge.</p>
+<p>Because MuCGEC does not preserve stable annotator identities, worker-level rules are audited via controlled simulations executed directly through the core aggregation module (<code>assess_annotations</code>). Three structural effects appear.</p>
 
 <p><strong>1. Small-group cascade (<em>k</em> &le; 4).</strong> Suppose one annotator submits an unrelated sentence while the remaining <em>k</em> &minus; 1 annotators submit identical text. Because a submission is flagged when peer disagreements reach &lceil;0.30 &times; (<em>k</em> &minus; 1)&rceil;, every agreeing annotator in a 3- or 4-person group still disagrees with the lone dissenter (1/2 = 50% or 1/3 = 33.3% &ge; 30%) and is flagged alongside the dissenter:</p>
 
@@ -1307,7 +1301,7 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <p><strong>2. Hard top-10% cap as capacity limit, not quality estimate.</strong> In a second simulation with {top['simulated_workers']} annotators each labelling {n_sim_sent} sentences, two annotators (<code>w08</code>, <code>w09</code>) systematically diverge from the group (both accumulating <em>C</em> = 20 &gt; 3 flags). Because &lceil;0.10 &times; 10&rceil; = 1 permits only one worker in the alert queue, deterministic ID tie-breaking selects <code>{', '.join(top['selected'])}</code> and silently omits <code>w09</code> despite identical statistical evidence.</p>
 
-<p><strong>3. Unequal-workload sensitivity under uniform <em>C</em><sub><em>w</em></sub> &gt; 3 eligibility.</strong> In production platforms, annotators rarely label identical sentence counts. To isolate how workload exposure and sample size interact with task-level ranking—independently of the <em>k</em> &le; 4 cascade—I construct a {uw['n_sentences']}-sentence simulation ({uw['min_workers_per_sentence']}&ndash;{uw['max_workers_per_sentence']} annotators per sentence, at most one dissenter per flagged sentence) with 10 annotators whose assigned volumes range from 8 to 100 sentences. Table 3 applies the <strong>same <em>C</em><sub><em>w</em></sub> &gt; 3 eligibility gate</strong> from the thesis consistently across three ranking statistics on the outputs of <code>assess_annotations</code>:</p>
+<p><strong>3. Unequal-workload sensitivity under uniform <em>C</em><sub><em>w</em></sub> &gt; 3 eligibility.</strong> In production platforms, annotators rarely label identical sentence counts. To isolate how workload exposure and sample size interact with task-level ranking (independent of the <em>k</em> &le; 4 cascade), I construct a {uw['n_sentences']}-sentence simulation ({uw['min_workers_per_sentence']}&ndash;{uw['max_workers_per_sentence']} annotators per sentence, at most one dissenter per flagged sentence) with 10 annotators whose assigned volumes range from 8 to 100 sentences. Table 3 applies the same <em>C</em><sub><em>w</em></sub> &gt; 3 eligibility gate from the thesis consistently across three ranking statistics on the outputs of <code>assess_annotations</code>:</p>
 
 <table class="data-table">
   <thead>
@@ -1328,23 +1322,23 @@ def build_english_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 <p class="note"><strong>Table 3.</strong> Task-level ranking sensitivity on a constructed {uw['n_sentences']}-sentence single-channel (<code>grammar</code>) unequal-workload simulation (all three rules apply <em>C</em><sub><em>w</em></sub> &gt; 3 and a top-10% queue of 1 slot; <code>w10</code> is excluded by <em>C</em> &le; 3 under all rules). Wilson LCB denotes the 95% Wilson score lower confidence bound [5] (<em>z</em> = 1.96). Because disagreement rates are set by construction, this check illustrates ranking sensitivity to exposure and sample size rather than empirical error-detection accuracy.</p>
 
-<p>Even with identical <em>C</em><sub><em>w</em></sub> &gt; 3 filtering, the three criteria select three different workers for the single review slot. Raw count <em>C</em><sub><em>w</em></sub> selects high-volume worker <code>w01</code> (10/100 = 10.0%) over higher-rate profiles with smaller exposure; raw proportion <em>C</em><sub><em>w</em></sub> / <em>N</em><sub><em>w</em></sub> selects the smallest eligible sample <code>w09</code> (4/8 = 50.0%), whose point estimate has wide sampling uncertainty; the <strong>95% Wilson lower confidence bound</strong> [5] shrinks small-sample proportions conservatively without penalizing volume, placing <code>w08</code> (9/20 = 45.0%, LCB 25.82%) ahead of both <code>w09</code> (21.52%) and <code>w01</code> (5.52%). Which criterion is appropriate depends on operational goals, but any ranking must be interpreted alongside exposure <em>N</em><sub><em>w</em></sub> and audited error logs.</p>
+<p>Even with identical <em>C</em><sub><em>w</em></sub> &gt; 3 filtering, the three criteria select three different workers for the single review slot. Raw count <em>C</em><sub><em>w</em></sub> selects high-volume worker <code>w01</code> (10/100 = 10.0%) over higher-rate profiles with smaller exposure; raw proportion <em>C</em><sub><em>w</em></sub> / <em>N</em><sub><em>w</em></sub> selects the smallest eligible sample <code>w09</code> (4/8 = 50.0%), whose point estimate has wide sampling uncertainty; the 95% Wilson lower confidence bound [5] shrinks small-sample proportions conservatively without penalizing volume, placing <code>w08</code> (9/20 = 45.0%, LCB 25.82%) ahead of both <code>w09</code> (21.52%) and <code>w01</code> (5.52%). Which criterion is appropriate depends on operational goals, but any ranking must be interpreted alongside exposure <em>N</em><sub><em>w</em></sub> and audited error logs.</p>
 
 <!-- PAGE 8 -->
 <h2>4. Discussion, Practical Recommendations, and Reproducibility</h2>
 
 <h3>4.1 Synthesis and Deployment Recommendations</h3>
-<p>Evaluating the 2021 methodology through controlled ablations, scale-invariant trade-off curves, and aggregation simulations clarifies a recurring lesson in data-intensive systems: <strong>an intuitive pipeline refinement can improve one summary number while leaving critical error modes untouched—or even inverting priorities downstream.</strong> Specifically, synonym matching genuinely reduces lexical-paraphrase alarms under identical tokenization, yet its practical leverage depends heavily on threshold calibration, word-level edit distance can miss short, meaning-altering edits—especially when only a single negation marker changes—and its sentence-level improvements can be overridden by group-size cascades or workload-biased task ranking. Based on these findings, three concrete design upgrades follow for deploying annotation quality control:</p>
+<p>At fixed &tau; = {tau:.2f}, adding COW reduces alarms on the {data['heldout_pairs']} held-out reference pairs by {cow['heldout_pairs_rescued_at_fixed_threshold']} pairs (from {word_alarm['flagged']} to {cow_alarm['flagged']}). After calibrating each variant to the same 5% alarm budget on the calibration split, however, plain word matching and Word + COW flag the exact same {cal_cow['flagged']} pairs ({pct(cal_cow['rate'])}). Evaluating a lexicon therefore cannot be separated from threshold selection. Together with the §3.3&ndash;3.4 checks, which show that word-level edit distance can miss short, meaning-altering edits (especially when only a single negation marker changes) and that small groups or uneven workloads alter review queues, the results show why sentence-level similarity alone is insufficient to govern human review.</p>
 <ol>
-  <li><strong>Pair similarity triage with targeted semantic guards and source context.</strong> Combine word-level similarity with explicit polarity, numeric, and entity-change cues, and present reviewers with the source sentence, competing rewrites, and peer comparison count so automated flags serve as transparent evidence rather than error labels.</li>
-  <li><strong>Calibrate jointly on burden and sensitivity rather than fixed nominal scores.</strong> Because character and word denominators induce different score scales, thresholds should be compared via matched-budget or ROC-like trade-off curves on domain review data rather than fixed rules such as &tau; = 0.80.</li>
-  <li><strong>Decouple review capacity from exposure-adjusted statistical risk.</strong> Require <em>k</em> &ge; 5 annotators (at least 4 peers per submission) where 30% consensus rules are used—or adjust the peer fraction explicitly for small <em>k</em>—replace raw count ranking with exposure-aware uncertainty bounds (such as Wilson LCB or hierarchical Beta-Binomial shrinkage), and log audit outcomes rather than truncating evidence at an arbitrary top-10% cutoff.</li>
+  <li><strong>Pair similarity triage with targeted semantic guards and source context.</strong> Combine word-level similarity with explicit polarity, numeric, and entity-change cues, and present reviewers with the source sentence, competing rewrites, and peer comparison count so automated flags serve as auditable evidence instead of error labels.</li>
+  <li><strong>Calibrate jointly on burden and sensitivity.</strong> Because character and word denominators induce different score scales, thresholds should be compared via matched-budget or ROC-like trade-off curves on domain review data rather than relying on a fixed nominal cutoff such as &tau; = 0.80.</li>
+  <li><strong>Decouple review capacity from exposure-adjusted statistical risk.</strong> Where 30% consensus rules are used, assign at least <em>k</em> &ge; 5 annotators (four peers per submission) or adjust the peer fraction explicitly for smaller <em>k</em>. Replace raw count ranking with exposure-aware bounds such as Wilson LCB or hierarchical Beta-Binomial shrinkage, and log full audit outcomes instead of truncating evidence at an arbitrary top-10% cutoff.</li>
 </ol>
 
 <h3>4.2 Limitations and Next-Step Experimental Protocol</h3>
-<p>Four scope boundaries govern how these results should be interpreted. First, MuCGEC reflects L2 learner sentences rather than K12 native student essays; absolute alarm rates cannot be extrapolated directly across domains. Second, because reference pairs lack gold annotator-error labels and perturbations are synthetic stress tests, neither yields real-world review precision or recall. Third, COW synset lookup performs no word-sense disambiguation and may occasionally merge context-incompatible words. Fourth, this study audits the triage mechanism itself and does not measure downstream gains on GEC or essay-scoring models.</p>
+<p>Four scope boundaries govern how these results should be interpreted. First, MuCGEC reflects L2 learner sentences whereas the target setting consists of K12 native student essays; absolute alarm rates cannot be extrapolated directly across domains. Second, because reference pairs lack gold annotator-error labels and perturbations are synthetic stress tests, neither yields real-world review precision or recall. Third, COW synset lookup performs no word-sense disambiguation and may occasionally merge context-incompatible words. Fourth, this study audits the triage mechanism itself and does not measure downstream gains on GEC or essay-scoring models.</p>
 
-<p>A decisive next-stage evaluation would collect a modest, shareable domain benchmark containing source essays, multiple annotator rewrites with persistent worker IDs and workload logs, and independent expert adjudication—crucially including a <strong>stratified random audit of unflagged sentences</strong> so false-negative rates and true precision-at-budget can be estimated without selection bias.</p>
+<p>A natural next step is to collect a modest, shareable domain benchmark containing source essays, multiple annotator rewrites with persistent worker IDs and workload logs, and independent expert adjudication. Including a stratified random audit of unflagged sentences would allow false-negative rates and true precision-at-budget to be estimated without selection bias.</p>
 
 <h3>4.3 Computational Specifications and Reproducibility</h3>
 <p>All code runs deterministically on CPU with no model training. Inputs undergo Unicode NFKC normalization with whitespace removed and punctuation preserved; word-level variants share <code>jieba 0.42.1</code> (<code>HMM=False</code>) and identical lexicon additions [4]. Public COW parsing retains {cow['lexicon_groups']:,} synsets covering {cow['lexicon_unique_terms']:,} unique lemmas with symmetric within-synset matching only. Data splits and cluster bootstraps use fixed seed <code>{cfg['seed']}</code>; 12 unit tests verify DP invariants, empty-string boundaries, non-transitivity, small-group cascades, channel isolation, and zero cross-split leakage. Complete source code, frozen public-data download scripts with upstream licenses, pairwise CSV outputs, extended analyses (<code>results/extended_analysis.json</code>), and SHA-256 input/output checksums (<code>results/run_manifest.json</code>) are provided at:</p>
@@ -1503,7 +1497,6 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 <body>
 
 <!-- PAGE 1 -->
-<div class="kicker">研究报告 · 硕士论文方法提炼与可复现统计评估</div>
 <h1 class="doc-title">中文作文标注中的分歧检测与人工复核</h1>
 <div class="doc-subtitle">基于硕士论文第 5.6.2 节的方法提炼与可复现统计评估</div>
 
@@ -1515,7 +1508,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <div class="abstract-box">
   <div class="abstract-title">摘要</div>
-  <p>为中文作文自动批改准备训练语料时，两位标注员常常会以措辞不同但同样合理的方式修改同一病句。若仅做字面严格匹配，系统就会把合理改写当成分歧频频报警，显著加重人工审核负担。针对这一问题，本人 2021 年硕士论文第 5.6.2 节提出了两步质检方法：在词级编辑距离中<strong>将同义词替换的代价设为零</strong>，再结合句级分歧比例与任务级排序筛选人工复核名单。鉴于当年实习机构的中小学作文数据与内部词库不可公开且现已无法取得，本文说明 2021 年论文记载的方法及本次补定的实现细节，并在固定版本的 MuCGEC 多参考公开语料（清洗后 {data['usable_rows']:,} 条原句，按原句严格分组切分）与开源词库 Chinese Open WordNet（COW）上检验“零代价同义替换”是否达到预期效果。在 {data['heldout_pairs']} 对留出参考改写上，固定阈值 &tau; = {tau:.2f} 时，加入 COW 将报警数从 <strong>{word_alarm['flagged']} 对降至 {cow_alarm['flagged']} 对</strong>（{pct(word_alarm['rate'])} 降至 {pct(cow_alarm['rate'])}，配对差值 {100 * cow_diff['difference']:.2f} 个百分点，95% 原句簇 CI {ci_pct(cow_diff['ci95'])}），并在阈值无关的 20% 删段权衡曲线上相对纯词级提升 AUC（{aucs['word_cow']['auc']:.4f} vs. {aucs['word']['auc']:.4f}）；但按校准集 5% 预算分别校准后，两种词级方案触发数完全相同（均为 <strong>{cal_cow['flagged']}/602</strong>，{pct(cal_cow['rate'])}）。进一步的压力测试与多人规则检查（§3.3&ndash;3.4）表明：词级方法在 &tau; = {tau:.2f} 下对 {cow_pert['insert_negation']['n']} 条机械插入“不”字的扰动样本仅触发 {cow_pert['insert_negation']['flagged']} 条（{pct(cow_pert['insert_negation']['rate'])}），字符级与词级之间的差异受分母尺度影响，而小组规模和工作量不均也会改变最终复核名单——由此说明自动分歧分数应作为经过校准的复核初筛线索，而非直接判定标注正误的标准。</p>
+  <p>为中文作文自动批改准备训练语料时，两位标注员常常会以措辞不同但同样合理的方式修改同一病句。若仅做字面严格匹配，系统就会把合理改写当成分歧频频报警，增加需要人工复核的句对数量。针对这一问题，本人 2021 年硕士论文第 5.6.2 节提出了两步质检方法：在词级编辑距离中将同义词替换的代价设为零，再结合句级分歧比例与任务级排序筛选人工复核名单。鉴于当年实习机构的中小学作文数据与内部词库不可公开且现已无法取得，本文说明 2021 年论文记载的方法及本次补定的实现细节，并在固定版本的 MuCGEC 多参考公开语料（清洗后 {data['usable_rows']:,} 条原句，按原句严格分组切分）与开源词库 Chinese Open WordNet（COW）上检验“零代价同义替换”是否达到预期效果。在 {data['heldout_pairs']} 对留出参考改写上，固定阈值 &tau; = {tau:.2f} 时，加入 COW 将报警数从 {word_alarm['flagged']} 对降至 {cow_alarm['flagged']} 对（{pct(word_alarm['rate'])} 降至 {pct(cow_alarm['rate'])}，配对差值 {100 * cow_diff['difference']:.2f} 个百分点，95% 原句簇 CI {ci_pct(cow_diff['ci95'])}），并在阈值无关的 20% 删段权衡曲线上相对纯词级提升 AUC（{aucs['word_cow']['auc']:.4f} vs. {aucs['word']['auc']:.4f}）；但按校准集 5% 预算分别校准后，两种词级方案在留出集上标出的是完全相同的 {cal_cow['flagged']}/602 对（{pct(cal_cow['rate'])}）。压力测试（§3.3）表明，词级方法在 &tau; = {tau:.2f} 下对 {cow_pert['insert_negation']['n']} 条机械插入“不”字的扰动样本仅触发 {cow_pert['insert_negation']['flagged']} 条（{pct(cow_pert['insert_negation']['rate'])}），且字符级与词级之间的差异受分母尺度影响。多人规则检查（§3.4）进一步显示，小组规模和工作量不均也会改变最终复核名单，因此自动分歧分数更适合作为经过校准的复核初筛线索，而非直接判定标注正误的标准。</p>
 </div>
 
 <h2>1. 问题定义与工作流背景</h2>
@@ -1533,7 +1526,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 <p>甲和乙都正确修正了病句且保留了“比赛因雨推迟”的含义，差异仅在于近义词选择（因为/由于、推迟/延期）；反之，增添一个否定词“没有”只涉及极少编辑操作，却彻底反转了原句真值。因此，标注质检方法面临典型的统计权衡：既要压低合理同义改写带来的无效复核负担，又要尽量避免漏检会改变原意的局部错误。</p>
 
 <h3>1.1 研究范围与方法来源说明</h3>
-<p>本文提炼并形式化了本人 2021 年工程硕士论文《中文作文标注平台的设计与实现》第 5.6.2 节（正文第 71&ndash;73 页，人工审核流程见第 5.4 节）的核心质检方法 [1]。原平台在创建任务时随机抽取部分作文供多位标注员重复标注，完成后先按原句归集结果，再将<strong>语法修改</strong>与<strong>流利度修改</strong>拆分至独立分组进行比较，避免为提升表达流畅度而调整语序的改写与仅修正病句的改写混在同一集合中。比较程序读取修改生效后的纯文本，审核员复核时可同步回看原句与各份改写。</p>
+<p>本文提炼并形式化了本人 2021 年工程硕士论文《中文作文标注平台的设计与实现》第 5.6.2 节（正文第 71&ndash;73 页，人工审核流程见第 5.4 节）的核心质检方法 [1]。原平台在创建任务时随机抽取部分作文供多位标注员重复标注，完成后先按原句归集结果，再将语法修改与流利度修改拆分至独立分组进行比较，避免为提升表达流畅度而调整语序的改写与仅修正病句的改写混在同一集合中。比较程序读取修改生效后的纯文本，审核员复核时可同步回看原句与各份改写。</p>
 
 <p>由于原平台代码、中小学作文数据及部门自建词库属于当年实习机构内部资产，既不可对外公开，离职后也已无法取得，本文第 1&ndash;2 节说明 2021 年论文记载的质检方法，并标出本次验证补定的实现细节；第 3 节则全部基于固定版本的公开语料（MuCGEC）与开源词库（COW）构建独立、可复现的统计评估管线。第 3 节的所有数值均刻画该方法在公开数据上的行为特征，不用于推断原企业历史系统的业务指标。</p>
 
@@ -1557,10 +1550,10 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </table>
 </div>
 
-<p>仅按词形比对时有两处不同（<em>D</em> = 2，<em>L</em> = 7，<em>S</em> = 0.714）。使用第 3 节的公开 COW 词库实测时，“推迟/延期”共享同一义集而“因为/由于”未匹配，因此 <em>D</em> 由 2 降至 1，<em>S</em> 由 <strong>0.714 升至 0.857</strong>，恰好跨过 0.80 阈值（若领域词库同时收录两组同义词，则 <em>D</em> = 0，<em>S</em> = 1.000）。由此可立即看出两项数学性质：第一，在同一分词器下将部分替换代价从 1 降至 0 必然使 <em>S</em> 单调不降，因此“分数变高”本身并不是效果证明，必须检验其是否减少合理改写误报且未掩盖关键错误；第二，由于多义词的重叠同义词集不具备传递性，1 &minus; <em>S</em> 不满足度量公理中的三角不等式，应视为启发式差异度而非严格语义距离。</p>
+<p>仅按词形比对时有两处不同（<em>D</em> = 2，<em>L</em> = 7，<em>S</em> = 0.714）。使用第 3 节的公开 COW 词库实测时，“推迟/延期”共享同一义集而“因为/由于”未匹配，因此 <em>D</em> 由 2 降至 1，<em>S</em> 由 0.714 升至 0.857，恰好跨过 0.80 阈值（若领域词库同时收录两组同义词，则 <em>D</em> = 0，<em>S</em> = 1.000）。由此可立即看出两项数学性质：第一，在同一分词器下将部分替换代价从 1 降至 0 必然使 <em>S</em> 单调不降，因此“分数变高”本身并不是效果证明，必须检验其是否减少合理改写误报且未掩盖关键错误；第二，由于多义词的重叠同义词集不具备传递性，1 &minus; <em>S</em> 不满足度量公理中的三角不等式，应视为启发式差异度而非严格语义距离。</p>
 
 <h3>2.2 标注记录级分歧标记与任务级复核汇总</h3>
-<p>在同一原句与标注类型（通道）下，设共有 <em>k</em> 位标注员。每份改写与其他 <em>k</em> &minus; 1 份两两比较，当 <em>S</em> &lt; &tau; 时记一次差异；若差异数达到其他成员数的 30%（即至少 &lceil;0.30 &times; (<em>k</em> &minus; 1)&rceil; 次），则标记该条标注记录并记入对应标注员名下。整个任务完成后，统计每位标注员<strong>被标记的标注记录数 <em>C</em><sub><em>w</em></sub>（同一原句按标注类型分别计数</strong>；例如同一人在 2 条原句的语法与流利度两类标注上均被标记，则累计 <em>C</em><sub><em>w</em></sub> = 4）。当 <em>C</em><sub><em>w</em></sub> &gt; 3 且位列任务内前 10%（&lceil;0.10 &times; <em>W</em>&rceil;）时，系统将风险提示连同问题标注记录发送给组长与审核员复核 [1]。</p>
+<p>在同一原句与标注类型（通道）下，设共有 <em>k</em> 位标注员。每份改写与其他 <em>k</em> &minus; 1 份两两比较，当 <em>S</em> &lt; &tau; 时记一次差异；若差异数达到其他成员数的 30%（即至少 &lceil;0.30 &times; (<em>k</em> &minus; 1)&rceil; 次），则标记该条标注记录并记入对应标注员名下。整个任务完成后，统计每位标注员被标记的标注记录数 <em>C</em><sub><em>w</em></sub>（同一原句按标注类型分别计数；例如同一人在 2 条原句的语法与流利度两类标注上均被标记，则累计 <em>C</em><sub><em>w</em></sub> = 4）。当 <em>C</em><sub><em>w</em></sub> &gt; 3 且位列任务内前 10%（&lceil;0.10 &times; <em>W</em>&rceil;）时，系统将风险提示连同问题标注记录发送给组长与审核员复核 [1]。</p>
 
 <table class="data-table">
   <thead>
@@ -1576,7 +1569,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 
 <h3>2.3 三个可检验的方法论问题</h3>
-<p>在运行实验前，上述两层设计自然引出三个数据科学核心问题——即如何辨别指标变化究竟来自方法本身、尺度变化还是汇总偏差：</p>
+<p>本次评估围绕三个问题展开：</p>
 <ol>
   <li><strong>收益归因：</strong>在严格固定分词器时，同义词匹配究竟能减少多少合理改写误报？字符级与词级之间的差异，有多少只是分母尺度变化所致？</li>
   <li><strong>敏感度与负担权衡：</strong>在相同审核负担预算或阈值无关比较下，哪些语义变化（内容缺失、否定反转）容易漏检？增加针对性补充规则会付出多大误报代价？</li>
@@ -1615,20 +1608,9 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </tbody>
 </table>
 
-<p>三个词级方案共享同一分词器与增补词条，因此它们之间的差异可以严格归因于同义词替换代价；而从字符切换为词同时改变了编辑单元与分母 <em>L</em>，因此必须在 §3.3 中引入阈值无关权衡曲线才能公平比较。需要说明的是，公开 COW 是在初试发现 30 组小词表覆盖极低后补充引入的；尽管所有阈值均未接触留出集，整体研究仍应界定为<strong>探索性统计评估</strong>而非预注册盲测。</p>
+<p>三个词级方案共享同一分词器与增补词条，因此它们之间的差异可以严格归因于同义词替换代价；而从字符切换为词同时改变了编辑单元与分母 <em>L</em>，因此必须在 §3.3 中引入阈值无关权衡曲线才能公平比较。需要说明的是，公开 COW 是在初试发现 30 组小词表覆盖极低后补充引入的；尽管所有阈值均未接触留出集，整体研究仍应界定为探索性统计评估而非预注册盲测。</p>
 
-<p><strong>不确定性量化与解释边界：</strong>同一原句产生的多对参考并不独立，因此本文所有 95% 置信区间（触发率、配对差值及权衡 AUC）均采用<strong>按原句成组的 cluster bootstrap</strong>（{cfg['bootstrap_replicates']:,} 次重采样，种子 <code>{cfg['seed']}</code>），在配对比较两种方法时每次抽取同一批原句簇。当 <em>S</em> &lt; &tau; 时记一次分歧提示。由于 MuCGEC 参考均经人工审核，<em>参考答案对触发率</em>衡量的是合理改写引发多余复核负担的风险，并非真实标注员错误率。</p>
-
-<div class="two-col">
-  <div class="card">
-    <div class="card-title">为何采用成组 Bootstrap</div>
-    <p>留出集中的 {data['heldout_pairs']} 对参考仅来自 {data['heldout_pair_source_groups']} 条多参考原句（留出集单句最多 {max_refs['heldout']} 份参考，校准集最多 {max_refs['calibration']} 份）。若将句对视作独立样本会人为收窄置信区间；按原句整簇重采样可如实保留句内相关性。</p>
-  </div>
-  <div class="card">
-    <div class="card-title">校准集与留出集的有限样本漂移</div>
-    <p>在校准集上控制触发率 &le; 5% 并不能保证留出集严格 &le; 5%，因为跨原句簇存在有限样本方差——这在将离线阈值迁移至真实审核队列时必须留出冗余余量。</p>
-  </div>
-</div>
+<p><strong>不确定性量化与解释边界：</strong>留出集中的 {data['heldout_pairs']} 对参考来自 {data['heldout_pair_source_groups']} 条多参考原句（留出集单句最多 {max_refs['heldout']} 份参考，校准集最多 {max_refs['calibration']} 份）。同一原句产生的多对参考存在句内相关性，若将其视作独立样本会人为收窄置信区间，因此本文所有 95% 置信区间（触发率、配对差值及权衡 AUC）均采用按原句成组的 cluster bootstrap（{cfg['bootstrap_replicates']:,} 次重采样，种子 <code>{cfg['seed']}</code>），在配对比较两种方法时每次抽取同一批原句簇。当 <em>S</em> &lt; &tau; 时记一次分歧提示。由于 MuCGEC 参考均经人工审核，<em>参考答案对触发率</em>衡量的是合理改写被标记提示的风险，并非真实标注员错误率。</p>
 
 <!-- PAGE 4 -->
 <h3>3.2 合理改写上的触发率与阈值校准</h3>
@@ -1650,9 +1632,9 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </tbody>
 </table>
 
-<p>在相同分词与固定阈值 &tau; = {tau:.2f} 下，加入 COW 使留出集参考提示数从 {word_alarm['flagged']}/{word_alarm['n']}（{pct(word_alarm['rate'])}）降至 {cow_alarm['flagged']}/{cow_alarm['n']}（{pct(cow_alarm['rate'])}）。词库共改变了 {cow['heldout_affected_pairs']} 对参考的分数，其中 {cow['heldout_pairs_rescued_at_fixed_threshold']} 对跨过阈值，触发率配对差值为 <strong>{100 * cow_diff['difference']:.2f} 个百分点</strong>（95% CI {ci_pct(cow_diff['ci95'])}）。相比之下，30 组教学小词表仅改变 {small['heldout_affected_pairs']} 对的分数，跨过阈值的为 {small['heldout_pairs_rescued_at_fixed_threshold']} 对，说明词库覆盖度是同义词策略能否起效的前提。</p>
+<p>在相同分词与固定阈值 &tau; = {tau:.2f} 下，加入 COW 使留出集参考提示数从 {word_alarm['flagged']}/{word_alarm['n']}（{pct(word_alarm['rate'])}）降至 {cow_alarm['flagged']}/{cow_alarm['n']}（{pct(cow_alarm['rate'])}）。词库共改变了 {cow['heldout_affected_pairs']} 对参考的分数，其中 {cow['heldout_pairs_rescued_at_fixed_threshold']} 对跨过阈值，触发率配对差值为 {100 * cow_diff['difference']:.2f} 个百分点（95% CI {ci_pct(cow_diff['ci95'])}）。相比之下，30 组教学小词表仅改变 {small['heldout_affected_pairs']} 对的分数，跨过阈值的为 {small['heldout_pairs_rescued_at_fixed_threshold']} 对，说明词库覆盖度是同义词策略能否起效的前提。</p>
 
-<p>结合图 1 还可观察到两点关键现象：第一，在同一固定阈值 0.80 下，字符级基线仅触发 {pct(char_alarm['rate'])}，明显低于词级方案（{pct(word_alarm['rate'])} 与 {pct(cow_alarm['rate'])}），直接印证了“更换分词粒度会改变分数尺度”；第二，按校准集 &le; {budget:.0%} 预算分别校准后，纯词级与词级＋COW 均选出 &tau; = {metrics['word_cow']['calibrated']['threshold']:.2f}，在留出集上提示数完全相同（均为 {cal_word['flagged']}/602，{pct(cal_cow['rate'])}），既高于 5% 设定目标，也表明词库收益高度依赖于所处的工作阈值区间。</p>
+<p>结合图 1 还可观察到两点现象：第一，在同一固定阈值 0.80 下，字符级基线仅触发 {pct(char_alarm['rate'])}，明显低于词级方案（{pct(word_alarm['rate'])} 与 {pct(cow_alarm['rate'])}），印证了更换分词粒度会改变分数尺度；第二，按校准集 &le; {budget:.0%} 预算分别校准后，纯词级与词级＋COW 均选出 &tau; = {metrics['word_cow']['calibrated']['threshold']:.2f}，且在留出集上标出的是完全相同的 {cal_word['flagged']}/602 对（{pct(cal_cow['rate'])}）。由于跨原句簇存在有限样本波动，在校准集上控制触发率 &le; {budget:.0%} 并不能保证留出集严格 &le; {budget:.0%}，同时也表明词库收益高度依赖于所处的工作阈值区间。</p>
 
 <div class="figure-wrap">
   {fig1_svg}
@@ -1678,10 +1660,10 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   <div class="figure-caption"><strong>图 2.</strong> (A) 阈值无关的敏感度&ndash;负担权衡曲线（横轴：留出集参考答案对触发率；纵轴：20% 连续删段检出率）；图例给出留出集上的精确 AUC，其按 340 条原句成组 bootstrap 估计的 95% 置信区间见表 1。(B) 固定阈值 &tau; = {tau:.2f} 与 5% 校准预算下四种规则对 20% 删段及机械插“不”探针的检出率；在 5% 校准预算下，混合子串方案（橙色）已按同一校准集重新选定阈值（&tau; = {neg['recalibrated_5pct_threshold']:.2f}，校准集触发 5.00%），整体检出 {neg_recal['hybrid_delete_span_total']}/340（{pct(neg_recal['hybrid_delete_span_rate'])}）对删段（{neg_recal['hybrid_delete_span_cue_exclusive']} 对仅命中子串规则、{neg_recal['hybrid_delete_span_both']} 对同时命中、{neg_recal['hybrid_delete_span_sim_exclusive']} 对仅命中相似度）。</div>
 </div>
 
-<p><strong>阈值无关权衡曲线揭示的两层深层机制：</strong>由于字符级与词级分数尺度不同，在全阈值上绘制敏感度&ndash;负担权衡曲线（图 2A）才能消除尺度混杂，并揭示出两个极具启发性的结果：</p>
+<p><strong>阈值无关权衡曲线的结果：</strong>由于字符级与词级分数尺度不同，在全阈值上绘制敏感度&ndash;负担权衡曲线（图 2A）可以消除尺度混杂，从中可见两点现象：</p>
 <ul>
-  <li><strong>控制分词后，COW 具备稳定的阈值无关增益：</strong>词级＋COW 的整体权衡 AUC（{aucs['word_cow']['auc']:.4f}）高于纯词级（{aucs['word']['auc']:.4f}），340 原句簇配对差值为 <strong>{auc_diffs['word_cow_minus_word']['difference']:+.4f}</strong>（95% CI {ci_num(auc_diffs['word_cow_minus_word']['ci95'], 4, True)}）。在表 2 的 25% 匹配校准预算下，COW 的删段检出率为 {pct(budgets[0.25]['word_cow']['delete_span_detection'])}，明显高于纯词级的 {pct(budgets[0.25]['word']['delete_span_detection'])}。</li>
-  <li><strong>字符级整体 AUC 占优的本质是“探针构造与度量分母对齐”：</strong>字符级的整体 AUC 达到 {aucs['character']['auc']:.4f}（词级＋COW 减字符级 = {auc_diffs['word_cow_minus_character']['difference']:+.4f}，95% CI {ci_num(auc_diffs['word_cow_minus_character']['ci95'], 4, True)}）。但细看表 2 与图 2A 会发现：在低审核预算（&le;10%&ndash;15%）区间，<strong>词级方案的删段检出率反而高于字符级</strong>（纯词级 {pct(budgets[0.10]['word']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word']['delete_span_detection'])}、词级＋COW {pct(budgets[0.10]['word_cow']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word_cow']['delete_span_detection'])} vs. 字符级 {pct(budgets[0.10]['character']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['character']['delete_span_detection'])}），因为连续删去字符常会截断相邻多字词。字符级曲线之所以在 &tau; = 0.78 到 0.81 之间近乎垂直跃升（从 {pct(budgets[0.20]['character']['delete_span_detection'])} 跳至 100.00%），正是因为删段探针本身按“&lceil;0.20 &times; <em>L</em><sub>char</sub>&rceil; 个字符”定义，使字符相似度集中落在 0.80 附近。这直观说明：即便使用阈值无关指标，表面上的模型优势也可能来自测试探针与分母尺度的耦合，而非纯粹的语言表征优势。</li>
+  <li><strong>控制分词后，COW 具备稳定的阈值无关增益：</strong>词级＋COW 的整体权衡 AUC（{aucs['word_cow']['auc']:.4f}）高于纯词级（{aucs['word']['auc']:.4f}），340 原句簇配对差值为 {auc_diffs['word_cow_minus_word']['difference']:+.4f}（95% CI {ci_num(auc_diffs['word_cow_minus_word']['ci95'], 4, True)}）。在表 2 的 25% 匹配校准预算下，COW 的删段检出率为 {pct(budgets[0.25]['word_cow']['delete_span_detection'])}，高于纯词级的 {pct(budgets[0.25]['word']['delete_span_detection'])}。</li>
+  <li><strong>字符级整体 AUC 占优源于“探针构造与度量分母对齐”：</strong>字符级的整体 AUC 达到 {aucs['character']['auc']:.4f}（词级＋COW 减字符级 = {auc_diffs['word_cow_minus_character']['difference']:+.4f}，95% CI {ci_num(auc_diffs['word_cow_minus_character']['ci95'], 4, True)}）。但细看表 2 与图 2A 可见，在低审核预算（&le;10%&ndash;15%）区间，词级方案的删段检出率反而高于字符级（纯词级 {pct(budgets[0.10]['word']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word']['delete_span_detection'])}、词级＋COW {pct(budgets[0.10]['word_cow']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['word_cow']['delete_span_detection'])} vs. 字符级 {pct(budgets[0.10]['character']['delete_span_detection'])}&ndash;{pct(budgets[0.15]['character']['delete_span_detection'])}），因为连续删去字符常会截断相邻多字词。字符级曲线之所以在 &tau; = 0.78 到 0.81 之间近乎垂直跃升（从 {pct(budgets[0.20]['character']['delete_span_detection'])} 跳至 100.00%），是因为删段探针本身按“&lceil;0.20 &times; <em>L</em><sub>char</sub>&rceil; 个字符”定义，使字符相似度集中落在 0.80 附近。这说明即便使用阈值无关指标，表面上的优势也可能来自测试探针与分母尺度的耦合，而不只反映语言表征优劣。</li>
 </ul>
 
 <table class="data-table">
@@ -1721,7 +1703,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
   </table>
 </div>
 
-<p><strong>建设性检验：子串规则的引入代价与同预算重校准。</strong>一个直接的零训练尝试是在 <em>S</em> &lt; &tau; 之外叠加辅助规则：当两份改写中五个常见否定相关子串（<code>{esc(neg['cue_pattern'])}</code>）的非重叠出现次数不等时即触发复核。由于构造探针正是插入“不”，该规则在 253 对样本上按构造全部触发；真正有诊断价值的实证检验，是观察混合规则在真实多参考改写与 20% 删段上的表现，特别是严格按同一 5% 校准预算重校准后的结果：</p>
+<p><strong>同预算下叠加子串规则的检验。</strong>一个直接的零训练尝试是在 <em>S</em> &lt; &tau; 之外叠加辅助规则：当两份改写中五个常见否定相关子串（<code>{esc(neg['cue_pattern'])}</code>）的非重叠出现次数不等时即触发复核。由于构造探针正是插入“不”，该规则在 253 对样本上按构造全部触发；更值得观察的是混合规则在真实多参考改写与 20% 删段上的表现，特别是按同一 5% 校准预算重校准后的结果：</p>
 
 <table class="data-table">
   <thead>
@@ -1779,7 +1761,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 <p class="note">*100% 属于规则对机械插“不”探针的构造性覆盖，不代表经核验语义反转的召回率。直接沿用 &tau; = 0.60 附加子串规则时，校准集触发率升至 {neg['uncalibrated_bolt_on_at_0.60_calibration']['flagged']}/1,320（{pct(neg['uncalibrated_bolt_on_at_0.60_calibration']['rate'])}），超出 5% 预算；严格按 &le;5% 重校准后阈值被迫降至 &tau; = {neg['recalibrated_5pct_threshold']:.2f}（校准集 {neg['recalibrated_5pct_calibration']['flagged']}/1,320，留出集 {neg_recal['hybrid_reference_flagged']}/602）。&dagger;重校准混合规则在删段上共检出 {neg_recal['hybrid_delete_span_total']}/340（{pct(neg_recal['hybrid_delete_span_rate'])}），逐对拆分中 {neg_recal['hybrid_delete_span_cue_exclusive']} 对仅命中子串规则、{neg_recal['hybrid_delete_span_both']} 对同时命中子串与相似度规则、{neg_recal['hybrid_delete_span_sim_exclusive']} 对仅命中相似度规则（&tau; = 0.80 下为 {neg_080['hybrid_delete_span_sim_exclusive']} 对仅相似度＋{neg_080['hybrid_delete_span_both']} 对同时命中＋{neg_080['hybrid_delete_span_cue_exclusive']} 对仅子串 = {neg_080['hybrid_delete_span_total']}/340）。</p>
 
-<p>逐条回查在 &tau; = {tau:.2f} 下被子串规则额外报警的 {neg_080['added_reference_flagged']} 对高分合理参考，可以解释为何仅子串规则本身就占掉了校准集 {neg['standalone_calibration_mismatch']['flagged']}/1,320（{pct(neg['standalone_calibration_mismatch']['rate'])}）的预算。误报主要来自两类机制：（1）<strong>非否定词的语素/子串误撞</strong>（占 15 对中的 7 对）——最典型的如 MuCGEC 条目 699（<em>S</em><sub>词+COW</sub> = 0.909），仅把“我<strong>特别</strong>喜欢的音乐”改为“我<strong>很</strong>喜欢的音乐”，却因“特别”中含有字符“别”而被规则额外报警（同理，条目 344 中的“未来”误撞“未”，条目 229 中的“别人”误撞“别”）；（2）<strong>词汇化否定改写</strong>（占 6 对），例如条目 247（<em>S</em> = 0.947）将“对个人健康<strong>不好</strong>”改写为“对个人健康<strong>有害</strong>”。这一错误分析比构造探针上的 100% 检出率更有价值：简单的子串规则不能直接外挂在既有阈值上，必须结合词边界/句法作用域识别，并按目标审核预算联合重校准。</p>
+<p>逐条回查在 &tau; = {tau:.2f} 下被子串规则额外报警的 {neg_080['added_reference_flagged']} 对高分合理参考，可以解释为何仅子串规则本身就占掉了校准集 {neg['standalone_calibration_mismatch']['flagged']}/1,320（{pct(neg['standalone_calibration_mismatch']['rate'])}）的预算。误报主要来自两类情况：（1）非否定词的语素/子串误撞（占 15 对中的 7 对），例如 MuCGEC 条目 699（<em>S</em><sub>词+COW</sub> = 0.909），仅把“我<strong>特别</strong>喜欢的音乐”改为“我<strong>很</strong>喜欢的音乐”，却因“特别”中含有字符“别”而被规则额外报警（同理，条目 344 中的“未来”误撞“未”，条目 229 中的“别人”误撞“别”）；（2）词汇化否定改写（占 6 对），例如条目 247（<em>S</em> = 0.947）将“对个人健康<strong>不好</strong>”改写为“对个人健康<strong>有害</strong>”。因此，简单的子串规则不能直接外挂在既有阈值上，而需要结合词边界或句法作用域判断，并按目标审核预算联合重校准。</p>
 
 <!-- PAGE 7 -->
 <h3>3.4 多人汇总规则：小组规模、人数上限与工作量混杂偏差</h3>
@@ -1800,7 +1782,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 
 <p><strong>2. 前 10% 上限是审核容量约束，而非质量估计。</strong>另一项模拟设 {top['simulated_workers']} 位成员各标注 {n_sim_sent} 句，其中 <code>w08</code> 与 <code>w09</code> 持续给出不同于多数人的答案（被标记数均为 20 &gt; 3）。但前 &lceil;0.10 &times; 10&rceil; = 1 名的硬上限只能容纳 1 人，按编号打破并列后仅选中 <code>{', '.join(top['selected'])}</code>，同等证据的 <code>w09</code> 被静默截断。</p>
 
-<p><strong>3. 统一 <em>C</em><sub><em>w</em></sub> &gt; 3 门槛下的工作量与样本量敏感性。</strong>真实平台中标注员承担的句数往往悬殊。为把工作量和样本量对任务级名单的影响与 <em>k</em> &le; 4 级联效应隔离开，本文在 <code>assess_annotations</code> 中构造了 {uw['n_sentences']} 句模拟任务（每句 {uw['min_workers_per_sentence']}&ndash;{uw['max_workers_per_sentence']} 人参与，每句至多 1 位异见者），10 位成员的工作量从 8 句到 100 句不等。表 3 对三种排序统计量统一施加原论文的 <strong><em>C</em><sub><em>w</em></sub> &gt; 3 入选门槛</strong>进行对照：</p>
+<p><strong>3. 统一 <em>C</em><sub><em>w</em></sub> &gt; 3 门槛下的工作量与样本量敏感性。</strong>真实平台中标注员承担的句数往往悬殊。为把工作量和样本量对任务级名单的影响与 <em>k</em> &le; 4 级联效应隔离开，本文在 <code>assess_annotations</code> 中构造了 {uw['n_sentences']} 句模拟任务（每句 {uw['min_workers_per_sentence']}&ndash;{uw['max_workers_per_sentence']} 人参与，每句至多 1 位异见者），10 位成员的工作量从 8 句到 100 句不等。表 3 对三种排序统计量统一施加原论文的 <em>C</em><sub><em>w</em></sub> &gt; 3 入选门槛进行对照：</p>
 
 <table class="data-table">
   <thead>
@@ -1821,13 +1803,14 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 </table>
 <p class="note"><strong>表 3.</strong> 预设 {uw['n_sentences']} 句单一标注类型（<code>grammar</code>）工作量不均模拟任务下的排序敏感性对照（三种规则统一要求 <em>C</em><sub><em>w</em></sub> &gt; 3 且前 10% 名额为 1 人，<code>w10</code> 在三种规则下均因 <em>C</em> &le; 3 排除）。Wilson 下界指 95% Wilson 置信下界 [5]（<em>z</em> = 1.96）。由于各成员分歧次数由模拟预先指定，本表检验的是工作量、样本量与入选门槛如何改变复核名单，并不构成对真实标注员检出准确率的实证证明。</p>
 
-<p>即使统一采用 <em>C</em><sub><em>w</em></sub> &gt; 3 门槛，三种排序准则仍为唯一的复核名额选出了三位不同成员：按原始次数 <em>C</em><sub><em>w</em></sub> 排序选中高工作量的 <code>w01</code>（10/100 = 10.0%）；按朴素比例 <em>C</em><sub><em>w</em></sub> / <em>N</em><sub><em>w</em></sub> 排序选中刚过门槛但样本量最小的 <code>w09</code>（4/8 = 50.0%）；而 <strong>95% Wilson 置信下界</strong> [5] 对小样本比例做保守收缩且不惩罚高工作量，将 <code>w08</code>（9/20 = 45.0%，下界 25.82%）排在 <code>w09</code>（21.52%）与 <code>w01</code>（5.52%）之前。具体选用何种排序取决于业务目标，但任何名单都应结合工作量 <em>N</em><sub><em>w</em></sub> 与真实审核记录共同解读。</p>
+<p>即使统一采用 <em>C</em><sub><em>w</em></sub> &gt; 3 门槛，三种排序准则仍为唯一的复核名额选出了三位不同成员：按原始次数 <em>C</em><sub><em>w</em></sub> 排序选中高工作量的 <code>w01</code>（10/100 = 10.0%）；按朴素比例 <em>C</em><sub><em>w</em></sub> / <em>N</em><sub><em>w</em></sub> 排序选中刚过门槛但样本量最小的 <code>w09</code>（4/8 = 50.0%）；而 95% Wilson 置信下界 [5] 对小样本比例做保守收缩且不惩罚高工作量，将 <code>w08</code>（9/20 = 45.0%，下界 25.82%）排在 <code>w09</code>（21.52%）与 <code>w01</code>（5.52%）之前。具体选用何种排序取决于业务目标，但任何名单都应结合工作量 <em>N</em><sub><em>w</em></sub> 与真实审核记录共同解读。</p>
 
 <!-- PAGE 8 -->
+<div class="page-break"></div>
 <h2>4. 讨论、部署建议与可复现说明</h2>
 
 <h3>4.1 研究总结与工程改进建议</h3>
-<p>通过受控消融、阈值无关权衡曲线及多人汇总模拟重新审视 2021 年方法，可以得到一条在数据密集型系统中反复出现的经验教训：<strong>直观合理的局部改进可能只在单一指标上看似有效，却未触及关键语义盲区，甚至在下游汇总环节被尺度或工作量偏差抵消。</strong>具体而言，同义词匹配在固定分词下确实减少了合理改写的误触发，但其实际作用取决于工作阈值，词级编辑距离可能漏过改变原意的短编辑（尤其是只改动一个否定词时），且容易被小规模分组或按次数排序掩盖。基于上述证据，部署此类质检系统建议优先采取三项升级：</p>
+<p>在固定阈值 &tau; = {tau:.2f} 下，加入 COW 使 {data['heldout_pairs']} 对留出参考改写少触发了 {cow['heldout_pairs_rescued_at_fixed_threshold']} 对（从 {word_alarm['flagged']} 对降至 {cow_alarm['flagged']} 对）；但按同一 5% 校准预算分别校准后，纯词级与词级＋COW 在留出集上标出的却是完全相同的 {cal_cow['flagged']} 对（{pct(cal_cow['rate'])}）。这说明评价词库收益不能脱离阈值校准。结合 §3.3&ndash;3.4 的结果，词级编辑距离可能漏过改变原意的短编辑（尤其是只改动一个否定词时），小组规模与工作量不均也会改变复核名单，因此仅依靠单一未校准相似度分数并不足以主导人工复核。</p>
 <ol>
   <li><strong>结构相似度与定向语义守卫并行，并向审核员提供上下文证据。</strong>将词级相似度与否定词、数字及主体关系变动规则组合，复核界面同步呈现原句、各份改写和分歧比较次数，使自动提示承担可审计的初筛角色而非最终错判。</li>
   <li><strong>基于匹配审核预算或权衡曲线联合校准阈值。</strong>由于字符级与词级分母改变了分数尺度，应在目标领域审核数据上按同等复核负担或类 ROC 权衡曲线比较方案，避免沿用未经校准的经验阈值（如 &tau; = 0.80）。</li>
@@ -1837,7 +1820,7 @@ def build_chinese_html(ctx: dict, fig1_svg: str, fig2_svg: str) -> str:
 <h3>4.2 研究局限与下一步验证方案</h3>
 <p>解读本文结论需牢记四项边界：第一，MuCGEC 属于中文二语学习者语料，与原场景中的 K12 母语作文存在领域差异，绝对触发率不能直接外推；第二，公开参考对不含真实人工错误标签，受控扰动亦非专家金标准，因此无法直接估计真实审核精确率与召回率；第三，COW 同义词匹配未做上下文词义消歧，可能容许在特定语境中不恰当的替换；第四，当前实验仅检验质检筛选机制本身，尚未评估其对下游作文纠错或自动评分模型性能的实际影响。</p>
 
-<p>下一步最具价值的验证，是构建一个小规模、可合规共享的目标作文领域基准，同时包含原句、多位标注员改写（带稳定人员编号与工作量记录）及独立专家裁决，并<strong>对未被提示的句子按比例随机抽审</strong>，以便在无选择偏差的条件下同时估计固定审核预算下的真实精确率与漏检率。</p>
+<p>下一步可构建一个小规模、可合规共享的目标作文领域基准，同时包含原句、多位标注员改写（带稳定人员编号与工作量记录）及独立专家裁决；对未被提示的句子按比例随机抽审，可在无选择偏差的条件下同时估计固定审核预算下的真实精确率与漏检率。</p>
 
 <h3>4.3 计算约定与实验复现说明</h3>
 <p>全部程序可在纯 CPU 环境离线确定性运行，无需训练模型。文本统一按 Unicode NFKC 规范化、去除空白并保留标点；词级方案共享 <code>jieba 0.42.1</code>（关闭 HMM）及相同教学增补词条 [4]。公开 COW 解析保留 {cow['lexicon_groups']:,} 个多词义集、涉及 {cow['lexicon_unique_terms']:,} 个唯一词项，仅做义集内对称直接匹配。分组切分与成组抽样统一固定种子 <code>{cfg['seed']}</code>；12 项单元测试覆盖动态规划性质、空文本边界、非传递性、三四人小组级联、通道隔离及无跨集合泄漏切分。完整源代码、固定版本公开数据下载脚本与上游许可证、逐对 CSV 评分结果、扩展分析文件（<code>results/extended_analysis.json</code>）及输入输出 SHA-256 校验清单（<code>results/run_manifest.json</code>）见公开仓库：</p>
