@@ -1,0 +1,25 @@
+{
+  "provenance": "Constructed diagnostic pairs for qualitative failure-mode analysis; not an expert-labeled benchmark and not used for threshold selection or error-rate estimation.",
+  "pairs": [
+    {"id":"D01","kind":"near_synonym","a":"今天我非常开心。","b":"今天我非常高兴。","note":"近义表达"},
+    {"id":"D02","kind":"near_synonym","a":"她经常帮助同学。","b":"她常常帮助同学。","note":"频率副词"},
+    {"id":"D03","kind":"near_synonym","a":"这是一座美丽的城市。","b":"这是一座漂亮的城市。","note":"近义形容词"},
+    {"id":"D04","kind":"near_synonym","a":"请立刻出发。","b":"请马上出发。","note":"时间副词"},
+    {"id":"D05","kind":"near_synonym","a":"我大概九点到学校。","b":"我大约九点到学校。","note":"近似时间"},
+    {"id":"D06","kind":"context_sensitive","a":"这个问题很简单。","b":"这个问题很容易。","note":"词表近义不等于搭配始终自然"},
+    {"id":"D07","kind":"context_sensitive","a":"我使用这本书。","b":"我采用这本书。","note":"具体语境下可能有语用差异"},
+    {"id":"D08","kind":"context_sensitive","a":"他终于明白了这个问题。","b":"他终于清楚了这个问题。","note":"忽略词性及搭配可能掩盖问题"},
+    {"id":"D09","kind":"negation","a":"老师认为这个方案可以采用。","b":"老师认为这个方案不可以采用。","note":"否定词改变结论"},
+    {"id":"D10","kind":"negation","a":"我同意明天按计划出发。","b":"我不同意明天按计划出发。","note":"高字符重合但立场相反"},
+    {"id":"D11","kind":"negation","a":"这件事情已经完成了。","b":"这件事情没有完成。","note":"完成状态变化"},
+    {"id":"D12","kind":"number","a":"这次实验共有一百名参与者。","b":"这次实验共有一千名参与者。","note":"一个字改变样本规模"},
+    {"id":"D13","kind":"number","a":"会议将在下午三点开始。","b":"会议将在下午四点开始。","note":"时间改变"},
+    {"id":"D14","kind":"number","a":"学生的作业成绩是九十分。","b":"学生的作业成绩是六十分。","note":"数字改变"},
+    {"id":"D15","kind":"roles","a":"老师批评了学生。","b":"学生批评了老师。","note":"角色互换"},
+    {"id":"D16","kind":"roles","a":"甲向乙借了一本书。","b":"乙向甲借了一本书。","note":"施受关系互换"},
+    {"id":"D17","kind":"paraphrase","a":"尽管下着雨，他还是准时到了。","b":"他冒雨准时到达。","note":"大幅改写但意思接近"},
+    {"id":"D18","kind":"paraphrase","a":"他因为生病没有参加会议。","b":"他缺席会议的原因是生病。","note":"句法结构变化"},
+    {"id":"D19","kind":"unrelated","a":"今天我们一起去学校上课。","b":"这家餐厅的服务态度很好。","note":"明显不同内容"},
+    {"id":"D20","kind":"punctuation","a":"如果明天下雨，我们就留在家里。","b":"如果明天下雨我们就留在家里。","note":"标点差异"}
+  ]
+}

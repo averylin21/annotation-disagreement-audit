@@ -1,0 +1,60 @@
+{
+  "comparison": "Fresh process with identical inputs and saved configuration; manifests contain distinct run timestamps and are excluded.",
+  "files": [
+    {
+      "file": "cow_affected_pairs.json",
+      "matches": true,
+      "sha256": "0af410fadf878d14213c187429b510424285fa756b33898bc0c720928790a198"
+    },
+    {
+      "file": "diagnostic_pairs.csv",
+      "matches": true,
+      "sha256": "57118c6cb20434deac5556bafe1c56b2dd2b69c7c1598d86b295b6d0c2250289"
+    },
+    {
+      "file": "examples.json",
+      "matches": true,
+      "sha256": "0fbb006ecb52016b30a85e5a1e913dc34c0aa488a93829cccf91b370934be412"
+    },
+    {
+      "file": "perturbation_pairs.csv",
+      "matches": true,
+      "sha256": "be3373ea385b7d682d662d1beddd44407affa96762536728908f5365081f2290"
+    },
+    {
+      "file": "reference_pairs.csv",
+      "matches": true,
+      "sha256": "6f120209c2ab3e7ac8a8417f6ed0d5dc99605f74e46450896d25d1dc4ab075c5"
+    },
+    {
+      "file": "simulated_annotations.json",
+      "matches": true,
+      "sha256": "3545b7af847744e39d8ca3cd4f2fba898d31279d9fc4b748cd584b81d83ece96"
+    },
+    {
+      "file": "simulated_worker_risk.json",
+      "matches": true,
+      "sha256": "43ccf00b0c7a5688c41f09725a6d868bd1e5cea889b59e1d52349249c1975e9b"
+    },
+    {
+      "file": "split_manifest.csv",
+      "matches": true,
+      "sha256": "5d03c093a970e905b2e67523c2521136114d85777d369364b2c2b12fcc84093e"
+    },
+    {
+      "file": "summary.json",
+      "matches": true,
+      "sha256": "2b387db85c7dc8556c3d5969060751290df7dd0436efda16a27e6303f22533f7"
+    },
+    {
+      "file": "synonym_affected_pairs.json",
+      "matches": true,
+      "sha256": "3c3bf01fb8df1c70381e5662b43d70ac629b77360574becf98a166f379352411"
+    },
+    {
+      "file": "threshold_sweep.csv",
+      "matches": true,
+      "sha256": "1d1568e629e8194a7861f9d83bc73add587a6f3effa9759991823d9ae2ca6046"
+    }
+  ]
+}

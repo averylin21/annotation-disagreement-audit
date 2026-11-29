@@ -1,0 +1,36 @@
+{
+  "run_at_utc": "2026-11-15T15:52:32.204601+00:00",
+  "python": "3.12.14",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "packages": {
+    "jieba": "0.42.1",
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.7",
+    "reportlab": "4.4.10"
+  },
+  "jieba_dictionary_sha256": "7197c3211ddd98962b036cdf40324d1ea2bfaa12bd028e68faa70111a88e12a8",
+  "input_sha256": {
+    "config.json": "facd3f3eae213f25394f6ab9a9c172c8475b7ec4f88d3172cf492fc46a6186a4",
+    "data/synonym_groups.json": "ae4709df8027115434c48544d6be140a555f2d32a603a6bd2639470873f19400",
+    "data/diagnostics.json": "0d16b75ccdf067bfc128b2a1f886bf59a0683ea1d5b5f01212a635b5d0a09cb0",
+    "data/raw/MuCGEC_dev.txt": "edbe29627aa8c61b1196b0b8c85898560dd2218d5031857921e9b621e5241e18",
+    "data/raw/wn-data-cmn.tab": "379fd2e41d3e1395f9f27cf23a39c6181849ffb4020c14a07ed2a4d4dd651122",
+    "src/annotation_quality/__init__.py": "623fd665bc95ada9b1ffc0a5aa387e5a4088dd2ab65f7157926875debeb587c2",
+    "src/annotation_quality/core.py": "475e4f70a5e6da02ca2d7b9a49f269fdafbc2f23616aa72721ad427c9cf829e5",
+    "src/annotation_quality/data.py": "d6cbba7e6248037e48aac2e51c7750152116b0e316d4e1c6b2d590f78b3db756",
+    "scripts/run_experiments.py": "10ba79e09594ed7fa00d75b32ea8ffa599917af93ca14d3735f0c095cfbc90e6"
+  },
+  "output_sha256": {
+    "cow_affected_pairs.json": "0af410fadf878d14213c187429b510424285fa756b33898bc0c720928790a198",
+    "diagnostic_pairs.csv": "57118c6cb20434deac5556bafe1c56b2dd2b69c7c1598d86b295b6d0c2250289",
+    "examples.json": "0fbb006ecb52016b30a85e5a1e913dc34c0aa488a93829cccf91b370934be412",
+    "perturbation_pairs.csv": "be3373ea385b7d682d662d1beddd44407affa96762536728908f5365081f2290",
+    "reference_pairs.csv": "6f120209c2ab3e7ac8a8417f6ed0d5dc99605f74e46450896d25d1dc4ab075c5",
+    "simulated_annotations.json": "3545b7af847744e39d8ca3cd4f2fba898d31279d9fc4b748cd584b81d83ece96",
+    "simulated_worker_risk.json": "43ccf00b0c7a5688c41f09725a6d868bd1e5cea889b59e1d52349249c1975e9b",
+    "split_manifest.csv": "5d03c093a970e905b2e67523c2521136114d85777d369364b2c2b12fcc84093e",
+    "summary.json": "2b387db85c7dc8556c3d5969060751290df7dd0436efda16a27e6303f22533f7",
+    "synonym_affected_pairs.json": "3c3bf01fb8df1c70381e5662b43d70ac629b77360574becf98a166f379352411",
+    "threshold_sweep.csv": "1d1568e629e8194a7861f9d83bc73add587a6f3effa9759991823d9ae2ca6046"
+  }
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s00",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s01",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s02",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s03",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s04",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s05",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s06",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s07",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s08",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s09",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s10",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s11",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s12",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s13",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s14",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s15",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s16",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s17",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s18",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w00",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w01",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w02",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w03",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w04",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w05",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w06",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w07",
+    "text": "学生按时完成了今天的作业。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w08",
+    "text": "森林里的动物正在寻找食物。"
+  },
+  {
+    "task": "simulation",
+    "sentence": "s19",
+    "channel": "grammar",
+    "worker": "w09",
+    "text": "森林里的动物正在寻找食物。"
+  }
+]

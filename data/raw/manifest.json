@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/HillZhang1999/MuCGEC",
+  "commit": "39221934ee4ccf07801879136a75dd7e11319977",
+  "retrieved_at_utc": "2026-11-15T15:52:14.188840+00:00",
+  "paper": "https://aclanthology.org/2022.naacl-main.227/",
+  "cow_repository": "https://github.com/omwn/omw-data",
+  "cow_commit": "406bf83b3c507a3d1f26e88252d5d66893fd36bf",
+  "files": [
+    {
+      "file": "MuCGEC_dev.txt",
+      "url": "https://raw.githubusercontent.com/HillZhang1999/MuCGEC/39221934ee4ccf07801879136a75dd7e11319977/data/MuCGEC/MuCGEC_dev.txt",
+      "bytes": 488884,
+      "sha256": "edbe29627aa8c61b1196b0b8c85898560dd2218d5031857921e9b621e5241e18"
+    },
+    {
+      "file": "README.upstream.md",
+      "url": "https://raw.githubusercontent.com/HillZhang1999/MuCGEC/39221934ee4ccf07801879136a75dd7e11319977/data/MuCGEC/README.md",
+      "bytes": 5040,
+      "sha256": "c6eefb43c2e7816165859e6ad597b54d4d30c369f987ed012c18818077ec81d3"
+    },
+    {
+      "file": "LICENSE.MuCGEC.txt",
+      "url": "https://raw.githubusercontent.com/HillZhang1999/MuCGEC/39221934ee4ccf07801879136a75dd7e11319977/LICENSE",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "file": "wn-data-cmn.tab",
+      "url": "https://raw.githubusercontent.com/omwn/omw-data/406bf83b3c507a3d1f26e88252d5d66893fd36bf/wns/cow/wn-data-cmn.tab",
+      "bytes": 2547318,
+      "sha256": "379fd2e41d3e1395f9f27cf23a39c6181849ffb4020c14a07ed2a4d4dd651122"
+    },
+    {
+      "file": "LICENSE.COW.txt",
+      "url": "https://raw.githubusercontent.com/omwn/omw-data/406bf83b3c507a3d1f26e88252d5d66893fd36bf/wns/cow/LICENSE",
+      "bytes": 1441,
+      "sha256": "81a3cb1f97e120581d67c71424f2de5dd96325d951f991e8a092147a2a4b2321"
+    },
+    {
+      "file": "citation.COW.bib",
+      "url": "https://raw.githubusercontent.com/omwn/omw-data/406bf83b3c507a3d1f26e88252d5d66893fd36bf/wns/cow/citation.bib",
+      "bytes": 311,
+      "sha256": "28b6cca6bf00efec90953a983e9a5b7d42fc9f45798fdf62a6b214a64fec010d"
+    }
+  ]
+}

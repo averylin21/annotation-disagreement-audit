@@ -1,0 +1,20 @@
+{
+  "study_date": "2026-11-15",
+  "seed": 20261115,
+  "calibration_fraction": 0.7,
+  "fixed_similarity_threshold": 0.8,
+  "calibration_alarm_budget": 0.05,
+  "threshold_grid_step": 0.01,
+  "bootstrap_replicates": 2000,
+  "disagreement_fraction": 0.3,
+  "minimum_flagged_exclusive": 3,
+  "top_fraction": 0.1,
+  "models": ["character", "word", "word_synonym", "word_cow"],
+  "normalization": "NFKC and remove whitespace; preserve punctuation",
+  "tokenizer": "jieba 0.42.1, HMM=False; same dictionary augmentation for both word models",
+  "synonym_policy": "explicit within-group pairs, symmetric, no transitive closure across groups",
+  "calibration_rule": "largest threshold on 0.00..1.00 grid whose accepted-pair alarm rate is <= 0.05",
+  "worker_ranking": "descending flagged-unit count, worker ID as deterministic tie break, ceil(N*top_fraction)",
+  "study_design": "Exploratory reconstruction. The public COW lexicon was added after the initial small-lexicon run showed low coverage. No threshold is selected using heldout outcomes.",
+  "provenance": "New reconstruction and experiments. Not original historical code, data or results."
+}

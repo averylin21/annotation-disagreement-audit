@@ -1,0 +1,527 @@
+{
+  "study_date": "2026-11-15",
+  "data": {
+    "raw_rows": 1137,
+    "excluded_rows": 6,
+    "exclusion_counts": {
+      "placeholder": 3,
+      "unannotatable": 3
+    },
+    "exclusions": [
+      {
+        "id": "73",
+        "reason": "placeholder"
+      },
+      {
+        "id": "98",
+        "reason": "unannotatable"
+      },
+      {
+        "id": "464",
+        "reason": "unannotatable"
+      },
+      {
+        "id": "562",
+        "reason": "placeholder"
+      },
+      {
+        "id": "883",
+        "reason": "placeholder"
+      },
+      {
+        "id": "1077",
+        "reason": "unannotatable"
+      }
+    ],
+    "usable_rows": 1131,
+    "unique_source_groups": 1131,
+    "reference_count_distribution": {
+      "1": 283,
+      "2": 460,
+      "3": 313,
+      "4": 62,
+      "5": 10,
+      "6": 2,
+      "7": 1
+    },
+    "multi_reference_rows": 848,
+    "calibration_rows": 791,
+    "heldout_rows": 340,
+    "calibration_pairs": 1320,
+    "heldout_pairs": 602,
+    "heldout_pair_source_groups": 252,
+    "perturbations": {
+      "delete_span_20pct": 340,
+      "insert_negation": 253,
+      "unrelated_reference": 340
+    }
+  },
+  "metrics": {
+    "character": {
+      "fixed": {
+        "threshold": 0.8,
+        "accepted_reference_alarm": {
+          "rate": 0.2691029900332226,
+          "ci95": [
+            0.215016638225256,
+            0.3220367421226254
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 162
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.788235294117647,
+            "ci95": [
+              0.7411764705882353,
+              0.8294117647058824
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 268
+          },
+          "insert_negation": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 0
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      },
+      "calibrated": {
+        "threshold": 0.63,
+        "accepted_reference_alarm": {
+          "rate": 0.061461794019933555,
+          "ci95": [
+            0.03408897649969078,
+            0.08929174710424707
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 37
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 0
+          },
+          "insert_negation": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 0
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      }
+    },
+    "word": {
+      "fixed": {
+        "threshold": 0.8,
+        "accepted_reference_alarm": {
+          "rate": 0.3504983388704319,
+          "ci95": [
+            0.29552239732490193,
+            0.4070027205821949
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 211
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.7705882352941177,
+            "ci95": [
+              0.7235294117647059,
+              0.8147058823529412
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 262
+          },
+          "insert_negation": {
+            "rate": 0.007905138339920948,
+            "ci95": [
+              0.0,
+              0.019762845849802372
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 2
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      },
+      "calibrated": {
+        "threshold": 0.6,
+        "accepted_reference_alarm": {
+          "rate": 0.0681063122923588,
+          "ci95": [
+            0.03517521703420441,
+            0.1029647664311888
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 41
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.008823529411764706,
+            "ci95": [
+              0.0,
+              0.020588235294117647
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 3
+          },
+          "insert_negation": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 0
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      }
+    },
+    "word_synonym": {
+      "fixed": {
+        "threshold": 0.8,
+        "accepted_reference_alarm": {
+          "rate": 0.3504983388704319,
+          "ci95": [
+            0.29552239732490193,
+            0.4070027205821949
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 211
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.7705882352941177,
+            "ci95": [
+              0.7235294117647059,
+              0.8147058823529412
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 262
+          },
+          "insert_negation": {
+            "rate": 0.007905138339920948,
+            "ci95": [
+              0.0,
+              0.019762845849802372
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 2
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      },
+      "calibrated": {
+        "threshold": 0.6,
+        "accepted_reference_alarm": {
+          "rate": 0.0681063122923588,
+          "ci95": [
+            0.03517521703420441,
+            0.1029647664311888
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 41
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.008823529411764706,
+            "ci95": [
+              0.0,
+              0.020588235294117647
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 3
+          },
+          "insert_negation": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 0
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      }
+    },
+    "word_cow": {
+      "fixed": {
+        "threshold": 0.8,
+        "accepted_reference_alarm": {
+          "rate": 0.33554817275747506,
+          "ci95": [
+            0.2782389323793566,
+            0.3906874108651148
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 202
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.7558823529411764,
+            "ci95": [
+              0.7058823529411765,
+              0.8
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 257
+          },
+          "insert_negation": {
+            "rate": 0.007905138339920948,
+            "ci95": [
+              0.0,
+              0.019762845849802372
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 2
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      },
+      "calibrated": {
+        "threshold": 0.6,
+        "accepted_reference_alarm": {
+          "rate": 0.0681063122923588,
+          "ci95": [
+            0.03517521703420441,
+            0.1029647664311888
+          ],
+          "n": 602,
+          "clusters": 252,
+          "flagged": 41
+        },
+        "perturbation_detection": {
+          "delete_span_20pct": {
+            "rate": 0.008823529411764706,
+            "ci95": [
+              0.0,
+              0.020588235294117647
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 3
+          },
+          "insert_negation": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n": 253,
+            "clusters": 253,
+            "flagged": 0
+          },
+          "unrelated_reference": {
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n": 340,
+            "clusters": 340,
+            "flagged": 340
+          }
+        }
+      }
+    }
+  },
+  "synonym_ablation": {
+    "heldout_affected_pairs": 2,
+    "heldout_pairs_rescued_at_fixed_threshold": 0,
+    "paired_alarm_difference_vs_word": {
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "lexicon_groups": 30,
+    "lexicon_unique_terms": 64
+  },
+  "cow_ablation": {
+    "heldout_affected_pairs": 80,
+    "heldout_pairs_rescued_at_fixed_threshold": 9,
+    "paired_alarm_difference_vs_word": {
+      "difference": -0.014950166112956811,
+      "ci95": [
+        -0.027331189710610933,
+        -0.004918032786885246
+      ]
+    },
+    "lexicon_groups": 19969,
+    "lexicon_unique_terms": 43241
+  },
+  "simulations": {
+    "small_groups": [
+      {
+        "workers": 2,
+        "healthy": 1,
+        "healthy_flagged": 1,
+        "disturbed_flagged": true,
+        "required_disagreements": 1
+      },
+      {
+        "workers": 3,
+        "healthy": 2,
+        "healthy_flagged": 2,
+        "disturbed_flagged": true,
+        "required_disagreements": 1
+      },
+      {
+        "workers": 4,
+        "healthy": 3,
+        "healthy_flagged": 3,
+        "disturbed_flagged": true,
+        "required_disagreements": 1
+      },
+      {
+        "workers": 5,
+        "healthy": 4,
+        "healthy_flagged": 0,
+        "disturbed_flagged": true,
+        "required_disagreements": 2
+      },
+      {
+        "workers": 6,
+        "healthy": 5,
+        "healthy_flagged": 0,
+        "disturbed_flagged": true,
+        "required_disagreements": 2
+      },
+      {
+        "workers": 10,
+        "healthy": 9,
+        "healthy_flagged": 0,
+        "disturbed_flagged": true,
+        "required_disagreements": 3
+      },
+      {
+        "workers": 20,
+        "healthy": 19,
+        "healthy_flagged": 0,
+        "disturbed_flagged": true,
+        "required_disagreements": 6
+      }
+    ],
+    "top_budget": {
+      "simulated_workers": 10,
+      "disturbed_workers": [
+        "w08",
+        "w09"
+      ],
+      "selected": [
+        "w08"
+      ],
+      "detected_disturbed": 1,
+      "note": "A top-10% cap permits one selected worker; two disturbed workers cannot both be selected."
+    }
+  },
+  "interpretation_constraints": [
+    "Reference-pair alarm rate is a proxy for flagging acceptable alternatives, not expert-labeled worker error rate.",
+    "Perturbation detection is a controlled stress test, not real-world precision/recall or original thesis performance.",
+    "Public references do not preserve worker identity; worker-level findings are synthetic rule checks only.",
+    "Bootstrap intervals quantify this fixed public split, not domain transfer uncertainty.",
+    "Synonym-matching score cannot decrease relative to the same word tokenizer by construction."
+  ]
+}

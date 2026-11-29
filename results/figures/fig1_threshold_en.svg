@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 265" width="100%" style="display:block;font-family:'Helvetica Neue', Arial, sans-serif;">
+<text x="48" y="224.5" text-anchor="end" font-size="9.5" fill="#52656e">0</text>
+<line x1="56" y1="180.0" x2="618" y2="180.0" stroke="#e2e8ea" stroke-width="0.9"/>
+<text x="48" y="183.5" text-anchor="end" font-size="9.5" fill="#52656e">20</text>
+<line x1="56" y1="139.0" x2="618" y2="139.0" stroke="#e2e8ea" stroke-width="0.9"/>
+<text x="48" y="142.5" text-anchor="end" font-size="9.5" fill="#52656e">40</text>
+<line x1="56" y1="98.0" x2="618" y2="98.0" stroke="#e2e8ea" stroke-width="0.9"/>
+<text x="48" y="101.5" text-anchor="end" font-size="9.5" fill="#52656e">60</text>
+<line x1="56" y1="57.0" x2="618" y2="57.0" stroke="#e2e8ea" stroke-width="0.9"/>
+<text x="48" y="60.5" text-anchor="end" font-size="9.5" fill="#52656e">80</text>
+<line x1="56" y1="16.0" x2="618" y2="16.0" stroke="#e2e8ea" stroke-width="0.9"/>
+<text x="48" y="19.5" text-anchor="end" font-size="9.5" fill="#52656e">100</text>
+<line x1="56.0" y1="221" x2="56.0" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="56.0" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.45</text>
+<line x1="107.1" y1="221" x2="107.1" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="107.1" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.50</text>
+<line x1="209.3" y1="221" x2="209.3" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="209.3" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.60</text>
+<line x1="311.5" y1="221" x2="311.5" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="311.5" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.70</text>
+<line x1="413.6" y1="221" x2="413.6" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="413.6" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.80</text>
+<line x1="515.8" y1="221" x2="515.8" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="515.8" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">0.90</text>
+<line x1="618.0" y1="221" x2="618.0" y2="225" stroke="#334155" stroke-width="0.9"/>
+<text x="618.0" y="237" text-anchor="middle" font-size="9.5" fill="#52656e">1.00</text>
+<line x1="56" y1="210.8" x2="618" y2="210.8" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="62" y="205.8" font-size="8.6" fill="#64748b">5% calibration target</text>
+<line x1="413.6" y1="16" x2="413.6" y2="221" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="408.6" y="28" text-anchor="end" font-size="8.6" fill="#64748b">Fixed τ = 0.80</text>
+<line x1="56" y1="16" x2="56" y2="221" stroke="#334155" stroke-width="1"/>
+<line x1="56" y1="221" x2="618" y2="221" stroke="#334155" stroke-width="1"/>
+<path d="M56.00,218.96 L66.22,218.96 L76.44,218.28 L86.65,218.28 L96.87,217.94 L107.09,217.94 L117.31,216.57 L127.53,216.57 L137.75,216.57 L147.96,215.89 L158.18,215.89 L168.40,215.21 L178.62,215.21 L188.84,214.53 L199.05,213.17 L209.27,213.17 L219.49,211.47 L229.71,210.78 L239.93,208.40 L250.15,207.72 L260.36,205.68 L270.58,205.34 L280.80,203.63 L291.02,201.93 L301.24,200.57 L311.45,198.52 L321.67,196.14 L331.89,193.76 L342.11,190.69 L352.33,186.95 L362.55,184.56 L372.76,180.14 L382.98,174.69 L393.20,169.92 L403.42,167.88 L413.64,165.83 L423.85,156.64 L434.07,152.55 L444.29,147.45 L454.51,141.32 L464.73,133.82 L474.95,124.29 L485.16,114.07 L495.38,107.94 L505.60,101.47 L515.82,92.62 L526.04,77.64 L536.25,68.10 L546.47,57.54 L556.69,53.12 L566.91,41.88 L577.13,31.32 L587.35,22.81 L597.56,19.41 L607.78,16.00 L618.00,16.00" fill="none" stroke="#2563eb" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="413.64" cy="165.83" r="3.1" fill="#2563eb" stroke="white" stroke-width="1"/>
+<path d="M56.00,216.23 L66.22,216.23 L76.44,215.89 L86.65,215.55 L96.87,214.87 L107.09,214.87 L117.31,212.49 L127.53,211.81 L137.75,211.12 L147.96,210.44 L158.18,209.76 L168.40,209.42 L178.62,209.08 L188.84,208.06 L199.05,207.38 L209.27,207.04 L219.49,205.00 L229.71,203.63 L239.93,200.91 L250.15,199.21 L260.36,196.14 L270.58,194.44 L280.80,190.35 L291.02,190.01 L301.24,188.31 L311.45,186.95 L321.67,183.54 L331.89,180.14 L342.11,177.75 L352.33,171.28 L362.55,169.58 L372.76,164.81 L382.98,160.39 L393.20,155.96 L403.42,150.17 L413.64,149.15 L423.85,141.32 L434.07,134.85 L444.29,130.42 L454.51,119.52 L464.73,110.67 L474.95,102.15 L485.16,96.02 L495.38,87.51 L505.60,78.66 L515.82,72.53 L526.04,61.97 L536.25,55.84 L546.47,45.97 L556.69,40.86 L566.91,29.96 L577.13,23.15 L587.35,20.09 L597.56,17.02 L607.78,16.00 L618.00,16.00" fill="none" stroke="#64748b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="413.64" cy="149.15" r="3.1" fill="#64748b" stroke="white" stroke-width="1"/>
+<path d="M56.00,216.23 L66.22,216.23 L76.44,216.23 L86.65,215.89 L96.87,215.21 L107.09,215.21 L117.31,212.83 L127.53,212.83 L137.75,212.15 L147.96,211.12 L158.18,210.78 L168.40,210.44 L178.62,209.08 L188.84,208.06 L199.05,207.38 L209.27,207.04 L219.49,205.00 L229.71,203.63 L239.93,201.25 L250.15,200.57 L260.36,198.18 L270.58,196.82 L280.80,192.74 L291.02,192.05 L301.24,191.03 L311.45,190.35 L321.67,185.58 L331.89,182.18 L342.11,179.80 L352.33,173.67 L362.55,171.96 L372.76,167.20 L382.98,163.11 L393.20,160.04 L403.42,153.23 L413.64,152.21 L423.85,145.06 L434.07,139.95 L444.29,135.53 L454.51,124.97 L464.73,115.44 L474.95,107.94 L485.16,100.45 L495.38,91.94 L505.60,82.06 L515.82,75.25 L526.04,65.04 L536.25,59.25 L546.47,48.35 L556.69,42.22 L566.91,32.00 L577.13,25.53 L587.35,22.47 L597.56,18.38 L607.78,17.36 L618.00,17.36" fill="none" stroke="#0f766e" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="413.64" cy="152.21" r="3.1" fill="#0f766e" stroke="white" stroke-width="1"/>
+<text x="337.0" y="258" text-anchor="middle" font-size="10.2" fill="#182830" font-weight="600">Similarity threshold (τ)</text>
+<text x="15" y="118.5" text-anchor="middle" font-size="10.2" fill="#182830" font-weight="600" transform="rotate(-90 15 118.5)">Reference-pair alarm rate (%)</text>
+<line x1="68" y1="30" x2="86" y2="30" stroke="#2563eb" stroke-width="2.2"/>
+<text x="92" y="33.5" font-size="9.5" fill="#182830">Character-level</text>
+<line x1="68" y1="47" x2="86" y2="47" stroke="#64748b" stroke-width="2.2"/>
+<text x="92" y="50.5" font-size="9.5" fill="#182830">Word-level</text>
+<line x1="68" y1="64" x2="86" y2="64" stroke="#0f766e" stroke-width="2.2"/>
+<text x="92" y="67.5" font-size="9.5" fill="#182830">Word + COW</text>
+</svg>

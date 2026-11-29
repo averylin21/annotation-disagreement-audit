@@ -1,0 +1,165 @@
+{
+  "selection": "Top five synonym score changes and lowest-scoring accepted pairs on heldout data; illustrative, not representative samples.",
+  "largest_synonym_changes": [
+    {
+      "id": "906",
+      "source_group": "63e368e7a4279967b11fec7e160bd52603718cac0705e5c1eed4ac9504d2d5b9",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 1,
+      "a": "我的作业太容易,我总是很无聊。我的老师很不开心,因为我没学到新的东西。",
+      "b": "因为我的作业太容易,所以我总是很无聊。我的老师很不快乐因为我没学新的东西。",
+      "character": 0.7837837837837838,
+      "word": 0.8148148148148149,
+      "word_synonym": 0.8518518518518519,
+      "word_cow": 0.8148148148148149
+    },
+    {
+      "id": "615",
+      "source_group": "1210b78492d33b6c751b13b053f554de8de4f0133ef386e6bd41a05ac7d1d3ee",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 1,
+      "a": "我从父亲说的那句话中懂得了人生中也有很多困难,可是只要我相信自己能克服,就一定能成功的,还有我的周边有很多支持我的人。",
+      "b": "我从父亲说的那句话中学会了:人生会有很多困难,但是只要相信自己能克服,就可以成功,周边还有许多支持我的人。",
+      "character": 0.711864406779661,
+      "word": 0.625,
+      "word_synonym": 0.65,
+      "word_cow": 0.625
+    }
+  ],
+  "largest_cow_changes": [
+    {
+      "id": "29",
+      "source_group": "15a03609aa7e73d41f3b10243492cd573951762666522c6856069695d0098d8a",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 2,
+      "a": "死刑这个问题特别具有争议性。",
+      "b": "死刑这个问题是特别有争议性的。",
+      "character": 0.8,
+      "word": 0.6666666666666667,
+      "word_synonym": 0.6666666666666667,
+      "word_cow": 0.7777777777777778
+    },
+    {
+      "id": "329",
+      "source_group": "47e3f2b68f6e138798cc5cc258db6258471debc83d85b6ec4d9b645c464c3078",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 3,
+      "a": "有的家要离婚,有的家没有人把自己的孩子抚养好。",
+      "b": "有的家庭要离婚,有的家庭没有把自己的孩子培养好。",
+      "character": 0.8333333333333334,
+      "word": 0.7777777777777778,
+      "word_synonym": 0.7777777777777778,
+      "word_cow": 0.8888888888888888
+    },
+    {
+      "id": "329",
+      "source_group": "47e3f2b68f6e138798cc5cc258db6258471debc83d85b6ec4d9b645c464c3078",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 1,
+      "a": "有的家要离婚,有的家没有人把自己的孩子抚养好。",
+      "b": "有的家庭要离婚,有的家庭没有人能把自己的孩子养好。",
+      "character": 0.84,
+      "word": 0.7894736842105263,
+      "word_synonym": 0.7894736842105263,
+      "word_cow": 0.8947368421052632
+    },
+    {
+      "id": "29",
+      "source_group": "15a03609aa7e73d41f3b10243492cd573951762666522c6856069695d0098d8a",
+      "split": "heldout",
+      "ref_a": 1,
+      "ref_b": 2,
+      "a": "死刑这个问题是特别具有争议性的问题。",
+      "b": "死刑这个问题是特别有争议性的。",
+      "character": 0.8333333333333334,
+      "word": 0.8,
+      "word_synonym": 0.8,
+      "word_cow": 0.9
+    },
+    {
+      "id": "1107",
+      "source_group": "d500aa2eab76ca1d5564914f0d6a67c457bbbae731946da93ba345a80212ca5f",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 1,
+      "a": "总的来说,对孩子的教育父母是有第一责任的。",
+      "b": "总的来说,父母对孩子的教育是持有第一责任的。",
+      "character": 0.7727272727272727,
+      "word": 0.7692307692307692,
+      "word_synonym": 0.7692307692307692,
+      "word_cow": 0.8461538461538461
+    }
+  ],
+  "lowest_accepted_similarity": [
+    {
+      "id": "616",
+      "source_group": "f2a7e5a58eebccfa4a95df77871bdabd60e18506e9a74a74b82ad78882dfec7e",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 3,
+      "a": "我跟他联系的时候会说汉语。",
+      "b": "我会用汉语跟他联系。",
+      "character": 0.15384615384615385,
+      "word": 0.19999999999999996,
+      "word_synonym": 0.19999999999999996,
+      "word_cow": 0.19999999999999996
+    },
+    {
+      "id": "616",
+      "source_group": "f2a7e5a58eebccfa4a95df77871bdabd60e18506e9a74a74b82ad78882dfec7e",
+      "split": "heldout",
+      "ref_a": 1,
+      "ref_b": 3,
+      "a": "我跟他联系会说汉语。",
+      "b": "我会用汉语跟他联系。",
+      "character": 0.19999999999999996,
+      "word": 0.25,
+      "word_synonym": 0.25,
+      "word_cow": 0.25
+    },
+    {
+      "id": "616",
+      "source_group": "f2a7e5a58eebccfa4a95df77871bdabd60e18506e9a74a74b82ad78882dfec7e",
+      "split": "heldout",
+      "ref_a": 2,
+      "ref_b": 3,
+      "a": "我会跟他练习说汉语。",
+      "b": "我会用汉语跟他联系。",
+      "character": 0.30000000000000004,
+      "word": 0.2857142857142857,
+      "word_synonym": 0.2857142857142857,
+      "word_cow": 0.2857142857142857
+    },
+    {
+      "id": "333",
+      "source_group": "655de9a90c762c3f9b818803bc9c41cd21e2337646c15567e819185a77582934",
+      "split": "heldout",
+      "ref_a": 1,
+      "ref_b": 2,
+      "a": "我又感觉到了深深的感动。",
+      "b": "我又被深深地感动到了。",
+      "character": 0.41666666666666663,
+      "word": 0.33333333333333337,
+      "word_synonym": 0.33333333333333337,
+      "word_cow": 0.33333333333333337
+    },
+    {
+      "id": "333",
+      "source_group": "655de9a90c762c3f9b818803bc9c41cd21e2337646c15567e819185a77582934",
+      "split": "heldout",
+      "ref_a": 0,
+      "ref_b": 2,
+      "a": "我又感觉到了深深的感动之情。",
+      "b": "我又被深深地感动到了。",
+      "character": 0.5,
+      "word": 0.36363636363636365,
+      "word_synonym": 0.36363636363636365,
+      "word_cow": 0.36363636363636365
+    }
+  ]
+}

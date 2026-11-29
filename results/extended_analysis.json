@@ -1,0 +1,4942 @@
+{
+  "source_clusters": 340,
+  "max_references_by_split": {
+    "calibration": 7,
+    "heldout": 5
+  },
+  "bootstrap_replicates": 2000,
+  "seed": 20261115,
+  "tradeoff_auc": {
+    "character": {
+      "auc": 0.7445011725620481,
+      "ci95": [
+        0.6931110795282754,
+        0.7922477956128885
+      ]
+    },
+    "word": {
+      "auc": 0.6976084619894469,
+      "ci95": [
+        0.6474964945521241,
+        0.7465631522178668
+      ]
+    },
+    "word_synonym": {
+      "auc": 0.697796560484659,
+      "ci95": [
+        0.6475890288843729,
+        0.746734699347107
+      ]
+    },
+    "word_cow": {
+      "auc": 0.7097908931014266,
+      "ci95": [
+        0.6589922402366756,
+        0.7584132613056437
+      ]
+    }
+  },
+  "paired_auc_differences": {
+    "word_cow_minus_word": {
+      "difference": 0.012182431111979697,
+      "ci95": [
+        0.005751736820206882,
+        0.019558190560653783
+      ]
+    },
+    "word_cow_minus_character": {
+      "difference": -0.03471027946062144,
+      "ci95": [
+        -0.056600644945198376,
+        -0.012834715487864672
+      ]
+    },
+    "word_minus_character": {
+      "difference": -0.04689271057260114,
+      "ci95": [
+        -0.06965879101657436,
+        -0.02497211061312397
+      ]
+    }
+  },
+  "calibration_budget_matched": [
+    {
+      "calibration_budget": 0.05,
+      "models": {
+        "character": {
+          "threshold": 0.63,
+          "calibration_alarm": 0.04696969696969697,
+          "heldout_alarm": 0.061461794019933555,
+          "heldout_flagged": 37,
+          "delete_span_detection": 0.0,
+          "delete_span_flagged": 0
+        },
+        "word": {
+          "threshold": 0.6,
+          "calibration_alarm": 0.04393939393939394,
+          "heldout_alarm": 0.0681063122923588,
+          "heldout_flagged": 41,
+          "delete_span_detection": 0.008823529411764706,
+          "delete_span_flagged": 3
+        },
+        "word_cow": {
+          "threshold": 0.6,
+          "calibration_alarm": 0.04090909090909091,
+          "heldout_alarm": 0.0681063122923588,
+          "heldout_flagged": 41,
+          "delete_span_detection": 0.008823529411764706,
+          "delete_span_flagged": 3
+        }
+      }
+    },
+    {
+      "calibration_budget": 0.1,
+      "models": {
+        "character": {
+          "threshold": 0.72,
+          "calibration_alarm": 0.09772727272727273,
+          "heldout_alarm": 0.132890365448505,
+          "heldout_flagged": 80,
+          "delete_span_detection": 0.0029411764705882353,
+          "delete_span_flagged": 1
+        },
+        "word": {
+          "threshold": 0.67,
+          "calibration_alarm": 0.09924242424242424,
+          "heldout_alarm": 0.14950166112956811,
+          "heldout_flagged": 90,
+          "delete_span_detection": 0.052941176470588235,
+          "delete_span_flagged": 18
+        },
+        "word_cow": {
+          "threshold": 0.68,
+          "calibration_alarm": 0.09848484848484848,
+          "heldout_alarm": 0.14119601328903655,
+          "heldout_flagged": 85,
+          "delete_span_detection": 0.052941176470588235,
+          "delete_span_flagged": 18
+        }
+      }
+    },
+    {
+      "calibration_budget": 0.15,
+      "models": {
+        "character": {
+          "threshold": 0.75,
+          "calibration_alarm": 0.1393939393939394,
+          "heldout_alarm": 0.1777408637873754,
+          "heldout_flagged": 107,
+          "delete_span_detection": 0.014705882352941176,
+          "delete_span_flagged": 5
+        },
+        "word": {
+          "threshold": 0.71,
+          "calibration_alarm": 0.1431818181818182,
+          "heldout_alarm": 0.18272425249169436,
+          "heldout_flagged": 110,
+          "delete_span_detection": 0.08823529411764706,
+          "delete_span_flagged": 30
+        },
+        "word_cow": {
+          "threshold": 0.71,
+          "calibration_alarm": 0.13863636363636364,
+          "heldout_alarm": 0.17275747508305647,
+          "heldout_flagged": 104,
+          "delete_span_detection": 0.08235294117647059,
+          "delete_span_flagged": 28
+        }
+      }
+    },
+    {
+      "calibration_budget": 0.2,
+      "models": {
+        "character": {
+          "threshold": 0.78,
+          "calibration_alarm": 0.19696969696969696,
+          "heldout_alarm": 0.24916943521594684,
+          "heldout_flagged": 150,
+          "delete_span_detection": 0.22647058823529412,
+          "delete_span_flagged": 77
+        },
+        "word": {
+          "threshold": 0.74,
+          "calibration_alarm": 0.19545454545454546,
+          "heldout_alarm": 0.2425249169435216,
+          "heldout_flagged": 146,
+          "delete_span_detection": 0.21764705882352942,
+          "delete_span_flagged": 74
+        },
+        "word_cow": {
+          "threshold": 0.75,
+          "calibration_alarm": 0.19545454545454546,
+          "heldout_alarm": 0.23920265780730898,
+          "heldout_flagged": 144,
+          "delete_span_detection": 0.22058823529411764,
+          "delete_span_flagged": 75
+        }
+      }
+    },
+    {
+      "calibration_budget": 0.25,
+      "models": {
+        "character": {
+          "threshold": 0.8,
+          "calibration_alarm": 0.23863636363636365,
+          "heldout_alarm": 0.2691029900332226,
+          "heldout_flagged": 162,
+          "delete_span_detection": 0.788235294117647,
+          "delete_span_flagged": 268
+        },
+        "word": {
+          "threshold": 0.76,
+          "calibration_alarm": 0.23257575757575757,
+          "heldout_alarm": 0.27408637873754155,
+          "heldout_flagged": 165,
+          "delete_span_detection": 0.34705882352941175,
+          "delete_span_flagged": 118
+        },
+        "word_cow": {
+          "threshold": 0.77,
+          "calibration_alarm": 0.25,
+          "heldout_alarm": 0.2823920265780731,
+          "heldout_flagged": 170,
+          "delete_span_detection": 0.45294117647058824,
+          "delete_span_flagged": 154
+        }
+      }
+    },
+    {
+      "calibration_budget": 0.3,
+      "models": {
+        "character": {
+          "threshold": 0.81,
+          "calibration_alarm": 0.2772727272727273,
+          "heldout_alarm": 0.313953488372093,
+          "heldout_flagged": 189,
+          "delete_span_detection": 1.0,
+          "delete_span_flagged": 340
+        },
+        "word": {
+          "threshold": 0.78,
+          "calibration_alarm": 0.2871212121212121,
+          "heldout_alarm": 0.31727574750830567,
+          "heldout_flagged": 191,
+          "delete_span_detection": 0.5617647058823529,
+          "delete_span_flagged": 191
+        },
+        "word_cow": {
+          "threshold": 0.78,
+          "calibration_alarm": 0.2765151515151515,
+          "heldout_alarm": 0.2973421926910299,
+          "heldout_flagged": 179,
+          "delete_span_detection": 0.55,
+          "delete_span_flagged": 187
+        }
+      }
+    }
+  ],
+  "tradeoff_curves": {
+    "character": [
+      {
+        "threshold": 0.0,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.15384615384615385,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.19999999999999996,
+        "reference_alarm": 0.0016611295681063123,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.30000000000000004,
+        "reference_alarm": 0.0033222591362126247,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.4137931034482759,
+        "reference_alarm": 0.0049833887043189366,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.41666666666666663,
+        "reference_alarm": 0.008305647840531562,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.46153846153846156,
+        "reference_alarm": 0.009966777408637873,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.4814814814814815,
+        "reference_alarm": 0.013289036544850499,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "reference_alarm": 0.014950166112956811,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.532258064516129,
+        "reference_alarm": 0.02159468438538206,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5333333333333333,
+        "reference_alarm": 0.023255813953488372,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5555555555555556,
+        "reference_alarm": 0.024916943521594685,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5714285714285714,
+        "reference_alarm": 0.02823920265780731,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5806451612903225,
+        "reference_alarm": 0.03156146179401993,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5833333333333333,
+        "reference_alarm": 0.03322259136212625,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.5892857142857143,
+        "reference_alarm": 0.036544850498338874,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6,
+        "reference_alarm": 0.03820598006644518,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6065573770491803,
+        "reference_alarm": 0.04318936877076412,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6086956521739131,
+        "reference_alarm": 0.044850498338870434,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6170212765957447,
+        "reference_alarm": 0.046511627906976744,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6190476190476191,
+        "reference_alarm": 0.04817275747508306,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.625,
+        "reference_alarm": 0.04983388704318937,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6285714285714286,
+        "reference_alarm": 0.05813953488372093,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6296296296296297,
+        "reference_alarm": 0.059800664451827246,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6341463414634146,
+        "reference_alarm": 0.061461794019933555,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.639344262295082,
+        "reference_alarm": 0.06312292358803986,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6415094339622642,
+        "reference_alarm": 0.06478405315614617,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6428571428571428,
+        "reference_alarm": 0.0681063122923588,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6444444444444444,
+        "reference_alarm": 0.07308970099667775,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6571428571428571,
+        "reference_alarm": 0.07475083056478406,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6607142857142857,
+        "reference_alarm": 0.07641196013289037,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6612903225806452,
+        "reference_alarm": 0.07807308970099668,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6666666666666667,
+        "reference_alarm": 0.07973421926910298,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.6739130434782609,
+        "reference_alarm": 0.08471760797342193,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.675,
+        "reference_alarm": 0.08637873754152824,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6764705882352942,
+        "reference_alarm": 0.08803986710963455,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6785714285714286,
+        "reference_alarm": 0.09136212624584718,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6818181818181819,
+        "reference_alarm": 0.09302325581395349,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6833333333333333,
+        "reference_alarm": 0.09634551495016612,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6857142857142857,
+        "reference_alarm": 0.09800664451827243,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6923076923076923,
+        "reference_alarm": 0.09966777408637874,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.6956521739130435,
+        "reference_alarm": 0.10465116279069768,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7,
+        "reference_alarm": 0.10963455149501661,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7014925373134329,
+        "reference_alarm": 0.11295681063122924,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7021276595744681,
+        "reference_alarm": 0.11461794019933555,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7058823529411764,
+        "reference_alarm": 0.11794019933554817,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7083333333333333,
+        "reference_alarm": 0.11960132890365449,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7105263157894737,
+        "reference_alarm": 0.1212624584717608,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.711864406779661,
+        "reference_alarm": 0.12292358803986711,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7142857142857143,
+        "reference_alarm": 0.12458471760797342,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7192982456140351,
+        "reference_alarm": 0.13122923588039867,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.72,
+        "reference_alarm": 0.132890365448505,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7222222222222222,
+        "reference_alarm": 0.1345514950166113,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7241379310344828,
+        "reference_alarm": 0.1362126245847176,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7256637168141593,
+        "reference_alarm": 0.13953488372093023,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7272727272727273,
+        "reference_alarm": 0.14119601328903655,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.7304347826086957,
+        "reference_alarm": 0.1478405315614618,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7317073170731707,
+        "reference_alarm": 0.14950166112956811,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7323943661971831,
+        "reference_alarm": 0.15282392026578073,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7333333333333334,
+        "reference_alarm": 0.15448504983388706,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7352941176470589,
+        "reference_alarm": 0.1644518272425249,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7407407407407407,
+        "reference_alarm": 0.16611295681063123,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7413793103448276,
+        "reference_alarm": 0.17109634551495018,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7428571428571429,
+        "reference_alarm": 0.17275747508305647,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7446808510638299,
+        "reference_alarm": 0.1744186046511628,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7473684210526316,
+        "reference_alarm": 0.1760797342192691,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.75,
+        "reference_alarm": 0.1777408637873754,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.7555555555555555,
+        "reference_alarm": 0.19102990033222592,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7567567567567568,
+        "reference_alarm": 0.19269102990033224,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7575757575757576,
+        "reference_alarm": 0.19435215946843853,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7586206896551724,
+        "reference_alarm": 0.19601328903654486,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7604166666666666,
+        "reference_alarm": 0.19933554817275748,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7613636363636364,
+        "reference_alarm": 0.2009966777408638,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7619047619047619,
+        "reference_alarm": 0.2026578073089701,
+        "perturbation_detection": 0.041176470588235294
+      },
+      {
+        "threshold": 0.7631578947368421,
+        "reference_alarm": 0.20930232558139536,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.7636363636363637,
+        "reference_alarm": 0.21096345514950166,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.7647058823529411,
+        "reference_alarm": 0.21262458471760798,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.7659574468085106,
+        "reference_alarm": 0.2159468438538206,
+        "perturbation_detection": 0.08235294117647059
+      },
+      {
+        "threshold": 0.7666666666666666,
+        "reference_alarm": 0.21760797342192692,
+        "perturbation_detection": 0.08235294117647059
+      },
+      {
+        "threshold": 0.7692307692307692,
+        "reference_alarm": 0.22093023255813954,
+        "perturbation_detection": 0.08235294117647059
+      },
+      {
+        "threshold": 0.7719298245614035,
+        "reference_alarm": 0.22591362126245848,
+        "perturbation_detection": 0.12058823529411765
+      },
+      {
+        "threshold": 0.7727272727272727,
+        "reference_alarm": 0.2292358803986711,
+        "perturbation_detection": 0.12058823529411765
+      },
+      {
+        "threshold": 0.7733333333333333,
+        "reference_alarm": 0.23421926910299004,
+        "perturbation_detection": 0.14705882352941177
+      },
+      {
+        "threshold": 0.7741935483870968,
+        "reference_alarm": 0.23588039867109634,
+        "perturbation_detection": 0.14705882352941177
+      },
+      {
+        "threshold": 0.7758620689655172,
+        "reference_alarm": 0.23754152823920266,
+        "perturbation_detection": 0.15588235294117647
+      },
+      {
+        "threshold": 0.7777777777777778,
+        "reference_alarm": 0.23920265780730898,
+        "perturbation_detection": 0.15588235294117647
+      },
+      {
+        "threshold": 0.7789473684210526,
+        "reference_alarm": 0.24750830564784054,
+        "perturbation_detection": 0.22647058823529412
+      },
+      {
+        "threshold": 0.7804878048780488,
+        "reference_alarm": 0.24916943521594684,
+        "perturbation_detection": 0.22647058823529412
+      },
+      {
+        "threshold": 0.78125,
+        "reference_alarm": 0.24916943521594684,
+        "perturbation_detection": 0.23823529411764705
+      },
+      {
+        "threshold": 0.782608695652174,
+        "reference_alarm": 0.25083056478405313,
+        "perturbation_detection": 0.2529411764705882
+      },
+      {
+        "threshold": 0.7837837837837838,
+        "reference_alarm": 0.25249169435215946,
+        "perturbation_detection": 0.2852941176470588
+      },
+      {
+        "threshold": 0.7843137254901961,
+        "reference_alarm": 0.2541528239202658,
+        "perturbation_detection": 0.3029411764705882
+      },
+      {
+        "threshold": 0.7857142857142857,
+        "reference_alarm": 0.2541528239202658,
+        "perturbation_detection": 0.3235294117647059
+      },
+      {
+        "threshold": 0.7872340425531915,
+        "reference_alarm": 0.2558139534883721,
+        "perturbation_detection": 0.38529411764705884
+      },
+      {
+        "threshold": 0.7878787878787878,
+        "reference_alarm": 0.2558139534883721,
+        "perturbation_detection": 0.39705882352941174
+      },
+      {
+        "threshold": 0.7884615384615384,
+        "reference_alarm": 0.2558139534883721,
+        "perturbation_detection": 0.42058823529411765
+      },
+      {
+        "threshold": 0.7887323943661972,
+        "reference_alarm": 0.2558139534883721,
+        "perturbation_detection": 0.43529411764705883
+      },
+      {
+        "threshold": 0.7894736842105263,
+        "reference_alarm": 0.2558139534883721,
+        "perturbation_detection": 0.4441176470588235
+      },
+      {
+        "threshold": 0.7901234567901234,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.49411764705882355
+      },
+      {
+        "threshold": 0.7903225806451613,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.4970588235294118
+      },
+      {
+        "threshold": 0.7906976744186046,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.5058823529411764
+      },
+      {
+        "threshold": 0.791044776119403,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.5147058823529411
+      },
+      {
+        "threshold": 0.7916666666666666,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.5264705882352941
+      },
+      {
+        "threshold": 0.7922077922077921,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.5647058823529412
+      },
+      {
+        "threshold": 0.7924528301886793,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.5735294117647058
+      },
+      {
+        "threshold": 0.7926829268292683,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.5852941176470589
+      },
+      {
+        "threshold": 0.7931034482758621,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.5970588235294118
+      },
+      {
+        "threshold": 0.7936507936507937,
+        "reference_alarm": 0.26411960132890366,
+        "perturbation_detection": 0.6147058823529412
+      },
+      {
+        "threshold": 0.7941176470588236,
+        "reference_alarm": 0.26411960132890366,
+        "perturbation_detection": 0.6205882352941177
+      },
+      {
+        "threshold": 0.7945205479452055,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.6647058823529411
+      },
+      {
+        "threshold": 0.7948717948717949,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.6676470588235294
+      },
+      {
+        "threshold": 0.7952755905511811,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.6823529411764706
+      },
+      {
+        "threshold": 0.7954545454545454,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.6852941176470588
+      },
+      {
+        "threshold": 0.7956989247311828,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.7058823529411765
+      },
+      {
+        "threshold": 0.7962962962962963,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.7147058823529412
+      },
+      {
+        "threshold": 0.7964601769911505,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.7323529411764705
+      },
+      {
+        "threshold": 0.7966101694915254,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.7352941176470589
+      },
+      {
+        "threshold": 0.796875,
+        "reference_alarm": 0.26578073089701,
+        "perturbation_detection": 0.7411764705882353
+      },
+      {
+        "threshold": 0.7971014492753623,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.7470588235294118
+      },
+      {
+        "threshold": 0.7972972972972973,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.7529411764705882
+      },
+      {
+        "threshold": 0.7974683544303798,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.7558823529411764
+      },
+      {
+        "threshold": 0.7976190476190477,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.7647058823529411
+      },
+      {
+        "threshold": 0.7978723404255319,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7676470588235295
+      },
+      {
+        "threshold": 0.797979797979798,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7705882352941177
+      },
+      {
+        "threshold": 0.7981651376146789,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7735294117647059
+      },
+      {
+        "threshold": 0.7982456140350878,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7764705882352941
+      },
+      {
+        "threshold": 0.7983870967741935,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7794117647058824
+      },
+      {
+        "threshold": 0.7984496124031008,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7823529411764706
+      },
+      {
+        "threshold": 0.7987804878048781,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.7852941176470588
+      },
+      {
+        "threshold": 0.8,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.788235294117647
+      },
+      {
+        "threshold": 0.803030303030303,
+        "reference_alarm": 0.30066445182724255,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8035714285714286,
+        "reference_alarm": 0.3023255813953488,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8064516129032258,
+        "reference_alarm": 0.30564784053156147,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8095238095238095,
+        "reference_alarm": 0.3073089700996678,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8125,
+        "reference_alarm": 0.313953488372093,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8133333333333334,
+        "reference_alarm": 0.31561461794019935,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8148148148148149,
+        "reference_alarm": 0.31727574750830567,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8153846153846154,
+        "reference_alarm": 0.32059800664451826,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8181818181818181,
+        "reference_alarm": 0.3239202657807309,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8205128205128205,
+        "reference_alarm": 0.3338870431893688,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8214285714285714,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.821917808219178,
+        "reference_alarm": 0.34053156146179403,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8222222222222222,
+        "reference_alarm": 0.34219269102990035,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8225806451612903,
+        "reference_alarm": 0.3438538205980066,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8235294117647058,
+        "reference_alarm": 0.34717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8245614035087719,
+        "reference_alarm": 0.3504983388704319,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.825,
+        "reference_alarm": 0.3521594684385382,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8269230769230769,
+        "reference_alarm": 0.3538205980066445,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8285714285714285,
+        "reference_alarm": 0.3554817275747508,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8305084745762712,
+        "reference_alarm": 0.3588039867109635,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8333333333333334,
+        "reference_alarm": 0.36046511627906974,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8363636363636364,
+        "reference_alarm": 0.3787375415282392,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8367346938775511,
+        "reference_alarm": 0.3803986710963455,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8372093023255813,
+        "reference_alarm": 0.38205980066445183,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8378378378378378,
+        "reference_alarm": 0.3853820598006645,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.84,
+        "reference_alarm": 0.38870431893687707,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8404255319148937,
+        "reference_alarm": 0.4003322259136213,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8409090909090909,
+        "reference_alarm": 0.4019933554817276,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8412698412698413,
+        "reference_alarm": 0.4053156146179402,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8414634146341463,
+        "reference_alarm": 0.4069767441860465,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8421052631578947,
+        "reference_alarm": 0.40863787375415284,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.84375,
+        "reference_alarm": 0.41362126245847175,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8461538461538461,
+        "reference_alarm": 0.4152823920265781,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.847457627118644,
+        "reference_alarm": 0.42358803986710963,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.85,
+        "reference_alarm": 0.42524916943521596,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.851063829787234,
+        "reference_alarm": 0.4269102990033223,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8518518518518519,
+        "reference_alarm": 0.42857142857142855,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8529411764705882,
+        "reference_alarm": 0.43853820598006643,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8536585365853658,
+        "reference_alarm": 0.44019933554817275,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8541666666666666,
+        "reference_alarm": 0.446843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8548387096774194,
+        "reference_alarm": 0.4485049833887043,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8552631578947368,
+        "reference_alarm": 0.45016611295681064,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8571428571428572,
+        "reference_alarm": 0.45182724252491696,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8591549295774648,
+        "reference_alarm": 0.4700996677740864,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.86,
+        "reference_alarm": 0.4717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8611111111111112,
+        "reference_alarm": 0.473421926910299,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8620689655172413,
+        "reference_alarm": 0.4750830564784053,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8636363636363636,
+        "reference_alarm": 0.47674418604651164,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8648648648648649,
+        "reference_alarm": 0.4850498338870432,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8653846153846154,
+        "reference_alarm": 0.4883720930232558,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.865546218487395,
+        "reference_alarm": 0.49169435215946844,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8666666666666667,
+        "reference_alarm": 0.49335548172757476,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8674698795180723,
+        "reference_alarm": 0.4983388704318937,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8676470588235294,
+        "reference_alarm": 0.5,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8679245283018868,
+        "reference_alarm": 0.5016611295681063,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8681318681318682,
+        "reference_alarm": 0.5033222591362126,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.868421052631579,
+        "reference_alarm": 0.5049833887043189,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8688524590163934,
+        "reference_alarm": 0.5132890365448505,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8695652173913043,
+        "reference_alarm": 0.5149501661129569,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8709677419354839,
+        "reference_alarm": 0.521594684385382,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8717948717948718,
+        "reference_alarm": 0.5249169435215947,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8723404255319149,
+        "reference_alarm": 0.5299003322259136,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8732394366197183,
+        "reference_alarm": 0.5332225913621262,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8740740740740741,
+        "reference_alarm": 0.5348837209302325,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.875,
+        "reference_alarm": 0.5365448504983389,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8782608695652174,
+        "reference_alarm": 0.5481727574750831,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8787878787878788,
+        "reference_alarm": 0.5498338870431894,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.88,
+        "reference_alarm": 0.5514950166112956,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8813559322033898,
+        "reference_alarm": 0.5564784053156147,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.881578947368421,
+        "reference_alarm": 0.5581395348837209,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8823529411764706,
+        "reference_alarm": 0.5598006644518272,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8846153846153846,
+        "reference_alarm": 0.5631229235880398,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8857142857142857,
+        "reference_alarm": 0.5664451827242525,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8867924528301887,
+        "reference_alarm": 0.5697674418604651,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.888235294117647,
+        "reference_alarm": 0.5714285714285714,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8888888888888888,
+        "reference_alarm": 0.5730897009966778,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8896103896103896,
+        "reference_alarm": 0.5813953488372093,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8902439024390244,
+        "reference_alarm": 0.5830564784053156,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.890625,
+        "reference_alarm": 0.584717607973422,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8913043478260869,
+        "reference_alarm": 0.5897009966777409,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8918918918918919,
+        "reference_alarm": 0.5913621262458472,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8924731182795699,
+        "reference_alarm": 0.5930232558139535,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8928571428571429,
+        "reference_alarm": 0.5946843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8939393939393939,
+        "reference_alarm": 0.6046511627906976,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8947368421052632,
+        "reference_alarm": 0.606312292358804,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8953488372093024,
+        "reference_alarm": 0.6112956810631229,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8955223880597015,
+        "reference_alarm": 0.6129568106312292,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.896551724137931,
+        "reference_alarm": 0.6146179401993356,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8974358974358975,
+        "reference_alarm": 0.6196013289036545,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8983050847457628,
+        "reference_alarm": 0.6229235880398671,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8985507246376812,
+        "reference_alarm": 0.6245847176079734,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "reference_alarm": 0.6262458471760798,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9012345679012346,
+        "reference_alarm": 0.6478405315614618,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9014084507042254,
+        "reference_alarm": 0.6495016611295681,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9019607843137255,
+        "reference_alarm": 0.6511627906976745,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9032258064516129,
+        "reference_alarm": 0.654485049833887,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9036144578313253,
+        "reference_alarm": 0.6561461794019934,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9038461538461539,
+        "reference_alarm": 0.6578073089700996,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9047619047619048,
+        "reference_alarm": 0.6627906976744186,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9056603773584906,
+        "reference_alarm": 0.6760797342192691,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9058823529411765,
+        "reference_alarm": 0.6777408637873754,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.90625,
+        "reference_alarm": 0.6794019933554817,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9074074074074074,
+        "reference_alarm": 0.6827242524916943,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9090909090909091,
+        "reference_alarm": 0.686046511627907,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9104477611940298,
+        "reference_alarm": 0.6993355481727574,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9117647058823529,
+        "reference_alarm": 0.7026578073089701,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9122807017543859,
+        "reference_alarm": 0.7059800664451827,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9130434782608696,
+        "reference_alarm": 0.707641196013289,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9135802469135803,
+        "reference_alarm": 0.717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9139784946236559,
+        "reference_alarm": 0.7209302325581395,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9146341463414634,
+        "reference_alarm": 0.7225913621262459,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9148936170212766,
+        "reference_alarm": 0.7242524916943521,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9166666666666666,
+        "reference_alarm": 0.7259136212624585,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9189189189189189,
+        "reference_alarm": 0.7441860465116279,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.92,
+        "reference_alarm": 0.7458471760797342,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9210526315789473,
+        "reference_alarm": 0.7491694352159468,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9215686274509804,
+        "reference_alarm": 0.7524916943521595,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9230769230769231,
+        "reference_alarm": 0.7574750830564784,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9245283018867925,
+        "reference_alarm": 0.7641196013289037,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9247311827956989,
+        "reference_alarm": 0.7657807308970099,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9259259259259259,
+        "reference_alarm": 0.7674418604651163,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9264705882352942,
+        "reference_alarm": 0.7757475083056479,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9285714285714286,
+        "reference_alarm": 0.7790697674418605,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9305555555555556,
+        "reference_alarm": 0.7973421926910299,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9333333333333333,
+        "reference_alarm": 0.7990033222591362,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9344262295081968,
+        "reference_alarm": 0.8023255813953488,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.935483870967742,
+        "reference_alarm": 0.8039867109634552,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9375,
+        "reference_alarm": 0.8073089700996677,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9387755102040817,
+        "reference_alarm": 0.8106312292358804,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9390243902439024,
+        "reference_alarm": 0.8122923588039868,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9393939393939394,
+        "reference_alarm": 0.8156146179401993,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9402985074626866,
+        "reference_alarm": 0.8189368770764119,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9404761904761905,
+        "reference_alarm": 0.8205980066445183,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9411764705882353,
+        "reference_alarm": 0.8222591362126246,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9420289855072463,
+        "reference_alarm": 0.8239202657807309,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9425287356321839,
+        "reference_alarm": 0.8255813953488372,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9428571428571428,
+        "reference_alarm": 0.8272425249169435,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9433962264150944,
+        "reference_alarm": 0.8305647840531561,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9436619718309859,
+        "reference_alarm": 0.8322259136212624,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9444444444444444,
+        "reference_alarm": 0.8355481727574751,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9454545454545454,
+        "reference_alarm": 0.840531561461794,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9461538461538461,
+        "reference_alarm": 0.845514950166113,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9464285714285714,
+        "reference_alarm": 0.8471760797342193,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9473684210526316,
+        "reference_alarm": 0.8504983388704319,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.948051948051948,
+        "reference_alarm": 0.8637873754152824,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9491525423728814,
+        "reference_alarm": 0.8687707641196013,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9493670886075949,
+        "reference_alarm": 0.8704318936877077,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "reference_alarm": 0.8737541528239202,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9523809523809523,
+        "reference_alarm": 0.8803986710963455,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9538461538461538,
+        "reference_alarm": 0.893687707641196,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9545454545454546,
+        "reference_alarm": 0.8970099667774086,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9555555555555556,
+        "reference_alarm": 0.9019933554817275,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9558823529411765,
+        "reference_alarm": 0.9036544850498339,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9565217391304348,
+        "reference_alarm": 0.9053156146179402,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9583333333333334,
+        "reference_alarm": 0.9219269102990033,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.96,
+        "reference_alarm": 0.925249169435216,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9605263157894737,
+        "reference_alarm": 0.9302325581395349,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9615384615384616,
+        "reference_alarm": 0.9318936877076412,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.962962962962963,
+        "reference_alarm": 0.9385382059800664,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9636363636363636,
+        "reference_alarm": 0.9451827242524917,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.963855421686747,
+        "reference_alarm": 0.946843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9642857142857143,
+        "reference_alarm": 0.9485049833887044,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9651162790697675,
+        "reference_alarm": 0.9534883720930233,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9655172413793104,
+        "reference_alarm": 0.9551495016611296,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9661016949152542,
+        "reference_alarm": 0.9568106312292359,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9666666666666667,
+        "reference_alarm": 0.9584717607973422,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.967741935483871,
+        "reference_alarm": 0.9617940199335548,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9692307692307692,
+        "reference_alarm": 0.9634551495016611,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9696969696969697,
+        "reference_alarm": 0.9651162790697675,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9701492537313433,
+        "reference_alarm": 0.9667774086378738,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9710144927536232,
+        "reference_alarm": 0.9700996677740864,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.972972972972973,
+        "reference_alarm": 0.9717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9739130434782609,
+        "reference_alarm": 0.973421926910299,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9743589743589743,
+        "reference_alarm": 0.9750830564784053,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.975609756097561,
+        "reference_alarm": 0.9767441860465116,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9761904761904762,
+        "reference_alarm": 0.978405315614618,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9787234042553191,
+        "reference_alarm": 0.9800664451827242,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9789473684210527,
+        "reference_alarm": 0.9817275747508306,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9807692307692307,
+        "reference_alarm": 0.9833887043189369,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9811320754716981,
+        "reference_alarm": 0.9850498338870431,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9814814814814815,
+        "reference_alarm": 0.9867109634551495,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9821428571428571,
+        "reference_alarm": 0.9883720930232558,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9829059829059829,
+        "reference_alarm": 0.9900332225913622,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9830508474576272,
+        "reference_alarm": 0.9916943521594684,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.987012987012987,
+        "reference_alarm": 0.9933554817275747,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9873417721518988,
+        "reference_alarm": 0.9966777408637874,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9875,
+        "reference_alarm": 0.9983388704318937,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "reference_alarm": 1.0,
+        "perturbation_detection": 1.0
+      }
+    ],
+    "word": [
+      {
+        "threshold": 0.0,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.19999999999999996,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.25,
+        "reference_alarm": 0.0016611295681063123,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.2857142857142857,
+        "reference_alarm": 0.0033222591362126247,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.33333333333333337,
+        "reference_alarm": 0.0049833887043189366,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.36363636363636365,
+        "reference_alarm": 0.006644518272425249,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4,
+        "reference_alarm": 0.009966777408637873,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.42105263157894735,
+        "reference_alarm": 0.011627906976744186,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4285714285714286,
+        "reference_alarm": 0.014950166112956811,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4358974358974359,
+        "reference_alarm": 0.018272425249169437,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4444444444444444,
+        "reference_alarm": 0.019933554817275746,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4666666666666667,
+        "reference_alarm": 0.023255813953488372,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4736842105263158,
+        "reference_alarm": 0.024916943521594685,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4871794871794872,
+        "reference_alarm": 0.026578073089700997,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5,
+        "reference_alarm": 0.029900332225913623,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5102040816326531,
+        "reference_alarm": 0.04152823920265781,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5135135135135135,
+        "reference_alarm": 0.04318936877076412,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5238095238095238,
+        "reference_alarm": 0.044850498338870434,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5333333333333333,
+        "reference_alarm": 0.04817275747508306,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5384615384615384,
+        "reference_alarm": 0.04983388704318937,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5405405405405406,
+        "reference_alarm": 0.05149501661129568,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5454545454545454,
+        "reference_alarm": 0.053156146179401995,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5555555555555556,
+        "reference_alarm": 0.054817275747508304,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5625,
+        "reference_alarm": 0.05647840531561462,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5714285714285714,
+        "reference_alarm": 0.05813953488372093,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5757575757575757,
+        "reference_alarm": 0.061461794019933555,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5862068965517242,
+        "reference_alarm": 0.06312292358803986,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5882352941176471,
+        "reference_alarm": 0.06478405315614617,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5909090909090908,
+        "reference_alarm": 0.0664451827242525,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.6,
+        "reference_alarm": 0.0681063122923588,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.6052631578947368,
+        "reference_alarm": 0.07641196013289037,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.6111111111111112,
+        "reference_alarm": 0.07807308970099668,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.6153846153846154,
+        "reference_alarm": 0.08139534883720931,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.6190476190476191,
+        "reference_alarm": 0.08305647840531562,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.6206896551724138,
+        "reference_alarm": 0.08471760797342193,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.625,
+        "reference_alarm": 0.08637873754152824,
+        "perturbation_detection": 0.014705882352941176
+      },
+      {
+        "threshold": 0.6296296296296297,
+        "reference_alarm": 0.0946843853820598,
+        "perturbation_detection": 0.020588235294117647
+      },
+      {
+        "threshold": 0.631578947368421,
+        "reference_alarm": 0.09800664451827243,
+        "perturbation_detection": 0.020588235294117647
+      },
+      {
+        "threshold": 0.6333333333333333,
+        "reference_alarm": 0.09966777408637874,
+        "perturbation_detection": 0.020588235294117647
+      },
+      {
+        "threshold": 0.6363636363636364,
+        "reference_alarm": 0.10465116279069768,
+        "perturbation_detection": 0.020588235294117647
+      },
+      {
+        "threshold": 0.6428571428571428,
+        "reference_alarm": 0.10631229235880399,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6458333333333333,
+        "reference_alarm": 0.11461794019933555,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.6470588235294117,
+        "reference_alarm": 0.11627906976744186,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.65,
+        "reference_alarm": 0.1212624584717608,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.653061224489796,
+        "reference_alarm": 0.12624584717607973,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.6595744680851063,
+        "reference_alarm": 0.12790697674418605,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.6666666666666667,
+        "reference_alarm": 0.12956810631229235,
+        "perturbation_detection": 0.026470588235294117
+      },
+      {
+        "threshold": 0.6756756756756757,
+        "reference_alarm": 0.14950166112956811,
+        "perturbation_detection": 0.052941176470588235
+      },
+      {
+        "threshold": 0.6799999999999999,
+        "reference_alarm": 0.1511627906976744,
+        "perturbation_detection": 0.052941176470588235
+      },
+      {
+        "threshold": 0.6842105263157895,
+        "reference_alarm": 0.1511627906976744,
+        "perturbation_detection": 0.05588235294117647
+      },
+      {
+        "threshold": 0.6875,
+        "reference_alarm": 0.15282392026578073,
+        "perturbation_detection": 0.058823529411764705
+      },
+      {
+        "threshold": 0.6891891891891893,
+        "reference_alarm": 0.15448504983388706,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.6896551724137931,
+        "reference_alarm": 0.15780730897009967,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.6923076923076923,
+        "reference_alarm": 0.15946843853820597,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.6956521739130435,
+        "reference_alarm": 0.1644518272425249,
+        "perturbation_detection": 0.07058823529411765
+      },
+      {
+        "threshold": 0.6964285714285714,
+        "reference_alarm": 0.1644518272425249,
+        "perturbation_detection": 0.07352941176470588
+      },
+      {
+        "threshold": 0.7,
+        "reference_alarm": 0.16611295681063123,
+        "perturbation_detection": 0.07352941176470588
+      },
+      {
+        "threshold": 0.7037037037037037,
+        "reference_alarm": 0.1744186046511628,
+        "perturbation_detection": 0.08529411764705883
+      },
+      {
+        "threshold": 0.7058823529411764,
+        "reference_alarm": 0.1760797342192691,
+        "perturbation_detection": 0.08529411764705883
+      },
+      {
+        "threshold": 0.7083333333333333,
+        "reference_alarm": 0.18106312292358803,
+        "perturbation_detection": 0.08529411764705883
+      },
+      {
+        "threshold": 0.7142857142857143,
+        "reference_alarm": 0.18272425249169436,
+        "perturbation_detection": 0.08823529411764706
+      },
+      {
+        "threshold": 0.7173913043478262,
+        "reference_alarm": 0.19767441860465115,
+        "perturbation_detection": 0.12352941176470589
+      },
+      {
+        "threshold": 0.72,
+        "reference_alarm": 0.19933554817275748,
+        "perturbation_detection": 0.1264705882352941
+      },
+      {
+        "threshold": 0.7222222222222222,
+        "reference_alarm": 0.2009966777408638,
+        "perturbation_detection": 0.12941176470588237
+      },
+      {
+        "threshold": 0.725,
+        "reference_alarm": 0.2009966777408638,
+        "perturbation_detection": 0.14411764705882352
+      },
+      {
+        "threshold": 0.7272727272727273,
+        "reference_alarm": 0.2026578073089701,
+        "perturbation_detection": 0.14411764705882352
+      },
+      {
+        "threshold": 0.7297297297297297,
+        "reference_alarm": 0.20930232558139536,
+        "perturbation_detection": 0.17058823529411765
+      },
+      {
+        "threshold": 0.7307692307692308,
+        "reference_alarm": 0.21096345514950166,
+        "perturbation_detection": 0.17058823529411765
+      },
+      {
+        "threshold": 0.7317073170731707,
+        "reference_alarm": 0.21428571428571427,
+        "perturbation_detection": 0.17352941176470588
+      },
+      {
+        "threshold": 0.7333333333333334,
+        "reference_alarm": 0.2159468438538206,
+        "perturbation_detection": 0.17352941176470588
+      },
+      {
+        "threshold": 0.7346938775510203,
+        "reference_alarm": 0.22591362126245848,
+        "perturbation_detection": 0.19411764705882353
+      },
+      {
+        "threshold": 0.7352941176470589,
+        "reference_alarm": 0.2292358803986711,
+        "perturbation_detection": 0.19411764705882353
+      },
+      {
+        "threshold": 0.736842105263158,
+        "reference_alarm": 0.23089700996677742,
+        "perturbation_detection": 0.19411764705882353
+      },
+      {
+        "threshold": 0.7391304347826086,
+        "reference_alarm": 0.23920265780730898,
+        "perturbation_detection": 0.2088235294117647
+      },
+      {
+        "threshold": 0.7407407407407407,
+        "reference_alarm": 0.2425249169435216,
+        "perturbation_detection": 0.21764705882352942
+      },
+      {
+        "threshold": 0.7419354838709677,
+        "reference_alarm": 0.24584717607973422,
+        "perturbation_detection": 0.2235294117647059
+      },
+      {
+        "threshold": 0.7428571428571429,
+        "reference_alarm": 0.24750830564784054,
+        "perturbation_detection": 0.2235294117647059
+      },
+      {
+        "threshold": 0.7435897435897436,
+        "reference_alarm": 0.24916943521594684,
+        "perturbation_detection": 0.2235294117647059
+      },
+      {
+        "threshold": 0.7457627118644068,
+        "reference_alarm": 0.24916943521594684,
+        "perturbation_detection": 0.22647058823529412
+      },
+      {
+        "threshold": 0.75,
+        "reference_alarm": 0.25083056478405313,
+        "perturbation_detection": 0.22647058823529412
+      },
+      {
+        "threshold": 0.7551020408163265,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.3235294117647059
+      },
+      {
+        "threshold": 0.7555555555555555,
+        "reference_alarm": 0.2707641196013289,
+        "perturbation_detection": 0.3235294117647059
+      },
+      {
+        "threshold": 0.7560975609756098,
+        "reference_alarm": 0.2707641196013289,
+        "perturbation_detection": 0.32941176470588235
+      },
+      {
+        "threshold": 0.7567567567567568,
+        "reference_alarm": 0.2707641196013289,
+        "perturbation_detection": 0.3323529411764706
+      },
+      {
+        "threshold": 0.7575757575757576,
+        "reference_alarm": 0.2724252491694352,
+        "perturbation_detection": 0.3352941176470588
+      },
+      {
+        "threshold": 0.7586206896551724,
+        "reference_alarm": 0.2724252491694352,
+        "perturbation_detection": 0.34411764705882353
+      },
+      {
+        "threshold": 0.76,
+        "reference_alarm": 0.27408637873754155,
+        "perturbation_detection": 0.34705882352941175
+      },
+      {
+        "threshold": 0.7608695652173914,
+        "reference_alarm": 0.27906976744186046,
+        "perturbation_detection": 0.3588235294117647
+      },
+      {
+        "threshold": 0.7619047619047619,
+        "reference_alarm": 0.27906976744186046,
+        "perturbation_detection": 0.36176470588235293
+      },
+      {
+        "threshold": 0.7627118644067796,
+        "reference_alarm": 0.2823920265780731,
+        "perturbation_detection": 0.3764705882352941
+      },
+      {
+        "threshold": 0.7631578947368421,
+        "reference_alarm": 0.2823920265780731,
+        "perturbation_detection": 0.37941176470588234
+      },
+      {
+        "threshold": 0.7647058823529411,
+        "reference_alarm": 0.2823920265780731,
+        "perturbation_detection": 0.38529411764705884
+      },
+      {
+        "threshold": 0.7666666666666666,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.4088235294117647
+      },
+      {
+        "threshold": 0.7678571428571428,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.4264705882352941
+      },
+      {
+        "threshold": 0.7692307692307692,
+        "reference_alarm": 0.28903654485049834,
+        "perturbation_detection": 0.4294117647058823
+      },
+      {
+        "threshold": 0.7704918032786885,
+        "reference_alarm": 0.2956810631229236,
+        "perturbation_detection": 0.4647058823529412
+      },
+      {
+        "threshold": 0.7714285714285715,
+        "reference_alarm": 0.2956810631229236,
+        "perturbation_detection": 0.4676470588235294
+      },
+      {
+        "threshold": 0.7721518987341772,
+        "reference_alarm": 0.2973421926910299,
+        "perturbation_detection": 0.47352941176470587
+      },
+      {
+        "threshold": 0.7727272727272727,
+        "reference_alarm": 0.2973421926910299,
+        "perturbation_detection": 0.4764705882352941
+      },
+      {
+        "threshold": 0.7731958762886598,
+        "reference_alarm": 0.30066445182724255,
+        "perturbation_detection": 0.4823529411764706
+      },
+      {
+        "threshold": 0.7741935483870968,
+        "reference_alarm": 0.30066445182724255,
+        "perturbation_detection": 0.4852941176470588
+      },
+      {
+        "threshold": 0.775,
+        "reference_alarm": 0.30066445182724255,
+        "perturbation_detection": 0.49411764705882355
+      },
+      {
+        "threshold": 0.7758620689655172,
+        "reference_alarm": 0.3023255813953488,
+        "perturbation_detection": 0.49411764705882355
+      },
+      {
+        "threshold": 0.7777777777777778,
+        "reference_alarm": 0.3023255813953488,
+        "perturbation_detection": 0.4970588235294118
+      },
+      {
+        "threshold": 0.7796610169491526,
+        "reference_alarm": 0.31727574750830567,
+        "perturbation_detection": 0.5588235294117647
+      },
+      {
+        "threshold": 0.78,
+        "reference_alarm": 0.31727574750830567,
+        "perturbation_detection": 0.5617647058823529
+      },
+      {
+        "threshold": 0.7804878048780488,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5617647058823529
+      },
+      {
+        "threshold": 0.7808219178082192,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5676470588235294
+      },
+      {
+        "threshold": 0.78125,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5705882352941176
+      },
+      {
+        "threshold": 0.7818181818181819,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5735294117647058
+      },
+      {
+        "threshold": 0.782051282051282,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5764705882352941
+      },
+      {
+        "threshold": 0.782608695652174,
+        "reference_alarm": 0.31893687707641194,
+        "perturbation_detection": 0.5794117647058824
+      },
+      {
+        "threshold": 0.7837837837837838,
+        "reference_alarm": 0.32059800664451826,
+        "perturbation_detection": 0.5911764705882353
+      },
+      {
+        "threshold": 0.7857142857142857,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.5911764705882353
+      },
+      {
+        "threshold": 0.7868852459016393,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6235294117647059
+      },
+      {
+        "threshold": 0.7872340425531915,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6264705882352941
+      },
+      {
+        "threshold": 0.7878787878787878,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6352941176470588
+      },
+      {
+        "threshold": 0.7884615384615384,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6441176470588236
+      },
+      {
+        "threshold": 0.7887323943661972,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6470588235294118
+      },
+      {
+        "threshold": 0.7894736842105263,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.6529411764705882
+      },
+      {
+        "threshold": 0.7906976744186046,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.6852941176470588
+      },
+      {
+        "threshold": 0.7916666666666666,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.6882352941176471
+      },
+      {
+        "threshold": 0.7924528301886793,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.7
+      },
+      {
+        "threshold": 0.7931034482758621,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.7029411764705882
+      },
+      {
+        "threshold": 0.7936507936507937,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.7176470588235294
+      },
+      {
+        "threshold": 0.7941176470588236,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.7205882352941176
+      },
+      {
+        "threshold": 0.7948717948717949,
+        "reference_alarm": 0.34551495016611294,
+        "perturbation_detection": 0.7235294117647059
+      },
+      {
+        "threshold": 0.7951807228915663,
+        "reference_alarm": 0.34717607973421927,
+        "perturbation_detection": 0.7382352941176471
+      },
+      {
+        "threshold": 0.7954545454545454,
+        "reference_alarm": 0.34717607973421927,
+        "perturbation_detection": 0.7411764705882353
+      },
+      {
+        "threshold": 0.7959183673469388,
+        "reference_alarm": 0.3488372093023256,
+        "perturbation_detection": 0.7558823529411764
+      },
+      {
+        "threshold": 0.7962962962962963,
+        "reference_alarm": 0.3488372093023256,
+        "perturbation_detection": 0.7617647058823529
+      },
+      {
+        "threshold": 0.7971014492753623,
+        "reference_alarm": 0.3504983388704319,
+        "perturbation_detection": 0.7617647058823529
+      },
+      {
+        "threshold": 0.7972972972972973,
+        "reference_alarm": 0.3504983388704319,
+        "perturbation_detection": 0.7647058823529411
+      },
+      {
+        "threshold": 0.7974683544303798,
+        "reference_alarm": 0.3504983388704319,
+        "perturbation_detection": 0.7676470588235295
+      },
+      {
+        "threshold": 0.8,
+        "reference_alarm": 0.3504983388704319,
+        "perturbation_detection": 0.7705882352941177
+      },
+      {
+        "threshold": 0.803921568627451,
+        "reference_alarm": 0.3754152823920266,
+        "perturbation_detection": 0.8205882352941176
+      },
+      {
+        "threshold": 0.8043478260869565,
+        "reference_alarm": 0.3754152823920266,
+        "perturbation_detection": 0.8235294117647058
+      },
+      {
+        "threshold": 0.8048780487804879,
+        "reference_alarm": 0.3803986710963455,
+        "perturbation_detection": 0.8264705882352941
+      },
+      {
+        "threshold": 0.8059701492537313,
+        "reference_alarm": 0.38372093023255816,
+        "perturbation_detection": 0.8264705882352941
+      },
+      {
+        "threshold": 0.8064516129032258,
+        "reference_alarm": 0.38372093023255816,
+        "perturbation_detection": 0.8294117647058824
+      },
+      {
+        "threshold": 0.8070175438596492,
+        "reference_alarm": 0.38372093023255816,
+        "perturbation_detection": 0.8382352941176471
+      },
+      {
+        "threshold": 0.8076923076923077,
+        "reference_alarm": 0.38372093023255816,
+        "perturbation_detection": 0.8441176470588235
+      },
+      {
+        "threshold": 0.8082191780821918,
+        "reference_alarm": 0.3853820598006645,
+        "perturbation_detection": 0.8529411764705882
+      },
+      {
+        "threshold": 0.8095238095238095,
+        "reference_alarm": 0.3853820598006645,
+        "perturbation_detection": 0.8558823529411764
+      },
+      {
+        "threshold": 0.8103448275862069,
+        "reference_alarm": 0.38870431893687707,
+        "perturbation_detection": 0.8676470588235294
+      },
+      {
+        "threshold": 0.8108108108108107,
+        "reference_alarm": 0.38870431893687707,
+        "perturbation_detection": 0.8705882352941177
+      },
+      {
+        "threshold": 0.8125,
+        "reference_alarm": 0.3903654485049834,
+        "perturbation_detection": 0.8735294117647059
+      },
+      {
+        "threshold": 0.8137254901960784,
+        "reference_alarm": 0.4003322259136213,
+        "perturbation_detection": 0.8794117647058823
+      },
+      {
+        "threshold": 0.813953488372093,
+        "reference_alarm": 0.4003322259136213,
+        "perturbation_detection": 0.8823529411764706
+      },
+      {
+        "threshold": 0.8148148148148149,
+        "reference_alarm": 0.4019933554817276,
+        "perturbation_detection": 0.8823529411764706
+      },
+      {
+        "threshold": 0.8169014084507042,
+        "reference_alarm": 0.40863787375415284,
+        "perturbation_detection": 0.8852941176470588
+      },
+      {
+        "threshold": 0.8181818181818181,
+        "reference_alarm": 0.40863787375415284,
+        "perturbation_detection": 0.888235294117647
+      },
+      {
+        "threshold": 0.819672131147541,
+        "reference_alarm": 0.420265780730897,
+        "perturbation_detection": 0.9088235294117647
+      },
+      {
+        "threshold": 0.8214285714285714,
+        "reference_alarm": 0.420265780730897,
+        "perturbation_detection": 0.9117647058823529
+      },
+      {
+        "threshold": 0.8222222222222222,
+        "reference_alarm": 0.420265780730897,
+        "perturbation_detection": 0.9147058823529411
+      },
+      {
+        "threshold": 0.8235294117647058,
+        "reference_alarm": 0.4219269102990033,
+        "perturbation_detection": 0.9147058823529411
+      },
+      {
+        "threshold": 0.8243243243243243,
+        "reference_alarm": 0.42857142857142855,
+        "perturbation_detection": 0.9235294117647059
+      },
+      {
+        "threshold": 0.825,
+        "reference_alarm": 0.4318936877076412,
+        "perturbation_detection": 0.9235294117647059
+      },
+      {
+        "threshold": 0.8260869565217391,
+        "reference_alarm": 0.4318936877076412,
+        "perturbation_detection": 0.9264705882352942
+      },
+      {
+        "threshold": 0.8269230769230769,
+        "reference_alarm": 0.44019933554817275,
+        "perturbation_detection": 0.9323529411764706
+      },
+      {
+        "threshold": 0.8275862068965517,
+        "reference_alarm": 0.44019933554817275,
+        "perturbation_detection": 0.9352941176470588
+      },
+      {
+        "threshold": 0.8285714285714285,
+        "reference_alarm": 0.44019933554817275,
+        "perturbation_detection": 0.9411764705882353
+      },
+      {
+        "threshold": 0.8289473684210527,
+        "reference_alarm": 0.4418604651162791,
+        "perturbation_detection": 0.9411764705882353
+      },
+      {
+        "threshold": 0.8333333333333334,
+        "reference_alarm": 0.4418604651162791,
+        "perturbation_detection": 0.9441176470588235
+      },
+      {
+        "threshold": 0.8372093023255813,
+        "reference_alarm": 0.4867109634551495,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.8387096774193549,
+        "reference_alarm": 0.4883720930232558,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.8392857142857143,
+        "reference_alarm": 0.49335548172757476,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.84,
+        "reference_alarm": 0.4950166112956811,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.8421052631578947,
+        "reference_alarm": 0.5049833887043189,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.84375,
+        "reference_alarm": 0.5149501661129569,
+        "perturbation_detection": 0.9823529411764705
+      },
+      {
+        "threshold": 0.8461538461538461,
+        "reference_alarm": 0.5182724252491694,
+        "perturbation_detection": 0.9823529411764705
+      },
+      {
+        "threshold": 0.8472222222222222,
+        "reference_alarm": 0.5332225913621262,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8478260869565217,
+        "reference_alarm": 0.5348837209302325,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.85,
+        "reference_alarm": 0.5382059800664452,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.851063829787234,
+        "reference_alarm": 0.5398671096345515,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8518518518518519,
+        "reference_alarm": 0.5415282392026578,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8536585365853658,
+        "reference_alarm": 0.5514950166112956,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8571428571428572,
+        "reference_alarm": 0.5581395348837209,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8611111111111112,
+        "reference_alarm": 0.579734219269103,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8613861386138614,
+        "reference_alarm": 0.5813953488372093,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8620689655172413,
+        "reference_alarm": 0.5830564784053156,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.863013698630137,
+        "reference_alarm": 0.5863787375415282,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8636363636363636,
+        "reference_alarm": 0.5880398671096345,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8648648648648649,
+        "reference_alarm": 0.5963455149501661,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8666666666666667,
+        "reference_alarm": 0.5980066445182725,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8703703703703703,
+        "reference_alarm": 0.6096345514950167,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8709677419354839,
+        "reference_alarm": 0.6112956810631229,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8723404255319149,
+        "reference_alarm": 0.6146179401993356,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8727272727272728,
+        "reference_alarm": 0.6162790697674418,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.873015873015873,
+        "reference_alarm": 0.6179401993355482,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.875,
+        "reference_alarm": 0.6196013289036545,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8775510204081632,
+        "reference_alarm": 0.6445182724252492,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8787878787878788,
+        "reference_alarm": 0.6461794019933554,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.88,
+        "reference_alarm": 0.6511627906976745,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8809523809523809,
+        "reference_alarm": 0.6611295681063123,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8823529411764706,
+        "reference_alarm": 0.6644518272425249,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.883495145631068,
+        "reference_alarm": 0.6694352159468439,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8837209302325582,
+        "reference_alarm": 0.6710963455149501,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8846153846153846,
+        "reference_alarm": 0.6727574750830565,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8857142857142857,
+        "reference_alarm": 0.6744186046511628,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8867924528301887,
+        "reference_alarm": 0.6760797342192691,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8888888888888888,
+        "reference_alarm": 0.6794019933554817,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8909090909090909,
+        "reference_alarm": 0.6943521594684385,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8918918918918919,
+        "reference_alarm": 0.6960132890365448,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8928571428571429,
+        "reference_alarm": 0.6976744186046512,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8936170212765957,
+        "reference_alarm": 0.6993355481727574,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8947368421052632,
+        "reference_alarm": 0.7009966777408638,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8958333333333334,
+        "reference_alarm": 0.7192691029900332,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.896551724137931,
+        "reference_alarm": 0.7209302325581395,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "reference_alarm": 0.7242524916943521,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9019607843137255,
+        "reference_alarm": 0.7408637873754153,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9024390243902439,
+        "reference_alarm": 0.7425249169435216,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9032258064516129,
+        "reference_alarm": 0.7441860465116279,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9047619047619048,
+        "reference_alarm": 0.7524916943521595,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.90625,
+        "reference_alarm": 0.7558139534883721,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9090909090909091,
+        "reference_alarm": 0.7574750830564784,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9104477611940298,
+        "reference_alarm": 0.7757475083056479,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9111111111111111,
+        "reference_alarm": 0.7774086378737541,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9117647058823529,
+        "reference_alarm": 0.7790697674418605,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9130434782608696,
+        "reference_alarm": 0.7807308970099668,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9166666666666666,
+        "reference_alarm": 0.7840531561461794,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9183673469387755,
+        "reference_alarm": 0.8023255813953488,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.92,
+        "reference_alarm": 0.8056478405315615,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9210526315789473,
+        "reference_alarm": 0.8172757475083057,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9230769230769231,
+        "reference_alarm": 0.8205980066445183,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.925,
+        "reference_alarm": 0.8322259136212624,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9259259259259259,
+        "reference_alarm": 0.8355481727574751,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.926829268292683,
+        "reference_alarm": 0.8372093023255814,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9285714285714286,
+        "reference_alarm": 0.840531561461794,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9294117647058824,
+        "reference_alarm": 0.8521594684385382,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9310344827586207,
+        "reference_alarm": 0.8538205980066446,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9318181818181819,
+        "reference_alarm": 0.8554817275747508,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9333333333333333,
+        "reference_alarm": 0.8571428571428571,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.935483870967742,
+        "reference_alarm": 0.867109634551495,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9375,
+        "reference_alarm": 0.8704318936877077,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9393939393939394,
+        "reference_alarm": 0.8770764119601329,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9402985074626866,
+        "reference_alarm": 0.8787375415282392,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9411764705882353,
+        "reference_alarm": 0.8803986710963455,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9423076923076923,
+        "reference_alarm": 0.8870431893687708,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9428571428571428,
+        "reference_alarm": 0.8903654485049833,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9433962264150944,
+        "reference_alarm": 0.8920265780730897,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9444444444444444,
+        "reference_alarm": 0.893687707641196,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9459459459459459,
+        "reference_alarm": 0.9069767441860465,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9464285714285714,
+        "reference_alarm": 0.9086378737541528,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9473684210526316,
+        "reference_alarm": 0.9102990033222591,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9482758620689655,
+        "reference_alarm": 0.9302325581395349,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "reference_alarm": 0.9318936877076412,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9512195121951219,
+        "reference_alarm": 0.9368770764119602,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9519230769230769,
+        "reference_alarm": 0.9401993355481728,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9523809523809523,
+        "reference_alarm": 0.9418604651162791,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.953125,
+        "reference_alarm": 0.9451827242524917,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9534883720930233,
+        "reference_alarm": 0.946843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9545454545454546,
+        "reference_alarm": 0.9485049833887044,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9555555555555556,
+        "reference_alarm": 0.9534883720930233,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9565217391304348,
+        "reference_alarm": 0.9551495016611296,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9577464788732395,
+        "reference_alarm": 0.9568106312292359,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9583333333333334,
+        "reference_alarm": 0.9584717607973422,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.96,
+        "reference_alarm": 0.9651162790697675,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9607843137254902,
+        "reference_alarm": 0.96843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9615384615384616,
+        "reference_alarm": 0.9700996677740864,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.962962962962963,
+        "reference_alarm": 0.9717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9655172413793104,
+        "reference_alarm": 0.973421926910299,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9666666666666667,
+        "reference_alarm": 0.9750830564784053,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9672131147540983,
+        "reference_alarm": 0.978405315614618,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9705882352941176,
+        "reference_alarm": 0.9800664451827242,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9722222222222222,
+        "reference_alarm": 0.9817275747508306,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.972972972972973,
+        "reference_alarm": 0.9833887043189369,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9736842105263158,
+        "reference_alarm": 0.9850498338870431,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.975609756097561,
+        "reference_alarm": 0.9883720930232558,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9761904761904762,
+        "reference_alarm": 0.9900332225913622,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9782608695652174,
+        "reference_alarm": 0.9916943521594684,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9795918367346939,
+        "reference_alarm": 0.9933554817275747,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9803921568627451,
+        "reference_alarm": 0.9950166112956811,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9811320754716981,
+        "reference_alarm": 0.9966777408637874,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9859154929577465,
+        "reference_alarm": 0.9983388704318937,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "reference_alarm": 1.0,
+        "perturbation_detection": 1.0
+      }
+    ],
+    "word_cow": [
+      {
+        "threshold": 0.0,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.19999999999999996,
+        "reference_alarm": 0.0,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.25,
+        "reference_alarm": 0.0016611295681063123,
+        "perturbation_detection": 0.0
+      },
+      {
+        "threshold": 0.2857142857142857,
+        "reference_alarm": 0.0033222591362126247,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.33333333333333337,
+        "reference_alarm": 0.0049833887043189366,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.36363636363636365,
+        "reference_alarm": 0.006644518272425249,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4,
+        "reference_alarm": 0.009966777408637873,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.42105263157894735,
+        "reference_alarm": 0.011627906976744186,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4285714285714286,
+        "reference_alarm": 0.014950166112956811,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4358974358974359,
+        "reference_alarm": 0.018272425249169437,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4444444444444444,
+        "reference_alarm": 0.019933554817275746,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4736842105263158,
+        "reference_alarm": 0.023255813953488372,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.4871794871794872,
+        "reference_alarm": 0.024916943521594685,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5,
+        "reference_alarm": 0.02823920265780731,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5238095238095238,
+        "reference_alarm": 0.03986710963455149,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5306122448979591,
+        "reference_alarm": 0.04318936877076412,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5333333333333333,
+        "reference_alarm": 0.044850498338870434,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5454545454545454,
+        "reference_alarm": 0.04817275747508306,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5555555555555556,
+        "reference_alarm": 0.04983388704318937,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5625,
+        "reference_alarm": 0.05149501661129568,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5641025641025641,
+        "reference_alarm": 0.053156146179401995,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5675675675675675,
+        "reference_alarm": 0.054817275747508304,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5714285714285714,
+        "reference_alarm": 0.05813953488372093,
+        "perturbation_detection": 0.0029411764705882353
+      },
+      {
+        "threshold": 0.5757575757575757,
+        "reference_alarm": 0.061461794019933555,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5862068965517242,
+        "reference_alarm": 0.06312292358803986,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5882352941176471,
+        "reference_alarm": 0.06478405315614617,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.5909090909090908,
+        "reference_alarm": 0.0664451827242525,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.6,
+        "reference_alarm": 0.0681063122923588,
+        "perturbation_detection": 0.008823529411764706
+      },
+      {
+        "threshold": 0.6052631578947368,
+        "reference_alarm": 0.07641196013289037,
+        "perturbation_detection": 0.011764705882352941
+      },
+      {
+        "threshold": 0.6111111111111112,
+        "reference_alarm": 0.07807308970099668,
+        "perturbation_detection": 0.011764705882352941
+      },
+      {
+        "threshold": 0.6153846153846154,
+        "reference_alarm": 0.08139534883720931,
+        "perturbation_detection": 0.011764705882352941
+      },
+      {
+        "threshold": 0.6190476190476191,
+        "reference_alarm": 0.08305647840531562,
+        "perturbation_detection": 0.011764705882352941
+      },
+      {
+        "threshold": 0.625,
+        "reference_alarm": 0.08471760797342193,
+        "perturbation_detection": 0.011764705882352941
+      },
+      {
+        "threshold": 0.6296296296296297,
+        "reference_alarm": 0.09302325581395349,
+        "perturbation_detection": 0.01764705882352941
+      },
+      {
+        "threshold": 0.6333333333333333,
+        "reference_alarm": 0.09634551495016612,
+        "perturbation_detection": 0.01764705882352941
+      },
+      {
+        "threshold": 0.6363636363636364,
+        "reference_alarm": 0.09800664451827243,
+        "perturbation_detection": 0.01764705882352941
+      },
+      {
+        "threshold": 0.6428571428571428,
+        "reference_alarm": 0.09966777408637874,
+        "perturbation_detection": 0.020588235294117647
+      },
+      {
+        "threshold": 0.6458333333333333,
+        "reference_alarm": 0.10631229235880399,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6470588235294117,
+        "reference_alarm": 0.1079734219269103,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6491228070175439,
+        "reference_alarm": 0.10963455149501661,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.65,
+        "reference_alarm": 0.11129568106312292,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.653061224489796,
+        "reference_alarm": 0.11295681063122924,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6551724137931034,
+        "reference_alarm": 0.11461794019933555,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6595744680851063,
+        "reference_alarm": 0.11627906976744186,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.6666666666666667,
+        "reference_alarm": 0.11794019933554817,
+        "perturbation_detection": 0.023529411764705882
+      },
+      {
+        "threshold": 0.675,
+        "reference_alarm": 0.1378737541528239,
+        "perturbation_detection": 0.05
+      },
+      {
+        "threshold": 0.6756756756756757,
+        "reference_alarm": 0.13953488372093023,
+        "perturbation_detection": 0.05
+      },
+      {
+        "threshold": 0.6799999999999999,
+        "reference_alarm": 0.14119601328903655,
+        "perturbation_detection": 0.05
+      },
+      {
+        "threshold": 0.6842105263157895,
+        "reference_alarm": 0.14119601328903655,
+        "perturbation_detection": 0.052941176470588235
+      },
+      {
+        "threshold": 0.6875,
+        "reference_alarm": 0.14285714285714285,
+        "perturbation_detection": 0.05588235294117647
+      },
+      {
+        "threshold": 0.6896551724137931,
+        "reference_alarm": 0.14451827242524917,
+        "perturbation_detection": 0.06470588235294118
+      },
+      {
+        "threshold": 0.6923076923076923,
+        "reference_alarm": 0.1461794019933555,
+        "perturbation_detection": 0.06470588235294118
+      },
+      {
+        "threshold": 0.6956521739130435,
+        "reference_alarm": 0.14950166112956811,
+        "perturbation_detection": 0.06764705882352941
+      },
+      {
+        "threshold": 0.7,
+        "reference_alarm": 0.14950166112956811,
+        "perturbation_detection": 0.07058823529411765
+      },
+      {
+        "threshold": 0.7027027027027026,
+        "reference_alarm": 0.15946843853820597,
+        "perturbation_detection": 0.07941176470588235
+      },
+      {
+        "threshold": 0.7037037037037037,
+        "reference_alarm": 0.16279069767441862,
+        "perturbation_detection": 0.07941176470588235
+      },
+      {
+        "threshold": 0.7058823529411764,
+        "reference_alarm": 0.1644518272425249,
+        "perturbation_detection": 0.07941176470588235
+      },
+      {
+        "threshold": 0.7083333333333333,
+        "reference_alarm": 0.17109634551495018,
+        "perturbation_detection": 0.07941176470588235
+      },
+      {
+        "threshold": 0.7142857142857143,
+        "reference_alarm": 0.17275747508305647,
+        "perturbation_detection": 0.08235294117647059
+      },
+      {
+        "threshold": 0.7173913043478262,
+        "reference_alarm": 0.1893687707641196,
+        "perturbation_detection": 0.11764705882352941
+      },
+      {
+        "threshold": 0.72,
+        "reference_alarm": 0.1893687707641196,
+        "perturbation_detection": 0.12058823529411765
+      },
+      {
+        "threshold": 0.7222222222222222,
+        "reference_alarm": 0.19102990033222592,
+        "perturbation_detection": 0.12352941176470589
+      },
+      {
+        "threshold": 0.725,
+        "reference_alarm": 0.19102990033222592,
+        "perturbation_detection": 0.13823529411764707
+      },
+      {
+        "threshold": 0.7272727272727273,
+        "reference_alarm": 0.19269102990033224,
+        "perturbation_detection": 0.13823529411764707
+      },
+      {
+        "threshold": 0.7297297297297297,
+        "reference_alarm": 0.19933554817275748,
+        "perturbation_detection": 0.16470588235294117
+      },
+      {
+        "threshold": 0.7307692307692308,
+        "reference_alarm": 0.2009966777408638,
+        "perturbation_detection": 0.16470588235294117
+      },
+      {
+        "threshold": 0.7333333333333334,
+        "reference_alarm": 0.20431893687707642,
+        "perturbation_detection": 0.1676470588235294
+      },
+      {
+        "threshold": 0.7346938775510203,
+        "reference_alarm": 0.21428571428571427,
+        "perturbation_detection": 0.18823529411764706
+      },
+      {
+        "threshold": 0.7352941176470589,
+        "reference_alarm": 0.21926910299003322,
+        "perturbation_detection": 0.18823529411764706
+      },
+      {
+        "threshold": 0.736842105263158,
+        "reference_alarm": 0.22093023255813954,
+        "perturbation_detection": 0.18823529411764706
+      },
+      {
+        "threshold": 0.7391304347826086,
+        "reference_alarm": 0.2292358803986711,
+        "perturbation_detection": 0.20294117647058824
+      },
+      {
+        "threshold": 0.7407407407407407,
+        "reference_alarm": 0.23089700996677742,
+        "perturbation_detection": 0.21176470588235294
+      },
+      {
+        "threshold": 0.7419354838709677,
+        "reference_alarm": 0.23421926910299004,
+        "perturbation_detection": 0.21764705882352942
+      },
+      {
+        "threshold": 0.7428571428571429,
+        "reference_alarm": 0.23588039867109634,
+        "perturbation_detection": 0.21764705882352942
+      },
+      {
+        "threshold": 0.7435897435897436,
+        "reference_alarm": 0.23754152823920266,
+        "perturbation_detection": 0.21764705882352942
+      },
+      {
+        "threshold": 0.7457627118644068,
+        "reference_alarm": 0.23754152823920266,
+        "perturbation_detection": 0.22058823529411764
+      },
+      {
+        "threshold": 0.75,
+        "reference_alarm": 0.23920265780730898,
+        "perturbation_detection": 0.22058823529411764
+      },
+      {
+        "threshold": 0.7551020408163265,
+        "reference_alarm": 0.2574750830564784,
+        "perturbation_detection": 0.3176470588235294
+      },
+      {
+        "threshold": 0.7555555555555555,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.3176470588235294
+      },
+      {
+        "threshold": 0.7560975609756098,
+        "reference_alarm": 0.2591362126245847,
+        "perturbation_detection": 0.3235294117647059
+      },
+      {
+        "threshold": 0.7567567567567568,
+        "reference_alarm": 0.260797342192691,
+        "perturbation_detection": 0.3264705882352941
+      },
+      {
+        "threshold": 0.7575757575757576,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.32941176470588235
+      },
+      {
+        "threshold": 0.7586206896551724,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.3382352941176471
+      },
+      {
+        "threshold": 0.76,
+        "reference_alarm": 0.26245847176079734,
+        "perturbation_detection": 0.3411764705882353
+      },
+      {
+        "threshold": 0.7608695652173914,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.35294117647058826
+      },
+      {
+        "threshold": 0.7619047619047619,
+        "reference_alarm": 0.26744186046511625,
+        "perturbation_detection": 0.3558823529411765
+      },
+      {
+        "threshold": 0.7627118644067796,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.37058823529411766
+      },
+      {
+        "threshold": 0.7631578947368421,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.3735294117647059
+      },
+      {
+        "threshold": 0.7647058823529411,
+        "reference_alarm": 0.2691029900332226,
+        "perturbation_detection": 0.37941176470588234
+      },
+      {
+        "threshold": 0.7666666666666666,
+        "reference_alarm": 0.2757475083056478,
+        "perturbation_detection": 0.4
+      },
+      {
+        "threshold": 0.7678571428571428,
+        "reference_alarm": 0.2757475083056478,
+        "perturbation_detection": 0.4176470588235294
+      },
+      {
+        "threshold": 0.7692307692307692,
+        "reference_alarm": 0.27740863787375414,
+        "perturbation_detection": 0.42058823529411765
+      },
+      {
+        "threshold": 0.7704918032786885,
+        "reference_alarm": 0.2823920265780731,
+        "perturbation_detection": 0.45294117647058824
+      },
+      {
+        "threshold": 0.7714285714285715,
+        "reference_alarm": 0.2823920265780731,
+        "perturbation_detection": 0.45588235294117646
+      },
+      {
+        "threshold": 0.7721518987341772,
+        "reference_alarm": 0.2840531561461794,
+        "perturbation_detection": 0.46176470588235297
+      },
+      {
+        "threshold": 0.7727272727272727,
+        "reference_alarm": 0.2840531561461794,
+        "perturbation_detection": 0.4647058823529412
+      },
+      {
+        "threshold": 0.7731958762886598,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.47058823529411764
+      },
+      {
+        "threshold": 0.7741935483870968,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.47352941176470587
+      },
+      {
+        "threshold": 0.7758620689655172,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.4823529411764706
+      },
+      {
+        "threshold": 0.7777777777777778,
+        "reference_alarm": 0.287375415282392,
+        "perturbation_detection": 0.4852941176470588
+      },
+      {
+        "threshold": 0.7796610169491526,
+        "reference_alarm": 0.2973421926910299,
+        "perturbation_detection": 0.5470588235294118
+      },
+      {
+        "threshold": 0.78,
+        "reference_alarm": 0.2973421926910299,
+        "perturbation_detection": 0.55
+      },
+      {
+        "threshold": 0.7804878048780488,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.55
+      },
+      {
+        "threshold": 0.7808219178082192,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.5558823529411765
+      },
+      {
+        "threshold": 0.78125,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.5588235294117647
+      },
+      {
+        "threshold": 0.7818181818181819,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.5617647058823529
+      },
+      {
+        "threshold": 0.782051282051282,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.5647058823529412
+      },
+      {
+        "threshold": 0.782608695652174,
+        "reference_alarm": 0.29900332225913623,
+        "perturbation_detection": 0.5676470588235294
+      },
+      {
+        "threshold": 0.7837837837837838,
+        "reference_alarm": 0.30398671096345514,
+        "perturbation_detection": 0.5764705882352941
+      },
+      {
+        "threshold": 0.7857142857142857,
+        "reference_alarm": 0.30564784053156147,
+        "perturbation_detection": 0.5764705882352941
+      },
+      {
+        "threshold": 0.7868852459016393,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.6088235294117647
+      },
+      {
+        "threshold": 0.7872340425531915,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.611764705882353
+      },
+      {
+        "threshold": 0.7878787878787878,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.6205882352941177
+      },
+      {
+        "threshold": 0.7884615384615384,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.6264705882352941
+      },
+      {
+        "threshold": 0.7887323943661972,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.6323529411764706
+      },
+      {
+        "threshold": 0.7894736842105263,
+        "reference_alarm": 0.3222591362126246,
+        "perturbation_detection": 0.638235294117647
+      },
+      {
+        "threshold": 0.7906976744186046,
+        "reference_alarm": 0.33056478405315615,
+        "perturbation_detection": 0.6705882352941176
+      },
+      {
+        "threshold": 0.7916666666666666,
+        "reference_alarm": 0.33056478405315615,
+        "perturbation_detection": 0.6735294117647059
+      },
+      {
+        "threshold": 0.7924528301886793,
+        "reference_alarm": 0.33056478405315615,
+        "perturbation_detection": 0.6852941176470588
+      },
+      {
+        "threshold": 0.7931034482758621,
+        "reference_alarm": 0.33056478405315615,
+        "perturbation_detection": 0.6882352941176471
+      },
+      {
+        "threshold": 0.7936507936507937,
+        "reference_alarm": 0.33222591362126247,
+        "perturbation_detection": 0.7029411764705882
+      },
+      {
+        "threshold": 0.7941176470588236,
+        "reference_alarm": 0.33222591362126247,
+        "perturbation_detection": 0.7058823529411765
+      },
+      {
+        "threshold": 0.7948717948717949,
+        "reference_alarm": 0.33222591362126247,
+        "perturbation_detection": 0.7088235294117647
+      },
+      {
+        "threshold": 0.7951807228915663,
+        "reference_alarm": 0.3338870431893688,
+        "perturbation_detection": 0.7235294117647059
+      },
+      {
+        "threshold": 0.7954545454545454,
+        "reference_alarm": 0.3338870431893688,
+        "perturbation_detection": 0.7264705882352941
+      },
+      {
+        "threshold": 0.7959183673469388,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.7411764705882353
+      },
+      {
+        "threshold": 0.7971014492753623,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.7470588235294118
+      },
+      {
+        "threshold": 0.7972972972972973,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.75
+      },
+      {
+        "threshold": 0.7974683544303798,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.7529411764705882
+      },
+      {
+        "threshold": 0.8,
+        "reference_alarm": 0.33554817275747506,
+        "perturbation_detection": 0.7558823529411764
+      },
+      {
+        "threshold": 0.803921568627451,
+        "reference_alarm": 0.35714285714285715,
+        "perturbation_detection": 0.8117647058823529
+      },
+      {
+        "threshold": 0.8043478260869565,
+        "reference_alarm": 0.35714285714285715,
+        "perturbation_detection": 0.8147058823529412
+      },
+      {
+        "threshold": 0.8048780487804879,
+        "reference_alarm": 0.36046511627906974,
+        "perturbation_detection": 0.8205882352941176
+      },
+      {
+        "threshold": 0.8059701492537313,
+        "reference_alarm": 0.3637873754152824,
+        "perturbation_detection": 0.8205882352941176
+      },
+      {
+        "threshold": 0.8064516129032258,
+        "reference_alarm": 0.3637873754152824,
+        "perturbation_detection": 0.8235294117647058
+      },
+      {
+        "threshold": 0.8070175438596492,
+        "reference_alarm": 0.3637873754152824,
+        "perturbation_detection": 0.8323529411764706
+      },
+      {
+        "threshold": 0.8076923076923077,
+        "reference_alarm": 0.3637873754152824,
+        "perturbation_detection": 0.8352941176470589
+      },
+      {
+        "threshold": 0.8082191780821918,
+        "reference_alarm": 0.36710963455149503,
+        "perturbation_detection": 0.8441176470588235
+      },
+      {
+        "threshold": 0.8095238095238095,
+        "reference_alarm": 0.36710963455149503,
+        "perturbation_detection": 0.8470588235294118
+      },
+      {
+        "threshold": 0.8103448275862069,
+        "reference_alarm": 0.3704318936877076,
+        "perturbation_detection": 0.8588235294117647
+      },
+      {
+        "threshold": 0.8108108108108107,
+        "reference_alarm": 0.3704318936877076,
+        "perturbation_detection": 0.861764705882353
+      },
+      {
+        "threshold": 0.8125,
+        "reference_alarm": 0.37209302325581395,
+        "perturbation_detection": 0.8647058823529412
+      },
+      {
+        "threshold": 0.8137254901960784,
+        "reference_alarm": 0.3787375415282392,
+        "perturbation_detection": 0.8705882352941177
+      },
+      {
+        "threshold": 0.813953488372093,
+        "reference_alarm": 0.3787375415282392,
+        "perturbation_detection": 0.8735294117647059
+      },
+      {
+        "threshold": 0.8148148148148149,
+        "reference_alarm": 0.3803986710963455,
+        "perturbation_detection": 0.8735294117647059
+      },
+      {
+        "threshold": 0.8169014084507042,
+        "reference_alarm": 0.38704318936877075,
+        "perturbation_detection": 0.8764705882352941
+      },
+      {
+        "threshold": 0.8181818181818181,
+        "reference_alarm": 0.38704318936877075,
+        "perturbation_detection": 0.8794117647058823
+      },
+      {
+        "threshold": 0.819672131147541,
+        "reference_alarm": 0.3953488372093023,
+        "perturbation_detection": 0.9029411764705882
+      },
+      {
+        "threshold": 0.8214285714285714,
+        "reference_alarm": 0.3953488372093023,
+        "perturbation_detection": 0.9058823529411765
+      },
+      {
+        "threshold": 0.8222222222222222,
+        "reference_alarm": 0.3953488372093023,
+        "perturbation_detection": 0.9088235294117647
+      },
+      {
+        "threshold": 0.8235294117647058,
+        "reference_alarm": 0.39700996677740863,
+        "perturbation_detection": 0.9088235294117647
+      },
+      {
+        "threshold": 0.8243243243243243,
+        "reference_alarm": 0.40365448504983387,
+        "perturbation_detection": 0.9205882352941176
+      },
+      {
+        "threshold": 0.8245614035087719,
+        "reference_alarm": 0.4069767441860465,
+        "perturbation_detection": 0.9205882352941176
+      },
+      {
+        "threshold": 0.825,
+        "reference_alarm": 0.4069767441860465,
+        "perturbation_detection": 0.9235294117647059
+      },
+      {
+        "threshold": 0.8260869565217391,
+        "reference_alarm": 0.4069767441860465,
+        "perturbation_detection": 0.9264705882352942
+      },
+      {
+        "threshold": 0.8269230769230769,
+        "reference_alarm": 0.4152823920265781,
+        "perturbation_detection": 0.9323529411764706
+      },
+      {
+        "threshold": 0.8275862068965517,
+        "reference_alarm": 0.4152823920265781,
+        "perturbation_detection": 0.9352941176470588
+      },
+      {
+        "threshold": 0.8285714285714285,
+        "reference_alarm": 0.4152823920265781,
+        "perturbation_detection": 0.9411764705882353
+      },
+      {
+        "threshold": 0.8289473684210527,
+        "reference_alarm": 0.4169435215946844,
+        "perturbation_detection": 0.9411764705882353
+      },
+      {
+        "threshold": 0.8333333333333334,
+        "reference_alarm": 0.4169435215946844,
+        "perturbation_detection": 0.9441176470588235
+      },
+      {
+        "threshold": 0.8387096774193549,
+        "reference_alarm": 0.4634551495016611,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.8392857142857143,
+        "reference_alarm": 0.46677740863787376,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.84,
+        "reference_alarm": 0.4684385382059801,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.8421052631578947,
+        "reference_alarm": 0.48006644518272423,
+        "perturbation_detection": 0.9764705882352941
+      },
+      {
+        "threshold": 0.84375,
+        "reference_alarm": 0.4900332225913621,
+        "perturbation_detection": 0.9823529411764705
+      },
+      {
+        "threshold": 0.8461538461538461,
+        "reference_alarm": 0.49335548172757476,
+        "perturbation_detection": 0.9823529411764705
+      },
+      {
+        "threshold": 0.8478260869565217,
+        "reference_alarm": 0.5099667774086378,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.851063829787234,
+        "reference_alarm": 0.5149501661129569,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8518518518518519,
+        "reference_alarm": 0.5166112956810631,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8536585365853658,
+        "reference_alarm": 0.5249169435215947,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8571428571428572,
+        "reference_alarm": 0.53156146179402,
+        "perturbation_detection": 0.9882352941176471
+      },
+      {
+        "threshold": 0.8604651162790697,
+        "reference_alarm": 0.5514950166112956,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8611111111111112,
+        "reference_alarm": 0.553156146179402,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8613861386138614,
+        "reference_alarm": 0.5564784053156147,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8620689655172413,
+        "reference_alarm": 0.5581395348837209,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.863013698630137,
+        "reference_alarm": 0.5598006644518272,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8636363636363636,
+        "reference_alarm": 0.5614617940199336,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8648648648648649,
+        "reference_alarm": 0.5730897009966778,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8666666666666667,
+        "reference_alarm": 0.574750830564784,
+        "perturbation_detection": 0.9941176470588236
+      },
+      {
+        "threshold": 0.8709677419354839,
+        "reference_alarm": 0.5880398671096345,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8723404255319149,
+        "reference_alarm": 0.5930232558139535,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.873015873015873,
+        "reference_alarm": 0.5946843853820598,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.875,
+        "reference_alarm": 0.5963455149501661,
+        "perturbation_detection": 0.9970588235294118
+      },
+      {
+        "threshold": 0.8775510204081632,
+        "reference_alarm": 0.6229235880398671,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8787878787878788,
+        "reference_alarm": 0.6245847176079734,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.88,
+        "reference_alarm": 0.6295681063122923,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8809523809523809,
+        "reference_alarm": 0.6395348837209303,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8823529411764706,
+        "reference_alarm": 0.6428571428571429,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.883495145631068,
+        "reference_alarm": 0.6478405315614618,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8837209302325582,
+        "reference_alarm": 0.6495016611295681,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8846153846153846,
+        "reference_alarm": 0.6511627906976745,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8857142857142857,
+        "reference_alarm": 0.6528239202657807,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8867924528301887,
+        "reference_alarm": 0.654485049833887,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8888888888888888,
+        "reference_alarm": 0.6578073089700996,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8909090909090909,
+        "reference_alarm": 0.6777408637873754,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8918918918918919,
+        "reference_alarm": 0.6794019933554817,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8928571428571429,
+        "reference_alarm": 0.6810631229235881,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8936170212765957,
+        "reference_alarm": 0.6827242524916943,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8947368421052632,
+        "reference_alarm": 0.6843853820598007,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.8958333333333334,
+        "reference_alarm": 0.7043189368770764,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.896551724137931,
+        "reference_alarm": 0.7059800664451827,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "reference_alarm": 0.7109634551495017,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9024390243902439,
+        "reference_alarm": 0.7259136212624585,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9032258064516129,
+        "reference_alarm": 0.7275747508305648,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9047619047619048,
+        "reference_alarm": 0.7342192691029901,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.90625,
+        "reference_alarm": 0.7375415282392026,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9074074074074074,
+        "reference_alarm": 0.739202657807309,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9090909090909091,
+        "reference_alarm": 0.7408637873754153,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9104477611940298,
+        "reference_alarm": 0.760797342192691,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9117647058823529,
+        "reference_alarm": 0.7624584717607974,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9130434782608696,
+        "reference_alarm": 0.7641196013289037,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9166666666666666,
+        "reference_alarm": 0.7674418604651163,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9183673469387755,
+        "reference_alarm": 0.7857142857142857,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.92,
+        "reference_alarm": 0.7890365448504983,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9210526315789473,
+        "reference_alarm": 0.8006644518272426,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9215686274509804,
+        "reference_alarm": 0.8039867109634552,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9230769230769231,
+        "reference_alarm": 0.8056478405315615,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.925,
+        "reference_alarm": 0.8172757475083057,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9259259259259259,
+        "reference_alarm": 0.8239202657807309,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.926829268292683,
+        "reference_alarm": 0.8255813953488372,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9285714285714286,
+        "reference_alarm": 0.8289036544850499,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9294117647058824,
+        "reference_alarm": 0.840531561461794,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9310344827586207,
+        "reference_alarm": 0.8421926910299004,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9318181818181819,
+        "reference_alarm": 0.8438538205980066,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9333333333333333,
+        "reference_alarm": 0.845514950166113,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.935483870967742,
+        "reference_alarm": 0.8571428571428571,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9375,
+        "reference_alarm": 0.8621262458471761,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9393939393939394,
+        "reference_alarm": 0.8704318936877077,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9402985074626866,
+        "reference_alarm": 0.872093023255814,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9411764705882353,
+        "reference_alarm": 0.8737541528239202,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9423076923076923,
+        "reference_alarm": 0.8787375415282392,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9428571428571428,
+        "reference_alarm": 0.8820598006644518,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9433962264150944,
+        "reference_alarm": 0.8837209302325582,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9444444444444444,
+        "reference_alarm": 0.8853820598006644,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9464285714285714,
+        "reference_alarm": 0.8986710963455149,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9473684210526316,
+        "reference_alarm": 0.9003322259136213,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9482758620689655,
+        "reference_alarm": 0.920265780730897,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "reference_alarm": 0.9219269102990033,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9512195121951219,
+        "reference_alarm": 0.9285714285714286,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9519230769230769,
+        "reference_alarm": 0.9318936877076412,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9523809523809523,
+        "reference_alarm": 0.9335548172757475,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.953125,
+        "reference_alarm": 0.9368770764119602,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9534883720930233,
+        "reference_alarm": 0.9385382059800664,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9545454545454546,
+        "reference_alarm": 0.9401993355481728,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9555555555555556,
+        "reference_alarm": 0.9418604651162791,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9565217391304348,
+        "reference_alarm": 0.9435215946843853,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9577464788732395,
+        "reference_alarm": 0.9451827242524917,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9583333333333334,
+        "reference_alarm": 0.946843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.96,
+        "reference_alarm": 0.9534883720930233,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9607843137254902,
+        "reference_alarm": 0.9568106312292359,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9615384615384616,
+        "reference_alarm": 0.9584717607973422,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.962962962962963,
+        "reference_alarm": 0.9601328903654485,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9655172413793104,
+        "reference_alarm": 0.9617940199335548,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9666666666666667,
+        "reference_alarm": 0.9634551495016611,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9672131147540983,
+        "reference_alarm": 0.9667774086378738,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9705882352941176,
+        "reference_alarm": 0.96843853820598,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9722222222222222,
+        "reference_alarm": 0.9700996677740864,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.972972972972973,
+        "reference_alarm": 0.9717607973421927,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9736842105263158,
+        "reference_alarm": 0.9750830564784053,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.975609756097561,
+        "reference_alarm": 0.978405315614618,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9761904761904762,
+        "reference_alarm": 0.9800664451827242,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9772727272727273,
+        "reference_alarm": 0.9817275747508306,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9782608695652174,
+        "reference_alarm": 0.9850498338870431,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9795918367346939,
+        "reference_alarm": 0.9867109634551495,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9803921568627451,
+        "reference_alarm": 0.9883720930232558,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9811320754716981,
+        "reference_alarm": 0.9900332225913622,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 0.9859154929577465,
+        "reference_alarm": 0.9916943521594684,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "reference_alarm": 0.9933554817275747,
+        "perturbation_detection": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "reference_alarm": 1.0,
+        "perturbation_detection": 1.0
+      }
+    ]
+  },
+  "negation_probe_audit": {
+    "n_probes": 253,
+    "four_word_list": [
+      "但是",
+      "可是",
+      "社会",
+      "机会"
+    ],
+    "inserted_inside_four_words_count": 23,
+    "flagged_at_0.80_word_cow": [
+      {
+        "id": "667",
+        "word_cow": 0.7142857142857143,
+        "a": "但是,昨天有考试。",
+        "b": "但不是,昨天有考试。",
+        "split_word": "但是"
+      },
+      {
+        "id": "986",
+        "word_cow": 0.75,
+        "a": "但是他们演得很熟练。",
+        "b": "但不是他们演得很熟练。",
+        "split_word": "但是"
+      }
+    ]
+  },
+  "negation_guard_audit": {
+    "cue_pattern": "没有|不|没|未|别",
+    "standalone_calibration_mismatch": {
+      "flagged": 63,
+      "n": 1320,
+      "rate": 0.04772727272727273
+    },
+    "standalone_heldout_mismatch": {
+      "flagged": 40,
+      "n": 602,
+      "rate": 0.0664451827242525
+    },
+    "standalone_negation_perturbation_detected": {
+      "flagged": 253,
+      "n": 253,
+      "rate": 1.0
+    },
+    "uncalibrated_bolt_on_at_0.60_calibration": {
+      "flagged": 114,
+      "n": 1320,
+      "rate": 0.08636363636363636
+    },
+    "recalibrated_5pct_threshold": 0.4,
+    "recalibrated_5pct_calibration": {
+      "flagged": 66,
+      "n": 1320,
+      "rate": 0.05
+    },
+    "combined_with_word_cow": {
+      "fixed_0.80": {
+        "base_threshold": 0.8,
+        "hybrid_threshold": 0.8,
+        "base_reference_flagged": 202,
+        "hybrid_reference_flagged": 217,
+        "added_reference_flagged": 15,
+        "n_reference": 602,
+        "base_reference_alarm": 0.33554817275747506,
+        "hybrid_reference_alarm": 0.36046511627906974,
+        "hybrid_reference_ci95": [
+          0.3039120622954072,
+          0.41489488549876535
+        ],
+        "delta_reference_alarm": 0.024916943521594685,
+        "delta_reference_ci95": [
+          0.010486788298206961,
+          0.04160166666666663
+        ],
+        "base_calibration_flagged": 411,
+        "base_calibration_alarm": 0.31136363636363634,
+        "hybrid_calibration_flagged": 443,
+        "hybrid_calibration_alarm": 0.33560606060606063,
+        "base_negation_detected": 2,
+        "hybrid_negation_detected": 253,
+        "n_negation": 253,
+        "base_negation_rate": 0.007905138339920948,
+        "hybrid_negation_rate": 1.0,
+        "hybrid_delete_span_sim_only": 257,
+        "hybrid_delete_span_sim_exclusive": 213,
+        "hybrid_delete_span_both": 44,
+        "hybrid_delete_span_cue_exclusive": 16,
+        "hybrid_delete_span_total": 273,
+        "n_delete_span": 340,
+        "hybrid_delete_span_rate": 0.8029411764705883
+      },
+      "recalibrated_5pct": {
+        "base_threshold": 0.6,
+        "hybrid_threshold": 0.4,
+        "base_reference_flagged": 41,
+        "hybrid_reference_flagged": 46,
+        "added_reference_flagged": 5,
+        "n_reference": 602,
+        "base_reference_alarm": 0.0681063122923588,
+        "hybrid_reference_alarm": 0.07641196013289037,
+        "hybrid_reference_ci95": [
+          0.04605116742152116,
+          0.10909164939295232
+        ],
+        "delta_reference_alarm": 0.008305647840531562,
+        "delta_reference_ci95": [
+          -0.031195911700005408,
+          0.04708518455228977
+        ],
+        "base_calibration_flagged": 54,
+        "base_calibration_alarm": 0.04090909090909091,
+        "hybrid_calibration_flagged": 66,
+        "hybrid_calibration_alarm": 0.05,
+        "base_negation_detected": 0,
+        "hybrid_negation_detected": 253,
+        "n_negation": 253,
+        "base_negation_rate": 0.0,
+        "hybrid_negation_rate": 1.0,
+        "hybrid_delete_span_sim_only": 1,
+        "hybrid_delete_span_sim_exclusive": 0,
+        "hybrid_delete_span_both": 1,
+        "hybrid_delete_span_cue_exclusive": 59,
+        "hybrid_delete_span_total": 60,
+        "n_delete_span": 340,
+        "hybrid_delete_span_rate": 0.17647058823529413
+      },
+      "bolton_0.60": {
+        "base_threshold": 0.6,
+        "hybrid_threshold": 0.6,
+        "base_reference_flagged": 41,
+        "hybrid_reference_flagged": 75,
+        "added_reference_flagged": 34,
+        "n_reference": 602,
+        "base_reference_alarm": 0.0681063122923588,
+        "hybrid_reference_alarm": 0.12458471760797342,
+        "hybrid_reference_ci95": [
+          0.08439454710745692,
+          0.16466932881728205
+        ],
+        "delta_reference_alarm": 0.05647840531561462,
+        "delta_reference_ci95": [
+          0.03176483079598515,
+          0.08566839256295597
+        ],
+        "base_calibration_flagged": 54,
+        "base_calibration_alarm": 0.04090909090909091,
+        "hybrid_calibration_flagged": 114,
+        "hybrid_calibration_alarm": 0.08636363636363636,
+        "base_negation_detected": 0,
+        "hybrid_negation_detected": 253,
+        "n_negation": 253,
+        "base_negation_rate": 0.0,
+        "hybrid_negation_rate": 1.0,
+        "hybrid_delete_span_sim_only": 3,
+        "hybrid_delete_span_sim_exclusive": 2,
+        "hybrid_delete_span_both": 1,
+        "hybrid_delete_span_cue_exclusive": 59,
+        "hybrid_delete_span_total": 62,
+        "n_delete_span": 340,
+        "hybrid_delete_span_rate": 0.18235294117647058
+      }
+    },
+    "collateral_examples": [
+      {
+        "id": "185",
+        "ref_a": 1,
+        "ref_b": 3,
+        "word_cow": 0.8,
+        "a": "不过,我想像假如从今天开始食品突然没了,那我应该后悔。因此,我认为人人得节省食品。尤其是饮食的东西最应该注意。",
+        "b": "不过我想像假如从今天开始食品突然没了,那我应该后悔。因此,我认为人人不得浪费食品。尤其是饮食的东西最丰富的时候,更应该注意。"
+      },
+      {
+        "id": "247",
+        "ref_a": 0,
+        "ref_b": 2,
+        "word_cow": 0.9473684210526316,
+        "a": "几年前,虽然吸烟对个人健康不好,但吸不吸烟是个人的选择。",
+        "b": "几年前,虽然吸烟对个人健康有害,但吸不吸烟是个人的选择。"
+      },
+      {
+        "id": "247",
+        "ref_a": 1,
+        "ref_b": 2,
+        "word_cow": 0.9473684210526316,
+        "a": "几年前,虽然吸烟对个人健康不利,但吸不吸烟是个人的选择。",
+        "b": "几年前,虽然吸烟对个人健康有害,但吸不吸烟是个人的选择。"
+      },
+      {
+        "id": "344",
+        "ref_a": 0,
+        "ref_b": 1,
+        "word_cow": 0.8666666666666667,
+        "a": "我告诉我爸爸教导年轻人也是重要的。年轻人就是国家的明天,所以要改变国家,就要改变教学生的方法。",
+        "b": "我告诉了我爸爸教年青人也是重要的。年青人就是国家的未来,所以要改变国家,就要改变教学生的方法。"
+      },
+      {
+        "id": "344",
+        "ref_a": 1,
+        "ref_b": 2,
+        "word_cow": 0.8666666666666667,
+        "a": "我告诉了我爸爸教年青人也是重要的。年青人就是国家的未来,所以要改变国家,就要改变教学生的方法。",
+        "b": "我告诉了我爸爸教育年轻人也是重要的。年轻人就是明天的希望,所以要改变国家,就要改变教学生的办法。"
+      },
+      {
+        "id": "699",
+        "ref_a": 0,
+        "ref_b": 1,
+        "word_cow": 0.9090909090909091,
+        "a": "说实话,我不太喜欢大部分的现代的歌,但我对古典音乐很感兴趣。在这篇作文中我会给您介绍我特别喜欢的音乐。",
+        "b": "说实话,我不太喜欢大部分的现代的歌,而对古典音乐很感兴趣。在这篇作文中我会给您介绍我很喜欢的音乐。"
+      },
+      {
+        "id": "699",
+        "ref_a": 1,
+        "ref_b": 2,
+        "word_cow": 0.8823529411764706,
+        "a": "说实话,我不太喜欢大部分的现代的歌,而对古典音乐很感兴趣。在这篇作文中我会给您介绍我很喜欢的音乐。",
+        "b": "说实话,我不太喜欢大部分的现代的歌,但我对古典音乐很感兴趣。在这篇作文中,我会给您介绍我特别喜欢的音乐。"
+      }
+    ]
+  },
+  "unequal_workload_simulation": {
+    "n_sentences": 100,
+    "min_count_exclusive": 3,
+    "min_workers_per_sentence": 5,
+    "max_workers_per_sentence": 7,
+    "top_1_by_raw_count": "w01",
+    "top_1_by_raw_rate": "w09",
+    "top_1_by_wilson_lcb": "w08",
+    "workers": [
+      {
+        "worker": "w01",
+        "role_en": "High volume, 10% rate",
+        "role_zh": "高工作量 (10% 分歧率)",
+        "flagged_units": 10,
+        "assessed_units": 100,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.055229137060675094,
+        "eligible": true,
+        "rank_count_all": 1,
+        "selected_original_rule": true,
+        "rank_count": 1,
+        "rank_rate": 3,
+        "rank_wilson_lcb": 3
+      },
+      {
+        "worker": "w02",
+        "role_en": "High volume, 10% rate",
+        "role_zh": "高工作量 (10% 分歧率)",
+        "flagged_units": 10,
+        "assessed_units": 100,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.055229137060675094,
+        "eligible": true,
+        "rank_count_all": 2,
+        "selected_original_rule": false,
+        "rank_count": 2,
+        "rank_rate": 4,
+        "rank_wilson_lcb": 4
+      },
+      {
+        "worker": "w03",
+        "role_en": "Medium volume, 10% rate",
+        "role_zh": "中工作量 (10% 分歧率)",
+        "flagged_units": 6,
+        "assessed_units": 60,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.046642834473884176,
+        "eligible": true,
+        "rank_count_all": 4,
+        "selected_original_rule": false,
+        "rank_count": 4,
+        "rank_rate": 5,
+        "rank_wilson_lcb": 5
+      },
+      {
+        "worker": "w04",
+        "role_en": "Medium volume, 10% rate",
+        "role_zh": "中工作量 (10% 分歧率)",
+        "flagged_units": 6,
+        "assessed_units": 60,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.046642834473884176,
+        "eligible": true,
+        "rank_count_all": 5,
+        "selected_original_rule": false,
+        "rank_count": 5,
+        "rank_rate": 6,
+        "rank_wilson_lcb": 6
+      },
+      {
+        "worker": "w05",
+        "role_en": "Medium volume, 10% rate",
+        "role_zh": "中工作量 (10% 分歧率)",
+        "flagged_units": 6,
+        "assessed_units": 60,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.046642834473884176,
+        "eligible": true,
+        "rank_count_all": 6,
+        "selected_original_rule": false,
+        "rank_count": 6,
+        "rank_rate": 7,
+        "rank_wilson_lcb": 7
+      },
+      {
+        "worker": "w06",
+        "role_en": "Medium volume, 10% rate",
+        "role_zh": "中工作量 (10% 分歧率)",
+        "flagged_units": 6,
+        "assessed_units": 60,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.046642834473884176,
+        "eligible": true,
+        "rank_count_all": 7,
+        "selected_original_rule": false,
+        "rank_count": 7,
+        "rank_rate": 8,
+        "rank_wilson_lcb": 8
+      },
+      {
+        "worker": "w07",
+        "role_en": "Medium volume, 10% rate",
+        "role_zh": "中工作量 (10% 分歧率)",
+        "flagged_units": 4,
+        "assessed_units": 40,
+        "flagged_rate": 0.1,
+        "wilson_95_lcb": 0.03957952868260636,
+        "eligible": true,
+        "rank_count_all": 8,
+        "selected_original_rule": false,
+        "rank_count": 8,
+        "rank_rate": 9,
+        "rank_wilson_lcb": 9
+      },
+      {
+        "worker": "w08",
+        "role_en": "Moderate volume, 45% rate",
+        "role_zh": "中等样本 (45% 分歧率)",
+        "flagged_units": 9,
+        "assessed_units": 20,
+        "flagged_rate": 0.45,
+        "wilson_95_lcb": 0.2581978582556243,
+        "eligible": true,
+        "rank_count_all": 3,
+        "selected_original_rule": false,
+        "rank_count": 3,
+        "rank_rate": 2,
+        "rank_wilson_lcb": 1
+      },
+      {
+        "worker": "w09",
+        "role_en": "Small eligible sample, 50% rate",
+        "role_zh": "小样本过门槛 (50% 分歧率)",
+        "flagged_units": 4,
+        "assessed_units": 8,
+        "flagged_rate": 0.5,
+        "wilson_95_lcb": 0.2152160622138776,
+        "eligible": true,
+        "rank_count_all": 9,
+        "selected_original_rule": false,
+        "rank_count": 9,
+        "rank_rate": 1,
+        "rank_wilson_lcb": 2
+      },
+      {
+        "worker": "w10",
+        "role_en": "Below C > 3 threshold",
+        "role_zh": "未达 C > 3 门槛",
+        "flagged_units": 2,
+        "assessed_units": 40,
+        "flagged_rate": 0.05,
+        "wilson_95_lcb": 0.013820667386148353,
+        "eligible": false,
+        "rank_count_all": 10,
+        "selected_original_rule": false,
+        "rank_count": null,
+        "rank_rate": null,
+        "rank_wilson_lcb": null
+      }
+    ]
+  }
+}
